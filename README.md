@@ -1,34 +1,34 @@
-# ATLAST
+# ATLAST | Global Intelligence & Decision Platform
 
-**What did we know when we had to make the call?**
+**What’s happening around the world, what changed in the last 24 hours, and which sources support it?**
 
-An earthquake hits Myanmar. A relief appeal appears days later. A report on food distribution follows. On a map, those events sit close together. If you're deciding where to send supplies on day one, only some of that evidence is available to you.
+ATLAST brings public news, country briefings, maps and transport observations into one workspace. Pick a place, compare reporting across publishers, and follow the evidence behind a headline. Use Scenario Lab to test how different assumptions change a decision.
 
-I built ATLAST to let you move the clock back and see the difference.
+I built ATLAST because I wanted to answer a question that a list of headlines leaves open. **Are more publishers covering a story, or is one outlet publishing more often?**
 
-`Python` · `SQLite` · `JavaScript` · `Local workbench`
+## Investigate a country in a minute
 
-## Try the Mandalay investigation
+1. **Choose a country** on the globe. Open **Ask ATLAST** and request recent headlines for that country. Follow the links to read the original reporting.
+2. **Open Intelligence feed** and filter by place, topic or publisher. The analytics update with the search, including results beyond the first page.
+3. **Compare coverage.** Check the last 24 hours against the previous 24, then look at the leading publisher’s share and the most common topics. Several outlets can repeat the same wire story.
+4. **Add geographic context.** Explore a region, switch to satellite imagery or check available aircraft and vessel observations. Proximity alone cannot establish a connection to a headline.
+5. **Track what changes.** Set a baseline in the news desk. After the next refresh, use **Since review** to inspect newly collected reports.
 
-1. **Find the earthquake.** Search for **Mandalay earthquake**. Open the evidence panel and compare when the earthquake happened with when the report became available.
-2. **Follow the evidence.** Open **Trace links**. Inspect the sources connecting the earthquake to the humanitarian response. A nearby marker alone doesn't prove impact.
-3. **Change the date.** In the historical registry, compare March 29 and April 20, 2025. Look for the relief appeal and the food distribution update. Which conclusions would have been premature in March?
-4. **Challenge the answer.** Ask ATLAST “Which sources connect the Mandalay earthquake to the humanitarian response?” Open the cited records and check the answer yourself.
+## Reading the analytics
 
-## How it works
+| Measure | How ATLAST calculates it |
+| --- | --- |
+| Report volume | Groups matching reports into seven rolling 24-hour windows using publication or indexing time. |
+| Publisher concentration | Counts distinct named sources after trimming and lowercasing. Divides the largest source count by all matching reports. |
+| Topic mix | Ranks up to four topic labels by report count. Unlabeled reports are grouped as unclassified. |
 
-```mermaid
-flowchart LR
-    A[Public reports] --> B[Source and timestamp]
-    B --> C[Current news desk]
-    D[Historical records] --> E[Filter by date]
-    E --> F[Map and evidence]
-    F --> G[Ask ATLAST]
-    F --> H[What-if scenarios]
-    H --> I[Decision log]
-```
+These measures describe the collected sample. Coverage gaps, duplicate stories and provider outages can change the numbers. They cannot establish whether a claim is true.
 
-The current news desk and the historical registry have separate clocks. Refreshing today's headlines cannot quietly change the evidence available in a past decision.
+## Under the hood
+
+Python handles source requests, evidence retrieval and simulations. SQLite stores local records and decisions. JavaScript renders the map and calculates the filtered feed metrics in the browser.
+
+The **news desk** collects recent reports. The **historical registry** preserves what was available at a selected time. Today’s headlines cannot silently change the evidence behind a past decision.
 
 | Question | Where to look |
 | --- | --- |
@@ -37,17 +37,13 @@ The current news desk and the historical registry have separate clocks. Refreshi
 | Where is that aircraft headed? | Select a marker in Traffic. Compare its observed position with the route matched by callsign. A route match can be wrong. |
 | Would a different decision help? | Change one assumption in Scenario Lab and compare the modeled outcomes. |
 
-## A decision you can reproduce
-
-In the manufacturing exercise, change the assumed outage from **6 days** to **14 days**. The recommended order changes from **0** to **800 lots**. At 14 days, the modeled cost falls from $160,000 to $97,000.
-
-The calculator checks order limits and the points where the cost curve changes slope. The $63,000 difference is a simulation result. No purchase is made.
-
 ## Run locally
 
-From the extracted source directory, use Python 3.12.
+Use Python 3.12 and Git.
 
 ```sh
+git clone https://github.com/meetdarji7134-cyber/ATLAST.git
+cd ATLAST
 python3 app.py
 ```
 
@@ -62,7 +58,7 @@ Open [127.0.0.1:8811](http://127.0.0.1:8811/). The default demo runs without a p
 
 ## Check the work
 
-With Node.js 22 or later available alongside Python, run `python3 -m unittest discover`. The 5.1 release passed 223 automated tests in a clean extraction. External service tests use fixtures. Provider availability and visual quality require separate checks.
+With Node.js 22 or later available alongside Python, run `python3 -m unittest discover`. Run `python3 build_globe_preview.py` to rebuild the standalone HTML map preview. It embeds geographic data and imagery for offline viewing. External service tests use fixtures. Provider availability and visual quality require separate checks.
 
 I built this project with AI-assisted development. My focus was deciding what an analyst should see, testing real workflows, and catching misleading behavior. One example was a country search that returned headlines while the main feed showed zero reports. Country results now remain searchable when the global refresh fails.
 

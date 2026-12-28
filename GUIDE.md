@@ -29,7 +29,6 @@ Run `python3 -m unittest discover` with Node 22+ installed. Regenerate the self-
 ## Additional workflows
 
 - Select **What changed?** beside the global filters. Compare 7, 30 or 90 days of public event availability against the previous equal period. The scope follows the domain and region filters, independent of map zoom and country selection. Export JSON for the exact comparison. Unmapped events open the feed.
-- Open Mandalay earthquake to compare observation time with registry availability, inspect the measurement and explore documented connections. These links do not establish causality.
 - For new reporting open the news strip, refresh, choose Set baseline, and use Since review after the next refresh. Local browser settings track your review. Freshness refers to publication or indexing time. The news desk is separate from the registry.
 - For the standalone demo choose an event from Explore events and inspect its source. Use the Python application for comparisons, provider queries and analyst tools.
 

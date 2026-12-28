@@ -49,3 +49,11 @@
  #wire-count{font-size:9px;white-space:normal;max-width:75px;letter-spacing:0}
  .news-segments button{font-size:10px;padding-inline:4px}
 }
+
+.coverage-panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;padding:18px 0;border-block:1px solid var(--border);margin:12px 0;font-size:14px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.coverage-panel>small{grid-column:1/-1}
+.coverage-panel p,.coverage-panel small{color:var(--muted);margin:4px 0 12px}
+.coverage-bars{display:flex;gap:5px;margin:14px 0}
+.coverage-bars span{flex:1;text-align:center;min-width:0;font-size:12px}
+.coverage-bars progress{display:block;width:100%;height:8px;accent-color:#68bcb6}
+.topic-share{display:flex;justify-content:space-between;gap:10px;margin-top:6px}

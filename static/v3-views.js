@@ -215,8 +215,40 @@ export function newsAnswer(query,items,focus="",now=Date.now()){
     claims:rows.map(r=>({kind:r.source||"Report",text:r.title})),citations:rows.map(r=>({...r,available_at:r.seen_at})),
     next_investigation:"Review the source links below. Similar reports may share one origin. Check dated primary evidence before drawing conclusions."};
 }
+export function coverageStats(rows, now=Date.now()){
+  const day=86400000, bins=Array(7).fill(0), sources=new Map(), topics=new Map();
+  const count=(map,key)=>map.set(key,(map.get(key)||0)+1);
+  for(const r of rows){
+    const age=now-Date.parse(r.seen_at);
+    if(!(age>=0 && age<7*day))continue;
+    bins[6-Math.floor(age/day)]++;
+    const source=(r.source||"").trim().toLowerCase();
+    if(source && !["unknown","unspecified"].includes(source))count(sources,source);
+    count(topics,(r.topic||"").trim()||"Unclassified");
+  }
+  const ranked=map=>Array.from(map).sort(([a,x],[b,y])=>y-x||a.localeCompare(b));
+  return {bins,publishers:sources.size,leader:ranked(sources)[0],topics:ranked(topics)};
+}
+
+function coverageView(rows,now){
+  if(!rows.length)return "";
+  const {bins,publishers,leader,topics}=coverageStats(rows,now);
+  const peak=Math.max(1,...bins);
+  return `<section class="coverage-panel" aria-label="Reporting analytics">
+    <div><strong>Report volume</strong><div class="coverage-bars">${bins.map((n,i)=>
+      `<span><b>${n}</b><progress aria-label="${6-i} to ${7-i} days ago" max="${peak}" value="${n}"></progress></span>`).join("")}</div>
+    <small>Seven daily windows · oldest to latest</small></div>
+    <div><strong>${bins[6]} in the last 24 hours</strong><p>${bins[5]} in the preceding 24 hours</p>
+    <strong>${publishers} named publisher${publishers===1?"":"s"}</strong>
+    ${leader?`<p>Largest share · ${esc(leader[0])} (${Math.round(100*leader[1]/rows.length)}%)</p>`:""}</div>
+    <div><strong>Top topics</strong>${topics.slice(0,4).map(([name,n])=>`<div class="topic-share">${esc(name)} <b>${n}</b></div>`).join("")}</div>
+    <small>Filtered sample only. Multiple headlines can cover one story. Changes in volume can reflect feed availability.</small>
+  </section>`;
+}
+
 function reportFeed(state){
-  const reports=(state.reports||[]).filter(r=>Date.parse(r.seen_at)<=Date.now()&&Date.parse(r.seen_at)>Date.now()-7*86400000).filter(r=>[r.title,r.topic,r.country,r.source].join(" ").toLowerCase().includes(state.filter.trim().toLowerCase()));
+  const now=Date.now();
+  const reports=(state.reports||[]).filter(r=>Date.parse(r.seen_at)<=now&&Date.parse(r.seen_at)>now-7*86400000).filter(r=>[r.title,r.topic,r.country,r.source].join(" ").toLowerCase().includes(state.filter.trim().toLowerCase()));
   return `<section class="view-section feed5"><div class="actions">
     ${action("action","refresh-reports",state.loadingReports?"Checking…":"Refresh reports","activity","primary")}
     ${action("action","show-replay","Historical registry","timeline")}
@@ -224,6 +256,7 @@ function reportFeed(state){
     <h2>Public reporting</h2><p role="status">${esc(state.reportStatus||"Reading local cache…")}</p>
     <p class="muted">Dates show publication or indexing time. Headlines may describe earlier events.</p>
     <div class="table-toolbar"><input type="search" data-filter="feed" aria-label="Filter public reports" placeholder="Search place, publisher or topic" value="${esc(state.filter)}"><span>${reports.length} matches</span></div>
+    ${coverageView(reports,now)}
     ${reports.slice(0,state.limit||40).map(r=>`<article><small>${esc(r.topic)} · ${esc(r.source)} · ${time(r.seen_at)}</small>
       <h3>${sourceLink(r.url,r.title)||esc(r.title)}</h3><div class="actions">${pill("stale","Unverified")}${action("report",r.id,"Investigate","ask","small")}</div>
       <details><summary>Source details</summary><p>${esc(r.provider||"GDELT")} · Entered cache ${time(r.available_at)} · ${esc(r.country||"Location unspecified")}</p></details></article>`).join("")||empty(state.loadingReports?"Request in progress…":"No matching reports. Refresh or open the historical registry.")}
