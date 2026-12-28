@@ -1,0 +1,5 @@
+record_id,facility,product,position_kind,supplier,quantity,unit,effective_at
+INV-DEMO-201,fab-a,chip-x,on_hand,Fab A stores,450,lots,2024-04-02T23:00:00Z
+INV-DEMO-202,fab-a,chip-x,backup_capacity,Pacific Backup,500,lots,2024-04-02T23:00:00Z
+INV-DEMO-203,fab-a,chip-x,backup_capacity,Harbor Alternate,90,lots,2024-04-02T23:00:00Z
+INV-DEMO-204,fab-a,chip-x,backup_capacity,Inland Candidate,125,lots,2024-04-02T23:00:00Z

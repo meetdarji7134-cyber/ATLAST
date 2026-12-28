@@ -1,0 +1,10 @@
+{
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+  "mapMounted": 57.5,
+  "mapPainted": 77.70000004768372,
+  "domReady": 23.5,
+  "frame_median_ms": 16.7,
+  "frame_p95_ms": 16.7,
+  "loopback_requests": 14,
+  "forced_fallback": true
+}

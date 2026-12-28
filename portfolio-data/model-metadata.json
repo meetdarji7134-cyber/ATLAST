@@ -1,0 +1,459 @@
+{
+  "calculation_method": "validated deterministic solvers",
+  "currency": "USD for synthetic scenarios, original reporting units for disclosures",
+  "models": [
+    {
+      "domain": "natural-hazards",
+      "id": "shelter-allocation",
+      "inputs": [
+        {
+          "default": 360,
+          "description": "One civilian household member per bed.",
+          "label": "People needing shelter",
+          "max": 100000,
+          "min": 0,
+          "name": "people",
+          "unit": "people"
+        },
+        {
+          "default": 190,
+          "description": "Beds available now.",
+          "label": "Existing shelter capacity",
+          "max": 100000,
+          "min": 0,
+          "name": "existing_beds",
+          "unit": "beds"
+        },
+        {
+          "default": 100,
+          "description": "Additional beds at USD 85 per use.",
+          "label": "Reserve shelter capacity",
+          "max": 100000,
+          "min": 0,
+          "name": "reserve_beds",
+          "unit": "beds"
+        },
+        {
+          "default": 120,
+          "description": "Additional beds at USD 110 per use.",
+          "label": "Mutual-aid capacity",
+          "max": 100000,
+          "min": 0,
+          "name": "mutual_aid_beds",
+          "unit": "beds"
+        },
+        {
+          "default": 15000,
+          "description": "Whole USD available for new commitments. Existing capacity costs are treated as sunk.",
+          "label": "Allocation budget",
+          "max": 100000000,
+          "min": 0,
+          "name": "budget",
+          "unit": "USD"
+        }
+      ],
+      "label": "Emergency shelter allocation",
+      "model_version": "1.0.0",
+      "outcome_metrics": [
+        {
+          "id": "sheltered_people",
+          "unit": "people"
+        },
+        {
+          "id": "unmet_people",
+          "unit": "people"
+        },
+        {
+          "id": "incremental_cost",
+          "unit": "USD"
+        }
+      ]
+    },
+    {
+      "domain": "maritime",
+      "id": "port-congestion",
+      "inputs": [
+        {
+          "default": 32,
+          "description": "Vessels already awaiting service.",
+          "label": "Initial queue",
+          "max": 100000,
+          "min": 0,
+          "name": "initial_queue",
+          "unit": "vessels"
+        },
+        {
+          "default": 12,
+          "description": "Uniform daily new arrivals.",
+          "label": "Arrivals",
+          "max": 100000,
+          "min": 0,
+          "name": "arrivals_per_day",
+          "unit": "vessels/day"
+        },
+        {
+          "default": 9,
+          "description": "Normal handling limit.",
+          "label": "Existing service",
+          "max": 100000,
+          "min": 0,
+          "name": "base_capacity",
+          "unit": "vessels/day"
+        },
+        {
+          "default": 5,
+          "description": "Extra slots, at USD 1,800 per slot-day.",
+          "label": "Additional shift service",
+          "max": 100000,
+          "min": 0,
+          "name": "extra_capacity",
+          "unit": "vessels/day"
+        },
+        {
+          "default": 2,
+          "description": "At USD 5,000 per incoming vessel diverted.",
+          "label": "Divertible arrivals",
+          "max": 100000,
+          "min": 0,
+          "name": "divert_per_day",
+          "unit": "vessels/day"
+        },
+        {
+          "default": 7,
+          "description": "Distinct operating days in the model.",
+          "label": "Planning horizon",
+          "max": 90,
+          "min": 1,
+          "name": "days",
+          "unit": "days"
+        },
+        {
+          "default": 120000,
+          "description": "Whole USD available for new commitments. Existing capacity costs are treated as sunk.",
+          "label": "Port response budget",
+          "max": 100000000,
+          "min": 0,
+          "name": "budget",
+          "unit": "USD"
+        }
+      ],
+      "label": "Port congestion response",
+      "model_version": "1.0.0",
+      "outcome_metrics": [
+        {
+          "id": "ending_queue",
+          "unit": "vessels"
+        },
+        {
+          "id": "modeled_queue_ship_days",
+          "unit": "vessel-days"
+        },
+        {
+          "id": "processed_vessels",
+          "unit": "vessels"
+        },
+        {
+          "id": "diverted_vessels",
+          "unit": "vessels"
+        },
+        {
+          "id": "incremental_cost",
+          "unit": "USD"
+        }
+      ]
+    },
+    {
+      "domain": "energy",
+      "id": "energy-storage-coverage",
+      "inputs": [
+        {
+          "default": 12,
+          "description": "One-hour service and charging steps.",
+          "label": "Planning horizon",
+          "max": 168,
+          "min": 1,
+          "name": "hours",
+          "unit": "hours"
+        },
+        {
+          "default": 90,
+          "description": "Constant electric demand.",
+          "label": "Civilian demand",
+          "max": 100000,
+          "min": 0,
+          "name": "demand",
+          "unit": "kW"
+        },
+        {
+          "default": 270,
+          "description": "Initially full, usable rather than nameplate capacity.",
+          "label": "Usable storage",
+          "max": 100000,
+          "min": 0,
+          "name": "initial_charge",
+          "unit": "kWh"
+        },
+        {
+          "default": 45,
+          "description": "Grid power available directly to the load.",
+          "label": "Grid service",
+          "max": 100000,
+          "min": 0,
+          "name": "grid_supply",
+          "unit": "kW"
+        },
+        {
+          "default": 10,
+          "description": "Available to storage, separate from grid service.",
+          "label": "Independent charging supply",
+          "max": 100000,
+          "min": 0,
+          "name": "recharge_power",
+          "unit": "kW"
+        },
+        {
+          "default": 25,
+          "description": "At USD 2 per offered kWh and USD 200 mobilization.",
+          "label": "Temporary supply",
+          "max": 100000,
+          "min": 0,
+          "name": "lease_power",
+          "unit": "kW"
+        },
+        {
+          "default": 1000,
+          "description": "Whole USD available for new commitments. Existing capacity costs are treated as sunk.",
+          "label": "Temporary supply budget",
+          "max": 100000000,
+          "min": 0,
+          "name": "budget",
+          "unit": "USD"
+        }
+      ],
+      "label": "Civilian energy storage coverage",
+      "model_version": "1.0.0",
+      "outcome_metrics": [
+        {
+          "id": "covered_kwh",
+          "unit": "kWh"
+        },
+        {
+          "id": "unserved_kwh",
+          "unit": "kWh"
+        },
+        {
+          "id": "discharged_kwh",
+          "unit": "kWh"
+        },
+        {
+          "id": "remaining_storage_kwh",
+          "unit": "kWh"
+        },
+        {
+          "id": "incremental_cost",
+          "unit": "USD"
+        }
+      ]
+    },
+    {
+      "domain": "civilian-relief-logistics",
+      "id": "civilian-relief-cargo",
+      "inputs": [
+        {
+          "default": 120,
+          "description": "Aggregate food, water and relief cargo demand.",
+          "label": "Requested civilian cargo",
+          "max": 100000,
+          "min": 0,
+          "name": "required_tonnes",
+          "unit": "metric tonnes"
+        },
+        {
+          "default": 8,
+          "description": "Uniform safe payload within the exercise.",
+          "label": "Usable payload per trip",
+          "max": 100000,
+          "min": 1,
+          "name": "trip_capacity",
+          "unit": "metric tonnes/trip"
+        },
+        {
+          "default": 9,
+          "description": "Already scheduled trips.",
+          "label": "Available local trips",
+          "max": 10000,
+          "min": 0,
+          "name": "local_trips",
+          "unit": "trips"
+        },
+        {
+          "default": 9,
+          "description": "Additional civilian trips cost USD 400 each.",
+          "label": "Contractible trips",
+          "max": 10000,
+          "min": 0,
+          "name": "contract_trips",
+          "unit": "trips"
+        },
+        {
+          "default": 1600,
+          "description": "Whole USD available for new commitments. Existing capacity costs are treated as sunk.",
+          "label": "Cargo commitment budget",
+          "max": 100000000,
+          "min": 0,
+          "name": "budget",
+          "unit": "USD"
+        }
+      ],
+      "label": "Humanitarian cargo capacity",
+      "model_version": "1.0.0",
+      "outcome_metrics": [
+        {
+          "id": "delivered_tonnes",
+          "unit": "metric tonnes"
+        },
+        {
+          "id": "unmet_tonnes",
+          "unit": "metric tonnes"
+        },
+        {
+          "id": "contracted_trips",
+          "unit": "trips"
+        },
+        {
+          "id": "incremental_cost",
+          "unit": "USD"
+        }
+      ]
+    },
+    {
+      "domain": "transportation",
+      "id": "transport-disruption",
+      "inputs": [
+        {
+          "default": 820,
+          "description": "Unique passengers in the analysis window.",
+          "label": "Passenger demand",
+          "max": 100000,
+          "min": 0,
+          "name": "passengers",
+          "unit": "people"
+        },
+        {
+          "default": 410,
+          "description": "Uninterrupted service capacity.",
+          "label": "Operating service seats",
+          "max": 100000,
+          "min": 0,
+          "name": "base_capacity",
+          "unit": "seats"
+        },
+        {
+          "default": 260,
+          "description": "Seats cost USD 8 per boarded passenger.",
+          "label": "Detour service seats",
+          "max": 100000,
+          "min": 0,
+          "name": "detour_capacity",
+          "unit": "seats"
+        },
+        {
+          "default": 290,
+          "description": "Seats cost USD 16 per boarded passenger.",
+          "label": "Supplemental shuttle seats",
+          "max": 100000,
+          "min": 0,
+          "name": "shuttle_capacity",
+          "unit": "seats"
+        },
+        {
+          "default": 4200,
+          "description": "Whole USD available for new commitments. Existing capacity costs are treated as sunk.",
+          "label": "New service budget",
+          "max": 100000000,
+          "min": 0,
+          "name": "budget",
+          "unit": "USD"
+        }
+      ],
+      "label": "Passenger transport disruption",
+      "model_version": "1.0.0",
+      "outcome_metrics": [
+        {
+          "id": "served_passengers",
+          "unit": "people"
+        },
+        {
+          "id": "delayed_passengers",
+          "unit": "people"
+        },
+        {
+          "id": "detour_passengers",
+          "unit": "people"
+        },
+        {
+          "id": "shuttle_passengers",
+          "unit": "people"
+        },
+        {
+          "id": "incremental_cost",
+          "unit": "USD"
+        }
+      ]
+    },
+    {
+      "domain": "manufacturing",
+      "id": "manufacturing-inventory",
+      "inputs": [
+        {
+          "default": 14,
+          "description": "Central estimate with −3/+3-day stress paths.",
+          "label": "Central outage duration",
+          "max": 90,
+          "min": 0,
+          "name": "days",
+          "unit": "days"
+        },
+        {
+          "default": 600,
+          "description": "Interchangeable modeled units.",
+          "label": "Starting inventory",
+          "max": 100000,
+          "min": 0,
+          "name": "stock",
+          "unit": "lots"
+        },
+        {
+          "default": 800,
+          "description": "Upfront order limit.",
+          "label": "Qualified backup capacity",
+          "max": 100000,
+          "min": 0,
+          "name": "capacity",
+          "unit": "lots"
+        }
+      ],
+      "label": "Manufacturing inventory reference",
+      "model_version": "atlas-inventory-1",
+      "outcome_metrics": [
+        {
+          "id": "ordered_lots",
+          "unit": "lots"
+        },
+        {
+          "id": "expected_cost",
+          "unit": "USD"
+        },
+        {
+          "id": "modeled_savings",
+          "unit": "USD"
+        }
+      ]
+    }
+  ],
+  "versions": [
+    "atlas-inventory-1",
+    "routing-v1"
+  ],
+  "weights_included": false
+}

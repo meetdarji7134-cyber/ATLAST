@@ -1,0 +1,62 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.0",
+  "startup_ms": 100.58,
+  "sampled_server_rss_mib": 39.22,
+  "routes": {
+    "global_overview_html": {
+      "requests": 200,
+      "p50_ms": 1.874,
+      "p95_ms": 2.593,
+      "response_bytes": 16306
+    },
+    "global_snapshot_json": {
+      "requests": 200,
+      "p50_ms": 3.297,
+      "p95_ms": 8.942,
+      "response_bytes": 155420
+    },
+    "global_analyst_json": {
+      "requests": 200,
+      "p50_ms": 2.328,
+      "p95_ms": 3.224,
+      "response_bytes": 1415
+    },
+    "global_scenario_catalog_json": {
+      "requests": 200,
+      "p50_ms": 1.603,
+      "p95_ms": 2.301,
+      "response_bytes": 12004
+    },
+    "workspace_html": {
+      "requests": 200,
+      "p50_ms": 1.803,
+      "p95_ms": 3.571,
+      "response_bytes": 30084
+    },
+    "case_json": {
+      "requests": 200,
+      "p50_ms": 1.055,
+      "p95_ms": 1.62,
+      "response_bytes": 24851
+    },
+    "global_html": {
+      "requests": 200,
+      "p50_ms": 2.151,
+      "p95_ms": 4.141,
+      "response_bytes": 20597
+    },
+    "investigation_json": {
+      "requests": 200,
+      "p50_ms": 1.342,
+      "p95_ms": 2.412,
+      "response_bytes": 5180
+    },
+    "simulation_lab_json": {
+      "requests": 200,
+      "p50_ms": 7.055,
+      "p95_ms": 12.416,
+      "response_bytes": 20801
+    }
+  }
+}

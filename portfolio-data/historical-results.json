@@ -1,0 +1,2029 @@
+[
+  {
+    "case_id": "location-portugal",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "available",
+        "infrastructure": "available",
+        "maritime": "available",
+        "natural-hazards": "available",
+        "news": "available",
+        "public-events": "available",
+        "scheduled-events": "unavailable",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Portugal",
+      "scope": "country"
+    },
+    "evidence_refs": [
+      "location-portugal/ecb-eur-usd-april-2025",
+      "location-portugal/fao-movements-2024",
+      "location-portugal/fao-passengers-2024",
+      "location-portugal/fao-reference",
+      "location-portugal/faro-aggregate-nov-2024",
+      "location-portugal/faro-port-reference",
+      "location-portugal/faro-ship-calls-nov-2024",
+      "location-portugal/faro-tonnage-nov-2024",
+      "location-portugal/leixoes-aggregate-nov-2024",
+      "location-portugal/leixoes-teu-nov-2024",
+      "location-portugal/lis-movements-2024",
+      "location-portugal/lis-passengers-2024",
+      "location-portugal/lis-reference",
+      "location-portugal/lisbon-airport-report",
+      "location-portugal/lisbon-container-change-2024",
+      "location-portugal/lisbon-port-reference",
+      "location-portugal/lisbon-ship-calls-nov-2024",
+      "location-portugal/lisbon-throughput-2024",
+      "location-portugal/new-lisbon-airport",
+      "location-portugal/opo-movements-2024",
+      "location-portugal/opo-passengers-2024",
+      "location-portugal/opo-reference",
+      "location-portugal/porto-port-reference",
+      "location-portugal/porto-ship-calls-nov-2024",
+      "location-portugal/portugal-election",
+      "location-portugal/portugal-mainland-port-flow",
+      "location-portugal/portugal-national-gdp-2024",
+      "location-portugal/portugal-rail-plan",
+      "location-portugal/pt-martinho-march-2025",
+      "location-portugal/sines-2024",
+      "location-portugal/vinci-ana-network"
+    ]
+  },
+  {
+    "case_id": "location-lisbon",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "available",
+        "infrastructure": "available",
+        "maritime": "available",
+        "natural-hazards": "available",
+        "news": "available",
+        "public-events": "available",
+        "scheduled-events": "unavailable",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Lisbon",
+      "scope": "city"
+    },
+    "evidence_refs": [
+      "location-lisbon/ecb-eur-usd-april-2025",
+      "location-lisbon/lis-movements-2024",
+      "location-lisbon/lis-passengers-2024",
+      "location-lisbon/lis-reference",
+      "location-lisbon/lisbon-airport-report",
+      "location-lisbon/lisbon-container-change-2024",
+      "location-lisbon/lisbon-port-reference",
+      "location-lisbon/lisbon-ship-calls-nov-2024",
+      "location-lisbon/lisbon-throughput-2024",
+      "location-lisbon/new-lisbon-airport",
+      "location-lisbon/portugal-election",
+      "location-lisbon/portugal-mainland-port-flow",
+      "location-lisbon/portugal-national-gdp-2024",
+      "location-lisbon/pt-martinho-march-2025",
+      "location-lisbon/sines-2024",
+      "location-lisbon/vinci-ana-network"
+    ]
+  },
+  {
+    "case_id": "location-porto",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "available",
+        "infrastructure": "available",
+        "maritime": "available",
+        "natural-hazards": "available",
+        "news": "available",
+        "public-events": "unavailable",
+        "scheduled-events": "unavailable",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Porto",
+      "scope": "city"
+    },
+    "evidence_refs": [
+      "location-porto/ecb-eur-usd-april-2025",
+      "location-porto/leixoes-aggregate-nov-2024",
+      "location-porto/leixoes-teu-nov-2024",
+      "location-porto/opo-movements-2024",
+      "location-porto/opo-passengers-2024",
+      "location-porto/opo-reference",
+      "location-porto/porto-port-reference",
+      "location-porto/porto-ship-calls-nov-2024",
+      "location-porto/portugal-election",
+      "location-porto/portugal-mainland-port-flow",
+      "location-porto/portugal-national-gdp-2024",
+      "location-porto/portugal-rail-plan",
+      "location-porto/pt-martinho-march-2025",
+      "location-porto/sines-2024",
+      "location-porto/vinci-ana-network"
+    ]
+  },
+  {
+    "case_id": "location-faro",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "unavailable",
+        "infrastructure": "available",
+        "maritime": "available",
+        "natural-hazards": "available",
+        "news": "available",
+        "public-events": "unavailable",
+        "scheduled-events": "unavailable",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Faro",
+      "scope": "city"
+    },
+    "evidence_refs": [
+      "location-faro/ecb-eur-usd-april-2025",
+      "location-faro/fao-movements-2024",
+      "location-faro/fao-passengers-2024",
+      "location-faro/fao-reference",
+      "location-faro/faro-aggregate-nov-2024",
+      "location-faro/faro-port-reference",
+      "location-faro/faro-ship-calls-nov-2024",
+      "location-faro/faro-tonnage-nov-2024",
+      "location-faro/portugal-election",
+      "location-faro/portugal-mainland-port-flow",
+      "location-faro/portugal-national-gdp-2024",
+      "location-faro/pt-martinho-march-2025",
+      "location-faro/sines-2024",
+      "location-faro/vinci-ana-network"
+    ]
+  },
+  {
+    "case_id": "location-netherlands",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "available",
+        "infrastructure": "available",
+        "maritime": "available",
+        "natural-hazards": "available",
+        "news": "unavailable",
+        "public-events": "unavailable",
+        "scheduled-events": "available",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Netherlands",
+      "scope": "country"
+    },
+    "evidence_refs": [
+      "location-netherlands/ams-destinations-2024",
+      "location-netherlands/ams-europe-2024",
+      "location-netherlands/ams-intercontinental-2024",
+      "location-netherlands/ams-movements-2024",
+      "location-netherlands/ams-passengers-2024",
+      "location-netherlands/ams-reference",
+      "location-netherlands/amsterdam-op-de-ring",
+      "location-netherlands/ecb-eur-usd-april-2025",
+      "location-netherlands/ein-all-movements-2024",
+      "location-netherlands/ein-destinations-2024",
+      "location-netherlands/ein-movements-2024",
+      "location-netherlands/ein-passengers-2024",
+      "location-netherlands/ein-reference",
+      "location-netherlands/knmi-earthquakes-2024",
+      "location-netherlands/knmi-heavy-storms-2024",
+      "location-netherlands/netherlands-exports-volume-dec",
+      "location-netherlands/netherlands-national-gdp-2024",
+      "location-netherlands/rotterdam-emission-zone",
+      "location-netherlands/rotterdam-inland-calls-2024",
+      "location-netherlands/rotterdam-port-reference",
+      "location-netherlands/rotterdam-ship-calls-2024",
+      "location-netherlands/rotterdam-teu-2024",
+      "location-netherlands/rotterdam-throughput-2024",
+      "location-netherlands/rtm-airport-destinations-2024",
+      "location-netherlands/rtm-movements-2024",
+      "location-netherlands/rtm-passenger-load-factor",
+      "location-netherlands/rtm-passengers-2024",
+      "location-netherlands/rtm-reference",
+      "location-netherlands/schiphol-network-movements"
+    ]
+  },
+  {
+    "case_id": "location-rotterdam",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "available",
+        "infrastructure": "available",
+        "maritime": "available",
+        "natural-hazards": "available",
+        "news": "unavailable",
+        "public-events": "unavailable",
+        "scheduled-events": "unavailable",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Rotterdam",
+      "scope": "city"
+    },
+    "evidence_refs": [
+      "location-rotterdam/ecb-eur-usd-april-2025",
+      "location-rotterdam/knmi-earthquakes-2024",
+      "location-rotterdam/knmi-heavy-storms-2024",
+      "location-rotterdam/netherlands-exports-volume-dec",
+      "location-rotterdam/netherlands-national-gdp-2024",
+      "location-rotterdam/rotterdam-emission-zone",
+      "location-rotterdam/rotterdam-inland-calls-2024",
+      "location-rotterdam/rotterdam-port-reference",
+      "location-rotterdam/rotterdam-ship-calls-2024",
+      "location-rotterdam/rotterdam-teu-2024",
+      "location-rotterdam/rotterdam-throughput-2024",
+      "location-rotterdam/rtm-airport-destinations-2024",
+      "location-rotterdam/rtm-movements-2024",
+      "location-rotterdam/rtm-passenger-load-factor",
+      "location-rotterdam/rtm-passengers-2024",
+      "location-rotterdam/rtm-reference",
+      "location-rotterdam/schiphol-network-movements"
+    ]
+  },
+  {
+    "case_id": "location-amsterdam",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "unavailable",
+        "infrastructure": "available",
+        "maritime": "unavailable",
+        "natural-hazards": "available",
+        "news": "unavailable",
+        "public-events": "unavailable",
+        "scheduled-events": "available",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Amsterdam",
+      "scope": "city"
+    },
+    "evidence_refs": [
+      "location-amsterdam/ams-destinations-2024",
+      "location-amsterdam/ams-europe-2024",
+      "location-amsterdam/ams-intercontinental-2024",
+      "location-amsterdam/ams-movements-2024",
+      "location-amsterdam/ams-passengers-2024",
+      "location-amsterdam/ams-reference",
+      "location-amsterdam/amsterdam-op-de-ring",
+      "location-amsterdam/ecb-eur-usd-april-2025",
+      "location-amsterdam/knmi-earthquakes-2024",
+      "location-amsterdam/knmi-heavy-storms-2024",
+      "location-amsterdam/netherlands-exports-volume-dec",
+      "location-amsterdam/netherlands-national-gdp-2024",
+      "location-amsterdam/schiphol-network-movements"
+    ]
+  },
+  {
+    "case_id": "location-eindhoven",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "data": {
+      "coverage": {
+        "aviation": "available",
+        "currency": "available",
+        "earthquakes": "available",
+        "economics": "available",
+        "forecast": "unavailable",
+        "government": "unavailable",
+        "infrastructure": "available",
+        "maritime": "unavailable",
+        "natural-hazards": "available",
+        "news": "unavailable",
+        "public-events": "unavailable",
+        "scheduled-events": "unavailable",
+        "trade": "available",
+        "weather": "unavailable"
+      },
+      "place": "Eindhoven",
+      "scope": "city"
+    },
+    "evidence_refs": [
+      "location-eindhoven/ecb-eur-usd-april-2025",
+      "location-eindhoven/ein-all-movements-2024",
+      "location-eindhoven/ein-destinations-2024",
+      "location-eindhoven/ein-movements-2024",
+      "location-eindhoven/ein-passengers-2024",
+      "location-eindhoven/ein-reference",
+      "location-eindhoven/knmi-earthquakes-2024",
+      "location-eindhoven/knmi-heavy-storms-2024",
+      "location-eindhoven/netherlands-exports-volume-dec",
+      "location-eindhoven/netherlands-national-gdp-2024",
+      "location-eindhoven/schiphol-network-movements"
+    ]
+  },
+  {
+    "case_id": "hualien-2024",
+    "cutoff": "2024-04-04T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "tsmc-fab-tools",
+          "label": "Full recovery of TSMC fab tools",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "tsmc-disaster-loss-twd",
+          "label": "TSMC recognized earthquake loss net of insurance, Q2 2024",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "TWD"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "hualien-2024/usgs-hualien-feature"
+    ]
+  },
+  {
+    "case_id": "hualien-2024",
+    "cutoff": "2024-04-19T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "tsmc-fab-tools",
+          "label": "Full recovery of TSMC fab tools",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": false,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": [
+            0,
+            3
+          ],
+          "reported_outcome": {
+            "available_at": "2024-04-19T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "e8b8f022a48596121e7dce08162947e6f0cbbfa88803b6aea8ca1aeafdd727c2",
+            "description": "Company-reported upper bound of three days. Exact restoration time and shipment status were not supplied.",
+            "lower": "2024-04-03",
+            "source_id": "tsmc-april-call",
+            "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2024-04/34ff75e23e53246302ce3a8d90d0423c57c6b120/TSMC%201Q24%20Transcript.pdf#page=5",
+            "target": "tsmc-fab-tools",
+            "upper": "2024-04-06"
+          },
+          "scored": true,
+          "status": "outcome_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2024-04-19T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "fc53cf35f0a841e66a1c2730880da3452e1d1237d674baac697a0a5cbd300bda",
+            "description": "Approximate company estimate, net of insurance and scoped to Q2 recognition.",
+            "lower": 3000000000,
+            "source_id": "tsmc-april-estimate",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/R41.htm",
+            "target": "tsmc-disaster-loss-twd",
+            "upper": 3000000000
+          },
+          "forecast_history": [
+            {
+              "available_at": "2024-04-19T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "fc53cf35f0a841e66a1c2730880da3452e1d1237d674baac697a0a5cbd300bda",
+              "description": "Approximate company estimate, net of insurance and scoped to Q2 recognition.",
+              "lower": 3000000000,
+              "source_id": "tsmc-april-estimate",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/R41.htm",
+              "target": "tsmc-disaster-loss-twd",
+              "upper": 3000000000
+            }
+          ],
+          "id": "tsmc-disaster-loss-twd",
+          "label": "TSMC recognized earthquake loss net of insurance, Q2 2024",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "forecast_only",
+          "unit": "TWD"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "hualien-2024/tsmc-april-call",
+      "hualien-2024/tsmc-april-estimate",
+      "hualien-2024/usgs-hualien-feature"
+    ]
+  },
+  {
+    "case_id": "hualien-2024",
+    "cutoff": "2024-08-15T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "tsmc-fab-tools",
+          "label": "Full recovery of TSMC fab tools",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": false,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": [
+            0,
+            3
+          ],
+          "reported_outcome": {
+            "available_at": "2024-04-19T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "e8b8f022a48596121e7dce08162947e6f0cbbfa88803b6aea8ca1aeafdd727c2",
+            "description": "Company-reported upper bound of three days. Exact restoration time and shipment status were not supplied.",
+            "lower": "2024-04-03",
+            "source_id": "tsmc-april-call",
+            "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2024-04/34ff75e23e53246302ce3a8d90d0423c57c6b120/TSMC%201Q24%20Transcript.pdf#page=5",
+            "target": "tsmc-fab-tools",
+            "upper": "2024-04-06"
+          },
+          "scored": true,
+          "status": "outcome_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2024-04-19T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "fc53cf35f0a841e66a1c2730880da3452e1d1237d674baac697a0a5cbd300bda",
+            "description": "Approximate company estimate, net of insurance and scoped to Q2 recognition.",
+            "lower": 3000000000,
+            "source_id": "tsmc-april-estimate",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/R41.htm",
+            "target": "tsmc-disaster-loss-twd",
+            "upper": 3000000000
+          },
+          "forecast_history": [
+            {
+              "available_at": "2024-04-19T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "fc53cf35f0a841e66a1c2730880da3452e1d1237d674baac697a0a5cbd300bda",
+              "description": "Approximate company estimate, net of insurance and scoped to Q2 recognition.",
+              "lower": 3000000000,
+              "source_id": "tsmc-april-estimate",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/R41.htm",
+              "target": "tsmc-disaster-loss-twd",
+              "upper": 3000000000
+            }
+          ],
+          "id": "tsmc-disaster-loss-twd",
+          "label": "TSMC recognized earthquake loss net of insurance, Q2 2024",
+          "metrics": {
+            "same_rounded_disclosed_amount": true
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": {
+            "available_at": "2024-08-15T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "925ed0082e8aec50994db6f10e054107a70fe77f76f2e2ff357d975261324793",
+            "description": "Approximate consolidated recognized Q2 loss, net of insurance.",
+            "lower": 3000000000,
+            "source_id": "tsmc-august-loss",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm",
+            "target": "tsmc-disaster-loss-twd",
+            "upper": 3000000000
+          },
+          "scored": true,
+          "status": "comparison_available",
+          "unit": "TWD"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "hualien-2024/tsmc-april-call",
+      "hualien-2024/tsmc-april-estimate",
+      "hualien-2024/tsmc-august-loss",
+      "hualien-2024/usgs-hualien-feature",
+      "hualien-2024/usgs-hualien-reviewed"
+    ]
+  },
+  {
+    "case_id": "naka-2011",
+    "cutoff": "2011-03-12T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "JPY"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": []
+  },
+  {
+    "case_id": "naka-2011",
+    "cutoff": "2011-03-30T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": {
+            "available_at": "2011-03-30T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+            "description": "Limited operations projected for July, without a line-specific commitment.",
+            "lower": "2011-07-01",
+            "source_id": "renesas-march-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+            "target": "naka-first",
+            "upper": "2011-07-31"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-03-30T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+              "description": "Limited operations projected for July, without a line-specific commitment.",
+              "lower": "2011-07-01",
+              "source_id": "renesas-march-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+              "target": "naka-first",
+              "upper": "2011-07-31"
+            }
+          ],
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "metrics": {},
+          "predicted_days": [
+            112,
+            142
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "JPY"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "naka-2011/renesas-march-update"
+    ]
+  },
+  {
+    "case_id": "naka-2011",
+    "cutoff": "2011-04-23T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": {
+            "available_at": "2011-03-30T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+            "description": "Limited operations projected for July, without a line-specific commitment.",
+            "lower": "2011-07-01",
+            "source_id": "renesas-march-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+            "target": "naka-first",
+            "upper": "2011-07-31"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-03-30T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+              "description": "Limited operations projected for July, without a line-specific commitment.",
+              "lower": "2011-07-01",
+              "source_id": "renesas-march-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+              "target": "naka-first",
+              "upper": "2011-07-31"
+            }
+          ],
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "metrics": {},
+          "predicted_days": [
+            112,
+            142
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-04-23T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "0eb6973222a1865f9322d64d27d3ee594d756b1d360bfca507c111bfd7e4dbf0",
+            "description": "Preliminary 200 mm wafer-input target.",
+            "lower": "2011-06-15",
+            "source_id": "renesas-april-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-200",
+            "upper": "2011-06-15"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-04-23T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "0eb6973222a1865f9322d64d27d3ee594d756b1d360bfca507c111bfd7e4dbf0",
+              "description": "Preliminary 200 mm wafer-input target.",
+              "lower": "2011-06-15",
+              "source_id": "renesas-april-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-15"
+            }
+          ],
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            96,
+            96
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": null,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "JPY"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "naka-2011/renesas-april-update",
+      "naka-2011/renesas-march-update"
+    ]
+  },
+  {
+    "case_id": "naka-2011",
+    "cutoff": "2011-05-12T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": {
+            "available_at": "2011-03-30T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+            "description": "Limited operations projected for July, without a line-specific commitment.",
+            "lower": "2011-07-01",
+            "source_id": "renesas-march-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+            "target": "naka-first",
+            "upper": "2011-07-31"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-03-30T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+              "description": "Limited operations projected for July, without a line-specific commitment.",
+              "lower": "2011-07-01",
+              "source_id": "renesas-march-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+              "target": "naka-first",
+              "upper": "2011-07-31"
+            }
+          ],
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "metrics": {},
+          "predicted_days": [
+            112,
+            142
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "Revised 200 mm wafer-input target.",
+            "lower": "2011-06-01",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-200",
+            "upper": "2011-06-01"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-04-23T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "0eb6973222a1865f9322d64d27d3ee594d756b1d360bfca507c111bfd7e4dbf0",
+              "description": "Preliminary 200 mm wafer-input target.",
+              "lower": "2011-06-15",
+              "source_id": "renesas-april-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-15"
+            },
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "Revised 200 mm wafer-input target.",
+              "lower": "2011-06-01",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-01"
+            }
+          ],
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            82,
+            82
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "300 mm wafer-input target.",
+            "lower": "2011-06-06",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-300",
+            "upper": "2011-06-06"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "300 mm wafer-input target.",
+              "lower": "2011-06-06",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-300",
+              "upper": "2011-06-06"
+            }
+          ],
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": null,
+            "point_forecast_errors": [],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            87,
+            87
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": true,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "End-of-October shipment-capacity target including alternative production.",
+            "lower": "2011-10-31",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-shipments",
+            "upper": "2011-10-31"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "End-of-October shipment-capacity target including alternative production.",
+              "lower": "2011-10-31",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-shipments",
+              "upper": "2011-10-31"
+            }
+          ],
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "metrics": {},
+          "predicted_days": [
+            234,
+            234
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "JPY"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "naka-2011/renesas-april-update",
+      "naka-2011/renesas-march-update",
+      "naka-2011/renesas-may-update"
+    ]
+  },
+  {
+    "case_id": "naka-2011",
+    "cutoff": "2011-06-11T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": {
+            "available_at": "2011-03-30T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+            "description": "Limited operations projected for July, without a line-specific commitment.",
+            "lower": "2011-07-01",
+            "source_id": "renesas-march-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+            "target": "naka-first",
+            "upper": "2011-07-31"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-03-30T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+              "description": "Limited operations projected for July, without a line-specific commitment.",
+              "lower": "2011-07-01",
+              "source_id": "renesas-march-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+              "target": "naka-first",
+              "upper": "2011-07-31"
+            }
+          ],
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "metrics": {},
+          "predicted_days": [
+            112,
+            142
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "Revised 200 mm wafer-input target.",
+            "lower": "2011-06-01",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-200",
+            "upper": "2011-06-01"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-04-23T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "0eb6973222a1865f9322d64d27d3ee594d756b1d360bfca507c111bfd7e4dbf0",
+              "description": "Preliminary 200 mm wafer-input target.",
+              "lower": "2011-06-15",
+              "source_id": "renesas-april-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-15"
+            },
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "Revised 200 mm wafer-input target.",
+              "lower": "2011-06-01",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-01"
+            }
+          ],
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": true,
+            "point_forecast_errors": [
+              {
+                "absolute_error_days": 14,
+                "error_days": 14,
+                "source_id": "renesas-april-update"
+              },
+              {
+                "absolute_error_days": 0,
+                "error_days": 0,
+                "source_id": "renesas-may-update"
+              }
+            ],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            82,
+            82
+          ],
+          "reported_days": [
+            82,
+            82
+          ],
+          "reported_outcome": {
+            "available_at": "2011-06-11T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+            "description": "Company-reported first day back at mass production on the 200 mm line.",
+            "lower": "2011-06-01",
+            "source_id": "renesas-june-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+            "target": "naka-200",
+            "upper": "2011-06-01"
+          },
+          "scored": true,
+          "status": "comparison_available",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "300 mm wafer-input target.",
+            "lower": "2011-06-06",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-300",
+            "upper": "2011-06-06"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "300 mm wafer-input target.",
+              "lower": "2011-06-06",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-300",
+              "upper": "2011-06-06"
+            }
+          ],
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": true,
+            "point_forecast_errors": [
+              {
+                "absolute_error_days": 0,
+                "error_days": 0,
+                "source_id": "renesas-may-update"
+              }
+            ],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            87,
+            87
+          ],
+          "reported_days": [
+            87,
+            87
+          ],
+          "reported_outcome": {
+            "available_at": "2011-06-11T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+            "description": "Company-reported first day back at mass production on the 300 mm line.",
+            "lower": "2011-06-06",
+            "source_id": "renesas-june-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+            "target": "naka-300",
+            "upper": "2011-06-06"
+          },
+          "scored": true,
+          "status": "comparison_available",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-06-11T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+            "description": "End-of-September shipment-capacity target. Actual fulfillment remains unknown.",
+            "lower": "2011-09-30",
+            "source_id": "renesas-june-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+            "target": "naka-shipments",
+            "upper": "2011-09-30"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "End-of-October shipment-capacity target including alternative production.",
+              "lower": "2011-10-31",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-shipments",
+              "upper": "2011-10-31"
+            },
+            {
+              "available_at": "2011-06-11T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+              "description": "End-of-September shipment-capacity target. Actual fulfillment remains unknown.",
+              "lower": "2011-09-30",
+              "source_id": "renesas-june-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+              "target": "naka-shipments",
+              "upper": "2011-09-30"
+            }
+          ],
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "metrics": {},
+          "predicted_days": [
+            203,
+            203
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "unknown",
+          "unit": "JPY"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "naka-2011/renesas-april-update",
+      "naka-2011/renesas-june-update",
+      "naka-2011/renesas-march-update",
+      "naka-2011/renesas-may-update"
+    ]
+  },
+  {
+    "case_id": "naka-2011",
+    "cutoff": "2011-08-03T00:00:00Z",
+    "data": {
+      "evaluation": [
+        {
+          "comparable_forecast": {
+            "available_at": "2011-03-30T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+            "description": "Limited operations projected for July, without a line-specific commitment.",
+            "lower": "2011-07-01",
+            "source_id": "renesas-march-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+            "target": "naka-first",
+            "upper": "2011-07-31"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-03-30T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+              "description": "Limited operations projected for July, without a line-specific commitment.",
+              "lower": "2011-07-01",
+              "source_id": "renesas-march-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+              "target": "naka-first",
+              "upper": "2011-07-31"
+            }
+          ],
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "metrics": {},
+          "predicted_days": [
+            112,
+            142
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "Revised 200 mm wafer-input target.",
+            "lower": "2011-06-01",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-200",
+            "upper": "2011-06-01"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-04-23T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "0eb6973222a1865f9322d64d27d3ee594d756b1d360bfca507c111bfd7e4dbf0",
+              "description": "Preliminary 200 mm wafer-input target.",
+              "lower": "2011-06-15",
+              "source_id": "renesas-april-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-15"
+            },
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "Revised 200 mm wafer-input target.",
+              "lower": "2011-06-01",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-200",
+              "upper": "2011-06-01"
+            }
+          ],
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": true,
+            "point_forecast_errors": [
+              {
+                "absolute_error_days": 14,
+                "error_days": 14,
+                "source_id": "renesas-april-update"
+              },
+              {
+                "absolute_error_days": 0,
+                "error_days": 0,
+                "source_id": "renesas-may-update"
+              }
+            ],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            82,
+            82
+          ],
+          "reported_days": [
+            82,
+            82
+          ],
+          "reported_outcome": {
+            "available_at": "2011-06-11T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+            "description": "Company-reported first day back at mass production on the 200 mm line.",
+            "lower": "2011-06-01",
+            "source_id": "renesas-june-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+            "target": "naka-200",
+            "upper": "2011-06-01"
+          },
+          "scored": true,
+          "status": "comparison_available",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-05-12T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+            "description": "300 mm wafer-input target.",
+            "lower": "2011-06-06",
+            "source_id": "renesas-may-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+            "target": "naka-300",
+            "upper": "2011-06-06"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "300 mm wafer-input target.",
+              "lower": "2011-06-06",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-300",
+              "upper": "2011-06-06"
+            }
+          ],
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "metrics": {
+            "baseline_days": 14,
+            "baseline_delayed": true,
+            "documented_forecast_delayed": true,
+            "outcome_delayed": true,
+            "point_forecast_errors": [
+              {
+                "absolute_error_days": 0,
+                "error_days": 0,
+                "source_id": "renesas-may-update"
+              }
+            ],
+            "threshold_days": 7
+          },
+          "predicted_days": [
+            87,
+            87
+          ],
+          "reported_days": [
+            87,
+            87
+          ],
+          "reported_outcome": {
+            "available_at": "2011-06-11T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+            "description": "Company-reported first day back at mass production on the 300 mm line.",
+            "lower": "2011-06-06",
+            "source_id": "renesas-june-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+            "target": "naka-300",
+            "upper": "2011-06-06"
+          },
+          "scored": true,
+          "status": "comparison_available",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": {
+            "available_at": "2011-06-11T00:00:00Z",
+            "category": "forecast",
+            "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+            "description": "End-of-September shipment-capacity target. Actual fulfillment remains unknown.",
+            "lower": "2011-09-30",
+            "source_id": "renesas-june-update",
+            "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+            "target": "naka-shipments",
+            "upper": "2011-09-30"
+          },
+          "forecast_history": [
+            {
+              "available_at": "2011-05-12T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+              "description": "End-of-October shipment-capacity target including alternative production.",
+              "lower": "2011-10-31",
+              "source_id": "renesas-may-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+              "target": "naka-shipments",
+              "upper": "2011-10-31"
+            },
+            {
+              "available_at": "2011-06-11T00:00:00Z",
+              "category": "forecast",
+              "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+              "description": "End-of-September shipment-capacity target. Actual fulfillment remains unknown.",
+              "lower": "2011-09-30",
+              "source_id": "renesas-june-update",
+              "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+              "target": "naka-shipments",
+              "upper": "2011-09-30"
+            }
+          ],
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "metrics": {},
+          "predicted_days": [
+            203,
+            203
+          ],
+          "reported_days": null,
+          "reported_outcome": null,
+          "scored": false,
+          "status": "forecast_only",
+          "unit": "local_calendar_date"
+        },
+        {
+          "comparable_forecast": null,
+          "forecast_history": [],
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "metrics": {},
+          "predicted_days": null,
+          "reported_days": null,
+          "reported_outcome": {
+            "available_at": "2011-08-03T00:00:00Z",
+            "category": "outcome",
+            "content_digest": "f5264b8bb987ea063ecc4c81d5a13e8d048156a8e407c6cb4e3aec339afb33ee",
+            "description": "Group-level reporting-period figure, not a Naka-only expense.",
+            "lower": 11857000000,
+            "source_id": "renesas-august-loss",
+            "source_url": "https://www.renesas.com/en/about/newsroom/notice-concerning-recording-special-loss-resulting-great-east-japan-earthquake-0",
+            "target": "renesas-disaster-loss-jpy",
+            "upper": 11857000000
+          },
+          "scored": false,
+          "status": "outcome_only",
+          "unit": "JPY"
+        }
+      ],
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "naka-2011/renesas-april-update",
+      "naka-2011/renesas-august-loss",
+      "naka-2011/renesas-june-update",
+      "naka-2011/renesas-march-update",
+      "naka-2011/renesas-may-update"
+    ]
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "cutoff": "2021-03-20T12:00:00Z",
+    "data": {
+      "evaluation": null,
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "naka-fire-2021/renesas-first-fire"
+    ]
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "cutoff": "2021-06-02T12:00:00Z",
+    "data": {
+      "evaluation": null,
+      "forecasts": [],
+      "reported": [
+        {
+          "available_at": "2021-06-02T12:00:00Z",
+          "classification": "company-reported",
+          "effective_at": "2021-05-31T14:59:59Z",
+          "evidence_id": "renesas-june-capacity",
+          "label": "N3 production capacity relative to pre-fire",
+          "role": "reported-outcome",
+          "unit": "percent-capacity",
+          "value": 88
+        }
+      ]
+    },
+    "evidence_refs": [
+      "naka-fire-2021/renesas-first-fire",
+      "naka-fire-2021/renesas-june-capacity"
+    ]
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "cutoff": "2021-11-16T12:00:00Z",
+    "data": {
+      "evaluation": null,
+      "forecasts": [],
+      "reported": [
+        {
+          "available_at": "2021-06-02T12:00:00Z",
+          "classification": "company-reported",
+          "effective_at": "2021-05-31T14:59:59Z",
+          "evidence_id": "renesas-june-capacity",
+          "label": "N3 production capacity relative to pre-fire",
+          "role": "reported-outcome",
+          "unit": "percent-capacity",
+          "value": 88
+        },
+        {
+          "available_at": "2021-11-16T12:00:00Z",
+          "classification": "company-reported",
+          "effective_at": "2021-11-15T00:00:00Z",
+          "evidence_id": "renesas-recertification",
+          "label": "N3 production capacity relative to pre-fire",
+          "role": "reported-outcome",
+          "unit": "percent-capacity",
+          "value": 100
+        }
+      ]
+    },
+    "evidence_refs": [
+      "naka-fire-2021/renesas-first-fire",
+      "naka-fire-2021/renesas-june-capacity",
+      "naka-fire-2021/renesas-recertification"
+    ]
+  },
+  {
+    "case_id": "panama-drought-2023",
+    "cutoff": "2023-10-31T12:00:00Z",
+    "data": {
+      "evaluation": null,
+      "forecasts": [
+        {
+          "available_at": "2023-10-31T12:00:00Z",
+          "classification": "authority-reported",
+          "evidence_id": "acp-october-plan",
+          "label": "Scheduled daily transit capacity from mid-January",
+          "role": "forecast",
+          "unit": "transits-per-day",
+          "value": 20
+        }
+      ],
+      "reported": []
+    },
+    "evidence_refs": [
+      "panama-drought-2023/acp-october-plan"
+    ]
+  },
+  {
+    "case_id": "panama-drought-2023",
+    "cutoff": "2023-12-16T12:00:00Z",
+    "data": {
+      "evaluation": null,
+      "forecasts": [
+        {
+          "available_at": "2023-10-31T12:00:00Z",
+          "classification": "authority-reported",
+          "evidence_id": "acp-october-plan",
+          "label": "Scheduled daily transit capacity from mid-January",
+          "role": "forecast",
+          "unit": "transits-per-day",
+          "value": 20
+        },
+        {
+          "available_at": "2023-12-16T12:00:00Z",
+          "classification": "authority-reported",
+          "evidence_id": "acp-december-revision",
+          "label": "Scheduled daily transit capacity from mid-January",
+          "role": "forecast",
+          "unit": "transits-per-day",
+          "value": 24
+        }
+      ],
+      "reported": []
+    },
+    "evidence_refs": [
+      "panama-drought-2023/acp-december-revision",
+      "panama-drought-2023/acp-october-plan"
+    ]
+  },
+  {
+    "case_id": "panama-drought-2023",
+    "cutoff": "2024-02-10T12:00:00Z",
+    "data": {
+      "evaluation": {
+        "announced_revisions": [
+          {
+            "available_at": "2023-10-31T12:00:00Z",
+            "classification": "authority-reported",
+            "evidence_id": "acp-october-plan",
+            "label": "Scheduled daily transit capacity from mid-January",
+            "role": "forecast",
+            "unit": "transits-per-day",
+            "value": 20
+          },
+          {
+            "available_at": "2023-12-16T12:00:00Z",
+            "classification": "authority-reported",
+            "evidence_id": "acp-december-revision",
+            "label": "Scheduled daily transit capacity from mid-January",
+            "role": "forecast",
+            "unit": "transits-per-day",
+            "value": 24
+          }
+        ],
+        "difference": 4,
+        "evidence_ids": [
+          "acp-october-plan",
+          "acp-january-report"
+        ],
+        "kind": "announced-vs-reported",
+        "label": "Scheduled daily transit capacity from mid-January",
+        "planned": 20,
+        "reported": 24,
+        "unit": "transits-per-day"
+      },
+      "forecasts": [
+        {
+          "available_at": "2023-10-31T12:00:00Z",
+          "classification": "authority-reported",
+          "evidence_id": "acp-october-plan",
+          "label": "Scheduled daily transit capacity from mid-January",
+          "role": "forecast",
+          "unit": "transits-per-day",
+          "value": 20
+        },
+        {
+          "available_at": "2023-12-16T12:00:00Z",
+          "classification": "authority-reported",
+          "evidence_id": "acp-december-revision",
+          "label": "Scheduled daily transit capacity from mid-January",
+          "role": "forecast",
+          "unit": "transits-per-day",
+          "value": 24
+        }
+      ],
+      "reported": [
+        {
+          "available_at": "2024-02-10T12:00:00Z",
+          "classification": "authority-reported",
+          "effective_at": "2024-01-16T05:00:00Z",
+          "evidence_id": "acp-january-report",
+          "label": "Scheduled daily transit capacity from mid-January",
+          "role": "reported-outcome",
+          "unit": "transits-per-day",
+          "value": 24
+        }
+      ]
+    },
+    "evidence_refs": [
+      "panama-drought-2023/acp-december-revision",
+      "panama-drought-2023/acp-january-report",
+      "panama-drought-2023/acp-october-plan"
+    ]
+  },
+  {
+    "case_id": "suez-2021",
+    "cutoff": "2021-03-27T12:00:00Z",
+    "data": {
+      "evaluation": null,
+      "forecasts": [],
+      "reported": []
+    },
+    "evidence_refs": [
+      "suez-2021/imo-closure-26-mar"
+    ]
+  },
+  {
+    "case_id": "suez-2021",
+    "cutoff": "2021-03-29T15:00:00Z",
+    "data": {
+      "evaluation": {
+        "counterfactual": {
+          "assumptions": {
+            "budget_cents": 2500000,
+            "grace_days": 2,
+            "late_cents_per_day": 260000,
+            "reroute_cents": 1200000,
+            "reroute_days": 7,
+            "wait_cents_per_day": 125000,
+            "wait_days": 3
+          },
+          "calculation_trace": [
+            "Wait cash = wait_days × wait_cents_per_day.",
+            "Reroute cash = reroute_cents.",
+            "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+            "Minimize cash plus late cost subject to the cash budget."
+          ],
+          "currency": "USD",
+          "model_version": "routing-v1",
+          "options": [
+            {
+              "cash_cents": 375000,
+              "days": 3,
+              "feasible": true,
+              "id": "wait",
+              "label": "Wait for the original route",
+              "late_cost_cents": 260000,
+              "total_cents": 635000
+            },
+            {
+              "cash_cents": 1200000,
+              "days": 7,
+              "feasible": true,
+              "id": "reroute",
+              "label": "Reroute cargo",
+              "late_cost_cents": 1300000,
+              "total_cents": 2500000
+            }
+          ],
+          "recommendation": "wait",
+          "status": "optimal-for-enumerated-options",
+          "synthetic": true,
+          "units": "USD cents; whole elapsed days"
+        },
+        "elapsed_from_planning_days": 3,
+        "evidence_ids": [
+          "club-refloat-29-mar"
+        ],
+        "kind": "synthetic-counterfactual",
+        "label": "Same synthetic costs with whole days remaining at the planning cutoff"
+      },
+      "forecasts": [],
+      "reported": [
+        {
+          "available_at": "2021-03-29T15:00:00Z",
+          "classification": "company-reported",
+          "effective_at": "2021-03-29T13:00:00Z",
+          "evidence_id": "club-refloat-29-mar",
+          "label": "Grounding-to-refloat interval",
+          "role": "reported-outcome",
+          "unit": "calendar-days",
+          "value": 6
+        }
+      ]
+    },
+    "evidence_refs": [
+      "suez-2021/club-refloat-29-mar",
+      "suez-2021/imo-closure-26-mar"
+    ]
+  },
+  {
+    "case_id": "suez-2021",
+    "cutoff": "2021-04-01T12:00:00Z",
+    "data": {
+      "evaluation": {
+        "counterfactual": {
+          "assumptions": {
+            "budget_cents": 2500000,
+            "grace_days": 2,
+            "late_cents_per_day": 260000,
+            "reroute_cents": 1200000,
+            "reroute_days": 7,
+            "wait_cents_per_day": 125000,
+            "wait_days": 3
+          },
+          "calculation_trace": [
+            "Wait cash = wait_days × wait_cents_per_day.",
+            "Reroute cash = reroute_cents.",
+            "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+            "Minimize cash plus late cost subject to the cash budget."
+          ],
+          "currency": "USD",
+          "model_version": "routing-v1",
+          "options": [
+            {
+              "cash_cents": 375000,
+              "days": 3,
+              "feasible": true,
+              "id": "wait",
+              "label": "Wait for the original route",
+              "late_cost_cents": 260000,
+              "total_cents": 635000
+            },
+            {
+              "cash_cents": 1200000,
+              "days": 7,
+              "feasible": true,
+              "id": "reroute",
+              "label": "Reroute cargo",
+              "late_cost_cents": 1300000,
+              "total_cents": 2500000
+            }
+          ],
+          "recommendation": "wait",
+          "status": "optimal-for-enumerated-options",
+          "synthetic": true,
+          "units": "USD cents; whole elapsed days"
+        },
+        "elapsed_from_planning_days": 3,
+        "evidence_ids": [
+          "club-refloat-29-mar"
+        ],
+        "kind": "synthetic-counterfactual",
+        "label": "Same synthetic costs with whole days remaining at the planning cutoff"
+      },
+      "forecasts": [],
+      "reported": [
+        {
+          "available_at": "2021-03-29T15:00:00Z",
+          "classification": "company-reported",
+          "effective_at": "2021-03-29T13:00:00Z",
+          "evidence_id": "club-refloat-29-mar",
+          "label": "Grounding-to-refloat interval",
+          "role": "reported-outcome",
+          "unit": "calendar-days",
+          "value": 6
+        }
+      ]
+    },
+    "evidence_refs": [
+      "suez-2021/club-refloat-29-mar",
+      "suez-2021/imo-closure-26-mar",
+      "suez-2021/sca-navigation-31-mar"
+    ]
+  }
+]

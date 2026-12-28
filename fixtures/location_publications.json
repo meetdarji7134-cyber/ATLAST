@@ -1,0 +1,1458 @@
+{
+  "format": "atlas.location-publications.v1",
+  "sources": {
+    "vinci": [
+      "VINCI Airports",
+      "https://www.vinci.com/en/newsroom/press-releases/vinci-airports-traffic-december-31-2024",
+      "2025-01-16",
+      "2025-01-17T00:00:00Z"
+    ],
+    "schiphol": [
+      "Royal Schiphol Group",
+      "https://nieuws.schiphol.nl/en/schiphols-performance-and-finances-improve-in-2024/",
+      "2025-02-14",
+      "2025-02-14T07:00:00Z"
+    ],
+    "rtha": [
+      "Rotterdam The Hague Airport",
+      "https://www.rotterdamthehagueairport.nl/nieuws/item/rotterdam-the-hague-airport-verwelkomde-2-24-miljoen-passagiers-in-2024/",
+      "2025-01-08",
+      "2025-01-09T00:00:00Z"
+    ],
+    "ein": [
+      "Eindhoven Airport",
+      "https://www.eindhovenairport.nl/en/news-and-media/eindhoven-airport-welcomed-almost-6-8-million-passengers-in-2024",
+      "2025-01-02",
+      "2025-01-03T00:00:00Z"
+    ],
+    "rotterdam-port": [
+      "Port of Rotterdam Authority",
+      "https://www.portofrotterdam.com/en/news-and-press-releases/cargo-throughput-port-rotterdam-slightly-decreased-2024",
+      "2025-02-21",
+      "2025-02-22T00:00:00Z"
+    ],
+    "lisbon-port": [
+      "Port of Lisbon",
+      "https://www.portodelisboa.pt/pt/-/contentores-no-porto-de-lisboa-cresceram-12-em-2024",
+      "2025-01-28",
+      "2025-01-29T00:00:00Z"
+    ],
+    "rotterdam-calls": [
+      "Port of Rotterdam Authority",
+      "https://www.portofrotterdam.com/en/news-and-press-releases/nautical-annual-figures-2024-harbour-master-focuses-speed-limits-around",
+      "2025-01-27",
+      "2025-01-28T00:00:00Z"
+    ],
+    "pt-ports": [
+      "Portugal Mobility and Transport Authority",
+      "https://www.amt-autoridade.pt/media/4983/relat-_estat_port_nov_2024.pdf",
+      "2025-01-29 (document metadata)",
+      "2025-01-30T00:00:00Z"
+    ],
+    "leixoes": [
+      "Port of Leixões (APDL)",
+      "https://leixoes.apdl.pt/estatisticas/carga/movimento-de-contentores-anual/",
+      null,
+      "2026-12-26T19:32:00Z"
+    ],
+    "amsterdam-port": [
+      "Port of Amsterdam",
+      "https://www.portofamsterdam.com/sites/default/files/2025-04/PoA_JV2024_v12b.pdf",
+      "2025-04 (report path)",
+      "2025-05-01T00:00:00Z"
+    ],
+    "ipma": [
+      "Portuguese Institute for Sea and Atmosphere (IPMA)",
+      "https://www.ipma.pt/pt/media/noticias/news.detail.jsp?f=noticia_sismo_agosto.html&y=2024",
+      "2024-08-27",
+      "2024-08-28T00:00:00Z"
+    ],
+    "ipma-march": [
+      "Portuguese Institute for Sea and Atmosphere (IPMA)",
+      "https://www.ipma.pt/pt/media/noticias/news.detail.jsp?f=boletim_climatologico_marco_2025.html&y=2025",
+      "2025-04-02",
+      "2025-04-03T00:00:00Z"
+    ],
+    "knmi-weather": [
+      "Royal Netherlands Meteorological Institute (KNMI)",
+      "https://cdn.knmi.nl/system/data_center_publications/files/000/072/295/original/KNMI-publicatie_25-01.pdf",
+      "2025-01-30",
+      "2025-01-31T00:00:00Z"
+    ],
+    "knmi-seismic": [
+      "Royal Netherlands Meteorological Institute (KNMI)",
+      "https://www.knmi.nl/over-het-knmi/nieuws/jaaroverzicht-aardbevingen-2024",
+      "2025-01-02",
+      "2025-01-03T00:00:00Z"
+    ],
+    "cbs-gdp": [
+      "Statistics Netherlands (CBS)",
+      "https://www.cbs.nl/nl-nl/nieuws/2025/07/economie-groeit-in-vierde-kwartaal-2024-met-0-4-procent",
+      "2025-02-14",
+      "2025-02-14T08:30:00Z"
+    ],
+    "pt-gdp": [
+      "Banco BPI research",
+      "https://www.bancobpi.pt/grupo-bpi/estudos-e-mercados/research/portugal---confirmado-crescimento-de-1-9-por-cento-em-2024---nota-breve-28-02-2025",
+      "2025-02-28",
+      "2025-03-01T00:00:00Z"
+    ],
+    "cbs-trade-initial": [
+      "Statistics Netherlands (CBS)",
+      "https://www.cbs.nl/en-gb/news/2025/07/exports-down-by-over-1-percent-in-december",
+      "2025-02-14",
+      "2025-02-14T14:00:00Z"
+    ],
+    "cbs-trade": [
+      "Statistics Netherlands (CBS)",
+      "https://www.cbs.nl/en-gb/news/2025/07/exports-down-by-over-1-percent-in-december",
+      "2025-02-20 (erratum)",
+      "2025-02-20T14:18:00Z"
+    ],
+    "ecb": [
+      "ECB statistics",
+      "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
+      "2025-04-17",
+      "2025-04-18T00:00:00Z"
+    ],
+    "pt-airport": [
+      "Government of Portugal",
+      "https://portugal.gov.pt/en/gc24/communication/news/government-picks-alcochete-to-house-the-new-airport",
+      "2024-05-14",
+      "2024-05-15T00:00:00Z"
+    ],
+    "pt-airport-dec": [
+      "Government of Portugal",
+      "https://portugal.gov.pt/en/gc24/communication/news/government-is-given-conditions-to-build-the-new-lisbon-airport",
+      "2024-12-17",
+      "2024-12-18T00:00:00Z"
+    ],
+    "ams-city": [
+      "City of Amsterdam",
+      "https://assets.amsterdam.nl/publish/pages/1060640/adam-krant_november-2024_noord_web-dt.pdf#page=8",
+      "2024-11",
+      "2024-12-01T00:00:00Z"
+    ],
+    "rtm-city": [
+      "Municipality of Rotterdam",
+      "https://www.rotterdam.nl/media/5370#page=1",
+      "2025-01-09",
+      "2025-01-10T00:00:00Z"
+    ],
+    "early-election": [
+      "Associated Press",
+      "https://apnews.com/article/6f41bf30ce32d6f911c33e623f48127d",
+      "2025-03-13",
+      "2025-03-13T20:26:29Z"
+    ]
+  },
+  "records": [
+    {
+      "id": "lis-passengers-2024",
+      "section": "aviation",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "airport",
+      "title": "Lisbon Humberto Delgado · Passenger traffic",
+      "source": "vinci",
+      "summary": "VINCI reports passenger traffic through LIS and publishes the change from 2023. Annual passenger counts are rounded to thousands in the source.",
+      "metric": "passengers",
+      "value": 35093000,
+      "unit": "passengers",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 4.3,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "lis-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "airport",
+      "title": "Lisbon Humberto Delgado · Commercial movements",
+      "source": "vinci",
+      "summary": "Commercial take-offs and landings at LIS combined, using the operator's airport definition.",
+      "metric": "commercial-movements",
+      "value": 225268,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 1.1,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "lis-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "airport",
+      "title": "Lisbon Humberto Delgado Airport (LIS)",
+      "source": "vinci",
+      "summary": "The airport serves the Lisbon catchment. Its published traffic is an airport measure.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "opo-passengers-2024",
+      "section": "aviation",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "airport",
+      "title": "Porto Francisco Sá Carneiro · Passenger traffic",
+      "source": "vinci",
+      "summary": "VINCI reports passenger traffic through OPO and publishes the change from 2023. Annual passenger counts are rounded to thousands in the source.",
+      "metric": "passengers",
+      "value": 15930000,
+      "unit": "passengers",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 4.8,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "opo-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "airport",
+      "title": "Porto Francisco Sá Carneiro · Commercial movements",
+      "source": "vinci",
+      "summary": "Commercial take-offs and landings at OPO combined, using the operator's airport definition.",
+      "metric": "commercial-movements",
+      "value": 104040,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 2.3,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "opo-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "airport",
+      "title": "Porto Francisco Sá Carneiro Airport (OPO)",
+      "source": "vinci",
+      "summary": "The airport serves the Porto catchment. Its published traffic is an airport measure.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "fao-passengers-2024",
+      "section": "aviation",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "airport",
+      "title": "Faro Gago Coutinho · Passenger traffic",
+      "source": "vinci",
+      "summary": "VINCI reports passenger traffic through FAO and publishes the change from 2023. Annual passenger counts are rounded to thousands in the source.",
+      "metric": "passengers",
+      "value": 9830000,
+      "unit": "passengers",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 2.0,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "fao-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "airport",
+      "title": "Faro Gago Coutinho · Commercial movements",
+      "source": "vinci",
+      "summary": "Commercial take-offs and landings at FAO combined, using the operator's airport definition.",
+      "metric": "commercial-movements",
+      "value": 63530,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 1.3,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "fao-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "airport",
+      "title": "Faro Gago Coutinho Airport (FAO)",
+      "source": "vinci",
+      "summary": "The airport serves the Faro catchment. Its published traffic is an airport measure.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ams-passengers-2024",
+      "section": "aviation",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "airport",
+      "title": "Amsterdam Airport Schiphol · Passenger traffic",
+      "source": "schiphol",
+      "summary": "Airport-level passengers for AMS, including transfers where the group counts them.",
+      "metric": "passengers",
+      "value": 66.8,
+      "unit": "million passengers",
+      "period": "2024",
+      "comparable_value": 61.9,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ams-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "airport",
+      "title": "Amsterdam Airport Schiphol · Air traffic movements",
+      "source": "schiphol",
+      "summary": "The group reports AMS arrivals and departures combined. Use this one series for comparisons across its airports.",
+      "metric": "commercial-movements",
+      "value": 473815,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": 441969,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ams-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "airport",
+      "title": "Amsterdam Airport Schiphol (AMS)",
+      "source": "schiphol",
+      "summary": "Royal Schiphol Group includes the airport in its public aviation statistics for the Amsterdam catchment.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ein-passengers-2024",
+      "section": "aviation",
+      "location_ids": [
+        "eindhoven"
+      ],
+      "scope": "airport",
+      "title": "Eindhoven Airport · Passenger traffic",
+      "source": "schiphol",
+      "summary": "Airport-level passengers for EIN, including transfers where the group counts them.",
+      "metric": "passengers",
+      "value": 6.8,
+      "unit": "million passengers",
+      "period": "2024",
+      "comparable_value": 6.8,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ein-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "eindhoven"
+      ],
+      "scope": "airport",
+      "title": "Eindhoven Airport · Air traffic movements",
+      "source": "schiphol",
+      "summary": "The group reports EIN arrivals and departures combined. Use this one series for comparisons across its airports.",
+      "metric": "commercial-movements",
+      "value": 39400,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": 39996,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ein-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "eindhoven"
+      ],
+      "scope": "airport",
+      "title": "Eindhoven Airport (EIN)",
+      "source": "schiphol",
+      "summary": "Royal Schiphol Group includes the airport in its public aviation statistics for the Eindhoven catchment.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rtm-passengers-2024",
+      "section": "aviation",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "airport",
+      "title": "Rotterdam The Hague Airport · Passenger traffic",
+      "source": "schiphol",
+      "summary": "Airport-level passengers for RTM, including transfers where the group counts them.",
+      "metric": "passengers",
+      "value": 2.3,
+      "unit": "million passengers",
+      "period": "2024",
+      "comparable_value": 2.2,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rtm-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "airport",
+      "title": "Rotterdam The Hague Airport · Air traffic movements",
+      "source": "schiphol",
+      "summary": "The group reports RTM arrivals and departures combined. Use this one series for comparisons across its airports.",
+      "metric": "commercial-movements",
+      "value": 16033,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": 16191,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rtm-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "airport",
+      "title": "Rotterdam The Hague Airport (RTM)",
+      "source": "schiphol",
+      "summary": "Royal Schiphol Group includes the airport in its public aviation statistics for the Rotterdam catchment.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ams-destinations-2024",
+      "section": "aviation",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "airport",
+      "title": "Schiphol · Direct destinations",
+      "source": "schiphol",
+      "summary": "124 of the published direct destinations were intercontinental. Destination availability is reported for the year.",
+      "metric": "destinations",
+      "value": 301,
+      "unit": "destinations",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ams-europe-2024",
+      "section": "aviation",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "airport",
+      "title": "Schiphol · European passenger destinations",
+      "source": "schiphol",
+      "summary": "Passengers flying to or from a European destination. The complementary intercontinental figure is reported separately.",
+      "metric": "european-passengers",
+      "value": 47.6,
+      "unit": "million passengers",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ams-intercontinental-2024",
+      "section": "aviation",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "airport",
+      "title": "Schiphol · Intercontinental passenger destinations",
+      "source": "schiphol",
+      "summary": "Passengers flying to or from an intercontinental destination.",
+      "metric": "intercontinental-passengers",
+      "value": 19.2,
+      "unit": "million passengers",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ein-destinations-2024",
+      "section": "aviation",
+      "location_ids": [
+        "eindhoven"
+      ],
+      "scope": "airport",
+      "title": "Eindhoven · Direct destinations",
+      "source": "ein",
+      "summary": "Airport-reported network size. These are destinations served over the reporting year.",
+      "metric": "destinations",
+      "value": 79,
+      "unit": "destinations",
+      "period": "2024",
+      "comparable_value": 84,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "ein-all-movements-2024",
+      "section": "aviation",
+      "location_ids": [
+        "eindhoven"
+      ],
+      "scope": "airport",
+      "title": "Eindhoven Airport · All movement series",
+      "source": "ein",
+      "summary": "The airport's own figures use its movement perimeter. The separate Schiphol Group series has a different published scope.",
+      "metric": "all-movements",
+      "value": 40826,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": 41496,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rtm-airport-destinations-2024",
+      "section": "aviation",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "airport",
+      "title": "Rotterdam · Direct destinations",
+      "source": "rtha",
+      "summary": "Count of destinations served during the year.",
+      "metric": "destinations",
+      "value": 56,
+      "unit": "destinations",
+      "period": "2024",
+      "comparable_value": 54,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rtm-passenger-load-factor",
+      "section": "aviation",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "airport",
+      "title": "Rotterdam · Commercial flight occupancy",
+      "source": "rtha",
+      "summary": "The operator reported a higher average aircraft occupancy even as commercial flights fell.",
+      "metric": "passenger-load-factor",
+      "value": 83.2,
+      "unit": "percent",
+      "period": "2024",
+      "comparable_value": 82.5,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "vinci-ana-network",
+      "section": "aviation",
+      "location_ids": [
+        "portugal"
+      ],
+      "scope": "operator network",
+      "title": "ANA airport network · Passenger traffic",
+      "source": "vinci",
+      "summary": "The published total covers the operator's listed airports, including Madeira and some Azores airports. This perimeter is the ANA network.",
+      "metric": "passengers",
+      "value": 69197000,
+      "unit": "passengers",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 4.3,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "schiphol-network-movements",
+      "section": "aviation",
+      "location_ids": [
+        "netherlands"
+      ],
+      "scope": "operator network",
+      "title": "Schiphol Group · Dutch airport movements",
+      "source": "schiphol",
+      "summary": "The total covers Amsterdam Airport Schiphol, Eindhoven Airport and Rotterdam The Hague Airport.",
+      "metric": "commercial-movements",
+      "value": 529248,
+      "unit": "movements",
+      "period": "2024",
+      "comparable_value": 498156,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rotterdam-throughput-2024",
+      "section": "maritime",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "port",
+      "title": "Port of Rotterdam · Cargo handled",
+      "source": "rotterdam-port",
+      "summary": "The port authority reported lower annual cargo volume, partly due to lower coal and crude oil throughput.",
+      "metric": "cargo-throughput",
+      "value": 435.8,
+      "unit": "million tonnes",
+      "period": "2024",
+      "comparable_value": 438.8,
+      "comparable_period": "2023",
+      "change_pct": -0.7,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rotterdam-teu-2024",
+      "section": "maritime",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "port",
+      "title": "Port of Rotterdam · Container throughput",
+      "source": "rotterdam-port",
+      "summary": "Container throughput rose even as total cargo tonnage fell. TEU is a 20-foot equivalent unit.",
+      "metric": "containers",
+      "value": 13.8,
+      "unit": "million TEU",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 2.8,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rotterdam-ship-calls-2024",
+      "section": "maritime",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "port",
+      "title": "Port of Rotterdam · Seagoing calls",
+      "source": "rotterdam-calls",
+      "summary": "The Harbour Master's annual totals count incoming seagoing port calls under the same published reporting definition.",
+      "metric": "ship-calls",
+      "value": 27617,
+      "unit": "calls",
+      "period": "2024",
+      "comparable_value": 27886,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rotterdam-inland-calls-2024",
+      "section": "maritime",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "port",
+      "title": "Port of Rotterdam · Inland vessel calls",
+      "source": "rotterdam-calls",
+      "summary": "Inland vessel calls form a separate series from seagoing calls.",
+      "metric": "inland-ship-calls",
+      "value": 91356,
+      "unit": "calls",
+      "period": "2024",
+      "comparable_value": 89183,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "lisbon-throughput-2024",
+      "section": "maritime",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "port",
+      "title": "Port of Lisbon · Cargo handled",
+      "source": "lisbon-port",
+      "summary": "The authority reports increases in total tonnage and container volumes, measured on different units.",
+      "metric": "cargo-throughput",
+      "value": 11.3,
+      "unit": "million tonnes",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": 3.6,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "lisbon-container-change-2024",
+      "section": "maritime",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "port",
+      "title": "Port of Lisbon · Container volume change",
+      "source": "lisbon-port",
+      "summary": "Port of Lisbon reported container volume growth from the prior year.",
+      "metric": "container-yoy",
+      "value": 12,
+      "unit": "percent",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "leixoes-aggregate-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "port",
+      "title": "Port of Leixões · Cargo volume change",
+      "source": "pt-ports",
+      "summary": "The port near Porto handled less cargo during the first eleven months of 2024 than during the same months of 2023.",
+      "metric": "cargo-yoy",
+      "value": -2.8,
+      "unit": "percent",
+      "period": "Jan–Nov 2024",
+      "comparable_value": null,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "faro-aggregate-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "port",
+      "title": "Port of Faro · Cargo volume change",
+      "source": "pt-ports",
+      "summary": "The regulator reports a drop during the first eleven months. This represents cargo volume compared with the prior-year period.",
+      "metric": "cargo-yoy",
+      "value": -64.8,
+      "unit": "percent",
+      "period": "Jan–Nov 2024",
+      "comparable_value": null,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "lisbon-ship-calls-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "port",
+      "title": "Port of Lisbon · Vessel calls",
+      "source": "pt-ports",
+      "summary": "Regulator's count of calls at commercial ports. Methodology includes cruise calls.",
+      "metric": "ship-calls",
+      "value": 2072,
+      "unit": "calls",
+      "period": "Jan–Nov 2024",
+      "comparable_value": 2051,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "porto-ship-calls-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "port",
+      "title": "Port of Leixões · Vessel calls",
+      "source": "pt-ports",
+      "summary": "Regulator's count of calls at commercial ports. Methodology includes cruise calls.",
+      "metric": "ship-calls",
+      "value": 2149,
+      "unit": "calls",
+      "period": "Jan–Nov 2024",
+      "comparable_value": 2203,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "faro-ship-calls-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "port",
+      "title": "Port of Faro · Vessel calls",
+      "source": "pt-ports",
+      "summary": "Regulator's count of calls at commercial ports. Methodology includes cruise calls.",
+      "metric": "ship-calls",
+      "value": 10,
+      "unit": "calls",
+      "period": "Jan–Nov 2024",
+      "comparable_value": 23,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "leixoes-teu-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "port",
+      "title": "Port of Leixões · Container throughput",
+      "source": "pt-ports",
+      "summary": "Portfolio of commercial port cargo through November. The report rounds its container series to one decimal thousand TEU.",
+      "metric": "containers",
+      "value": 657.5,
+      "unit": "thousand TEU",
+      "period": "Jan–Nov 2024",
+      "comparable_value": null,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": 2.0,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "faro-tonnage-nov-2024",
+      "section": "maritime",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "port",
+      "title": "Port of Faro · Cargo handled",
+      "source": "pt-ports",
+      "summary": "Reported cargo tonnage for the first eleven months of the year, rounded to thousands.",
+      "metric": "cargo-throughput",
+      "value": 27,
+      "unit": "thousand tonnes",
+      "period": "Jan–Nov 2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "leixoes-teu-2024",
+      "section": "maritime",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "port",
+      "title": "Port of Leixões · Container throughput",
+      "source": "leixoes",
+      "summary": "Annual authority table. This undated rolling table enters replay at verification, even though its values refer to a prior year.",
+      "metric": "containers",
+      "value": 715061,
+      "unit": "TEU",
+      "period": "2024",
+      "comparable_value": 701755,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "amsterdam-throughput-2024",
+      "section": "maritime",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "port",
+      "title": "Port of Amsterdam · Cargo handled",
+      "source": "amsterdam-port",
+      "summary": "The port's annual report provides rounded cargo tonnage for two years.",
+      "metric": "cargo-throughput",
+      "value": 62.2,
+      "unit": "million tonnes",
+      "period": "2024",
+      "comparable_value": 63.0,
+      "comparable_period": "2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "portugal-mainland-port-flow",
+      "section": "trade",
+      "location_ids": [
+        "portugal"
+      ],
+      "scope": "mainland port system",
+      "title": "Portugal · Mainland port cargo",
+      "source": "pt-ports",
+      "summary": "A transport indicator for mainland commercial ports. Tonnage includes multiple flows and is distinct from national export value.",
+      "metric": "cargo-throughput",
+      "value": 83.4,
+      "unit": "million tonnes",
+      "period": "Jan–Nov 2024",
+      "comparable_value": null,
+      "comparable_period": "Jan–Nov 2023",
+      "change_pct": 9.3,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "lisbon-port-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "port",
+      "title": "Port of Lisbon",
+      "source": "lisbon-port",
+      "summary": "The Lisbon port authority reports local cargo and container throughput.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": null,
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "porto-port-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "port",
+      "title": "Port of Leixões",
+      "source": "pt-ports",
+      "summary": "Leixões in Matosinhos serves the Porto metropolitan region.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": null,
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "faro-port-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "faro"
+      ],
+      "scope": "port",
+      "title": "Commercial Port of Faro",
+      "source": "pt-ports",
+      "summary": "Portugal's regulator identifies Faro as a mainland commercial reporting port.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": null,
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "rotterdam-port-reference",
+      "section": "infrastructure",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "port",
+      "title": "Port of Rotterdam",
+      "source": "rotterdam-port",
+      "summary": "Port Authority publications separate bulk, container and other cargo flows.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": null,
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "portugal-national-gdp-2024",
+      "section": "economics",
+      "location_ids": [
+        "portugal"
+      ],
+      "scope": "country",
+      "title": "Portugal · Real GDP growth",
+      "source": "pt-gdp",
+      "summary": "The February 2025 account vintage indicated 1.9% annual growth. Later national-account revisions can differ.",
+      "metric": "gdp-growth",
+      "value": 1.9,
+      "unit": "percent",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "netherlands-national-gdp-2024",
+      "section": "economics",
+      "location_ids": [
+        "netherlands"
+      ],
+      "scope": "country",
+      "title": "Netherlands · Real GDP growth",
+      "source": "cbs-gdp",
+      "summary": "The first estimate reported 0.9% annual growth. This is the published first vintage.",
+      "metric": "gdp-growth",
+      "value": 0.9,
+      "unit": "percent",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "netherlands-exports-volume-dec-initial",
+      "section": "trade",
+      "location_ids": [
+        "netherlands"
+      ],
+      "scope": "country",
+      "title": "Netherlands · Initial goods export estimate",
+      "source": "cbs-trade-initial",
+      "summary": "CBS initially described December 2024 export volume as level with a year earlier. The published erratum retains both texts.",
+      "metric": "exports-yoy",
+      "value": 0.0,
+      "unit": "percent",
+      "period": "December 2024",
+      "comparable_value": null,
+      "comparable_period": "December 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "netherlands-exports-volume-dec",
+      "section": "trade",
+      "location_ids": [
+        "netherlands"
+      ],
+      "scope": "country",
+      "title": "Netherlands · Revised goods export volume change",
+      "source": "cbs-trade",
+      "summary": "Working-day-adjusted year-over-year change. CBS labels this revised text separately from the original release.",
+      "metric": "exports-yoy",
+      "value": -1.1,
+      "unit": "percent",
+      "period": "December 2024",
+      "comparable_value": null,
+      "comparable_period": "December 2023",
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published",
+      "supersedes": "netherlands-exports-volume-dec-initial"
+    },
+    {
+      "id": "ecb-eur-usd-april-2025",
+      "section": "currency",
+      "location_ids": [
+        "portugal",
+        "netherlands"
+      ],
+      "scope": "euro area",
+      "title": "Euro reference rate · USD",
+      "source": "ecb",
+      "summary": "ECB reference fixing for 17 April 2025. It is a dated reference observation for one euro.",
+      "metric": "eur-usd",
+      "value": 1.136,
+      "unit": "USD per EUR",
+      "period": "17 Apr 2025",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "sines-2024",
+      "section": "earthquakes",
+      "location_ids": [
+        "portugal",
+        "lisbon",
+        "faro"
+      ],
+      "scope": "regional",
+      "title": "Offshore earthquake west of Sines",
+      "source": "ipma",
+      "summary": "The regional event was felt across several districts, including Lisbon and Faro. The source places its epicenter offshore and reports no damage.",
+      "metric": "local-magnitude",
+      "value": 5.3,
+      "unit": "ML",
+      "period": "26 Aug 2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": "2024-08-26T04:11:00Z",
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "knmi-earthquakes-2024",
+      "section": "earthquakes",
+      "location_ids": [
+        "netherlands"
+      ],
+      "scope": "country",
+      "title": "Netherlands · 2024 earthquake record",
+      "source": "knmi-seismic",
+      "summary": "KNMI counted 40 induced and seven natural earthquakes in the European Netherlands. These are country counts across several regions.",
+      "metric": "earthquakes",
+      "value": 47,
+      "unit": "earthquakes",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "knmi-heavy-storms-2024",
+      "section": "natural-hazards",
+      "location_ids": [
+        "netherlands"
+      ],
+      "scope": "country",
+      "title": "Netherlands · 2024 storm review",
+      "source": "knmi-weather",
+      "summary": "KNMI recorded seven storms including Henk, Isha and Conall. The report describes country-level conditions for the year.",
+      "metric": "storms",
+      "value": 7,
+      "unit": "storms",
+      "period": "2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "pt-martinho-march-2025",
+      "section": "natural-hazards",
+      "location_ids": [
+        "portugal",
+        "lisbon"
+      ],
+      "scope": "regional station",
+      "title": "Storm Martinho · Cabo da Roca gust",
+      "source": "ipma-march",
+      "summary": "IPMA identifies Cabo da Roca as the reporting station for the highest measured gust in its March bulletin. It is west of Lisbon.",
+      "metric": "gust",
+      "value": 169.2,
+      "unit": "km/h",
+      "period": "19–20 Mar 2025",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": "2025-03-20T00:00:00Z",
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "new-lisbon-airport",
+      "section": "government",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "metropolitan region",
+      "title": "Government selected Alcochete for Lisbon's next airport",
+      "source": "pt-airport",
+      "summary": "The announcement selected the new airport site and kept Humberto Delgado operating during transition. It describes a plan.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "14 May 2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "announcement"
+    },
+    {
+      "id": "portugal-rail-plan",
+      "section": "government",
+      "location_ids": [
+        "porto"
+      ],
+      "scope": "national corridor",
+      "title": "Porto–Lisbon high-speed rail",
+      "source": "pt-airport",
+      "summary": "The Portuguese government included investment in the Porto–Lisbon high-speed rail link in its announcement.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "14 May 2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": null,
+      "timeframe": null,
+      "classification": "announcement"
+    },
+    {
+      "id": "rotterdam-emission-zone",
+      "section": "government",
+      "location_ids": [
+        "rotterdam"
+      ],
+      "scope": "city",
+      "title": "Rotterdam introduced a commercial vehicle emission zone",
+      "source": "rtm-city",
+      "summary": "The city's January 2025 bulletin reported the start of a zero-emission zone for business vans and trucks. It describes the January policy vintage.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "9 Jan 2025",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": "2025-01-01T00:00:00Z",
+      "timeframe": null,
+      "classification": "announcement"
+    },
+    {
+      "id": "lisbon-airport-report",
+      "section": "public-events",
+      "location_ids": [
+        "lisbon"
+      ],
+      "scope": "metropolitan region",
+      "title": "New Lisbon airport feasibility report delivered",
+      "source": "pt-airport-dec",
+      "summary": "The government reported receipt of the concessionaire's initial report. Delivery is a planning milestone and establishes no completion date.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "17 Dec 2024",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": "2024-12-17T00:00:00Z",
+      "timeframe": null,
+      "classification": "published"
+    },
+    {
+      "id": "amsterdam-op-de-ring",
+      "section": "scheduled-events",
+      "location_ids": [
+        "amsterdam"
+      ],
+      "scope": "city",
+      "title": "Amsterdam 750 · Festival Op de Ring",
+      "source": "ams-city",
+      "summary": "The municipality's November 2024 publication scheduled the festival on the A10 for 21 June 2025.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "21 Jun 2025",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": "2025-06-21T00:00:00Z",
+      "timeframe": "2025-06-22T00:00:00Z",
+      "classification": "announced schedule"
+    },
+    {
+      "id": "portugal-election",
+      "section": "news",
+      "location_ids": [
+        "portugal"
+      ],
+      "scope": "country",
+      "title": "Portugal's president announced an early election",
+      "source": "early-election",
+      "summary": "The Associated Press reported a May 2025 early election after a failed parliamentary confidence vote.",
+      "metric": null,
+      "value": null,
+      "unit": null,
+      "period": "13 Mar 2025",
+      "comparable_value": null,
+      "comparable_period": null,
+      "change_pct": null,
+      "effective_at": "2025-03-13T20:26:29Z",
+      "timeframe": null,
+      "classification": "published"
+    }
+  ]
+}

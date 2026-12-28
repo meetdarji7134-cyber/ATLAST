@@ -1,0 +1,1192 @@
+[
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/myanmar-usgs-pager-mar29",
+    "id": "myanmar-origin-provenance",
+    "left": "myanmar-earthquake-2025",
+    "relationship": "Evidence for the selected earthquake origin",
+    "right": "myanmar-usgs-pager-mar29"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/chile-coordinador-march-report",
+    "id": "chile-blackout-grid-impact",
+    "left": "chile-national-blackout-2025",
+    "relationship": "System operator documented widespread grid outage",
+    "right": "chile-national-electric-system"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/baltimore-usace-full-restoration",
+    "id": "baltimore-federal-channel-restored",
+    "left": "baltimore-channel-restoration-2024",
+    "relationship": "USACE confirms restored channel",
+    "right": "baltimore-fort-mchenry-channel"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/tsmc-april18-tool-recovery",
+    "id": "hualien-tsmc-report-context",
+    "left": "hualien-earthquake-2024",
+    "relationship": "Issuer discussed tool recovery after Hualien",
+    "right": "tsmc-company"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/tsmc-fy2023-filing",
+    "id": "tsmc-issuer-filing",
+    "left": "tsmc-fy2023-disclosure-event",
+    "relationship": "Filing explicitly identifies the issuer",
+    "right": "tsmc-company"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/hualien-usgs-contributor-origin",
+    "id": "hualien-origin-provenance",
+    "left": "hualien-earthquake-2024",
+    "relationship": "Release-era geographic and narrative sources",
+    "right": "hualien-usgs-contributor-origin"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/hualien-usgs-apr3-report",
+    "id": "hualien-origin-provenance",
+    "left": "hualien-earthquake-2024",
+    "relationship": "Release-era geographic and narrative sources",
+    "right": "hualien-usgs-contributor-origin"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/imf-portwatch-early2024",
+    "id": "suez-trade-estimate-location",
+    "left": "imf-suez-early2024-trade",
+    "relationship": "Trade volume estimate is about the canal",
+    "right": "suez-canal"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/panama-acp-january-outcome",
+    "id": "panama-reported-capacity-evidence",
+    "left": "panama-canal",
+    "relationship": "January schedule confirmed after the fact",
+    "right": "panama-reported-midjanuary-schedule"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/panama-acp-december-revision",
+    "id": "panama-revised-plan-evidence",
+    "left": "panama-canal",
+    "relationship": "Authority released an updated plan",
+    "right": "panama-acp-december-revision"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/panama-acp-october-advisory",
+    "id": "panama-low-water-capacity",
+    "left": "panama-watershed-drought-2023",
+    "relationship": "Operator linked drought to capacity restrictions",
+    "right": "panama-canal"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/toyota-ordering-outage-release",
+    "id": "toyota-confirmed-involvement",
+    "left": "toyota-domestic-ordering-outage-2023",
+    "relationship": "Issuer reports own domestic operations affected",
+    "right": "toyota-company"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/renesas-naka-recertificate",
+    "id": "naka-november-status",
+    "left": "renesas-naka-line",
+    "relationship": "Full production confirmed in November",
+    "right": "renesas-naka-full-by-notice"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/renesas-naka-june-status",
+    "id": "naka-endmay-status",
+    "left": "renesas-naka-line",
+    "relationship": "End-May capacity reported for the line",
+    "right": "renesas-naka-partial-recovery"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/suez-sca-march31-navigation",
+    "id": "suez-navigation-outcome",
+    "left": "suez-blockage-2021",
+    "relationship": "Authority-reported navigation outcome",
+    "right": "suez-navigation-restored"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/suez-pi-march29-update",
+    "id": "suez-obstruction-refloat-evidence",
+    "left": "suez-blockage-2021",
+    "relationship": "Reported grounding-to-refloat interval",
+    "right": "suez-pi-march29-update"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/suez-imo-march26-statement",
+    "id": "suez-canal-obstructed",
+    "left": "suez-blockage-2021",
+    "relationship": "Reported obstruction of canal",
+    "right": "suez-canal"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/renesas-naka-fire-notice",
+    "id": "naka-fire-affected-line",
+    "left": "naka-fire-2021",
+    "relationship": "Issuer identified the affected line",
+    "right": "renesas-naka-line"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/naka-2011-renesas-march-update",
+    "id": "naka-2011-recovery-source",
+    "left": "renesas-naka-recovery-2011",
+    "relationship": "Contemporary issuer recovery update",
+    "right": "naka-2011-renesas-march-update"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "synthetic",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/exercise-civilian-relief-cargo-assumptions",
+    "id": "exercise-civilian-relief-cargo-scenario-link",
+    "left": "exercise-civilian-relief-cargo",
+    "relationship": "Exercise can be analyzed with typed scenario inputs",
+    "right": "exercise-civilian-relief-cargo-scenario"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "synthetic",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/exercise-energy-storage-coverage-assumptions",
+    "id": "exercise-energy-storage-coverage-scenario-link",
+    "left": "exercise-energy-storage-coverage",
+    "relationship": "Exercise can be analyzed with typed scenario inputs",
+    "right": "exercise-energy-storage-coverage-scenario"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "synthetic",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/exercise-manufacturing-inventory-assumptions",
+    "id": "exercise-manufacturing-inventory-scenario-link",
+    "left": "exercise-manufacturing-inventory",
+    "relationship": "Exercise can be analyzed with typed scenario inputs",
+    "right": "exercise-manufacturing-inventory-scenario"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "synthetic",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/exercise-port-congestion-assumptions",
+    "id": "exercise-port-congestion-scenario-link",
+    "left": "exercise-port-congestion",
+    "relationship": "Exercise can be analyzed with typed scenario inputs",
+    "right": "exercise-port-congestion-scenario"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "synthetic",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/exercise-shelter-allocation-assumptions",
+    "id": "exercise-shelter-allocation-scenario-link",
+    "left": "exercise-shelter-allocation",
+    "relationship": "Exercise can be analyzed with typed scenario inputs",
+    "right": "exercise-shelter-allocation-scenario"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "synthetic",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/exercise-transport-disruption-assumptions",
+    "id": "exercise-transport-disruption-scenario-link",
+    "left": "exercise-transport-disruption",
+    "relationship": "Exercise can be analyzed with typed scenario inputs",
+    "right": "exercise-transport-disruption-scenario"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/wto-april2025-outlook",
+    "id": "wto-forecast-release-evidence",
+    "left": "wto-merchandise-april2025",
+    "relationship": "Trade outlook sourced to the publication",
+    "right": "wto-april2025-outlook"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/ocha-myanmar-april12-situation-report",
+    "id": "myanmar-appeal-and-relief-context",
+    "left": "myanmar-humanitarian-appeal-2025",
+    "relationship": "Two distinct dated reports address the same response",
+    "right": "myanmar-relief-food-distribution-2025"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/wfp-myanmar-april3-distribution",
+    "id": "myanmar-appeal-and-relief-context",
+    "left": "myanmar-humanitarian-appeal-2025",
+    "relationship": "Two distinct dated reports address the same response",
+    "right": "myanmar-relief-food-distribution-2025"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/ocha-myanmar-april12-situation-report",
+    "id": "myanmar-appeal-response-to-earthquake",
+    "left": "myanmar-earthquake-2025",
+    "relationship": "OCHA appeal refers to the documented earthquake",
+    "right": "myanmar-humanitarian-appeal-2025"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/us-march-storm-summary",
+    "id": "us-march-storm-provenance",
+    "left": "us-mid-march-severe-weather-2025",
+    "relationship": "Weather chronology comes from month-end assessment",
+    "right": "us-march-storm-summary"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/noaa-ncei-global-march2025",
+    "id": "noaa-march-climate-provenance",
+    "left": "global-march-temperature-2025",
+    "relationship": "Global assessment release cites month-end observations",
+    "right": "noaa-ncei-global-march2025"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/wfp-myanmar-april3-distribution",
+    "id": "myanmar-food-response-to-earthquake",
+    "left": "myanmar-earthquake-2025",
+    "relationship": "WFP linked its distribution to the earthquake",
+    "right": "myanmar-relief-food-distribution-2025"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/wfp-myanmar-april3-distribution",
+    "id": "myanmar-relief-constraint-evidence",
+    "left": "myanmar-relief-food-distribution-2025",
+    "relationship": "WFP reported constraints on the response",
+    "right": "myanmar-relief-access-constraints"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/myanmar-usgs-pager-mar29",
+    "id": "myanmar-origin-provenance",
+    "left": "myanmar-earthquake-2025",
+    "relationship": "Evidence for the selected earthquake origin",
+    "right": "myanmar-usgs-pager-mar29"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/chile-coordinador-march-report",
+    "id": "chile-blackout-grid-impact",
+    "left": "chile-national-blackout-2025",
+    "relationship": "System operator documented widespread grid outage",
+    "right": "chile-national-electric-system"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/baltimore-usace-full-restoration",
+    "id": "baltimore-federal-channel-restored",
+    "left": "baltimore-channel-restoration-2024",
+    "relationship": "USACE confirms restored channel",
+    "right": "baltimore-fort-mchenry-channel"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/tsmc-april18-tool-recovery",
+    "id": "hualien-tsmc-report-context",
+    "left": "hualien-earthquake-2024",
+    "relationship": "Issuer discussed tool recovery after Hualien",
+    "right": "tsmc-company"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/tsmc-fy2023-filing",
+    "id": "tsmc-issuer-filing",
+    "left": "tsmc-fy2023-disclosure-event",
+    "relationship": "Filing explicitly identifies the issuer",
+    "right": "tsmc-company"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/hualien-usgs-contributor-origin",
+    "id": "hualien-origin-provenance",
+    "left": "hualien-earthquake-2024",
+    "relationship": "Release-era geographic and narrative sources",
+    "right": "hualien-usgs-contributor-origin"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/hualien-usgs-apr3-report",
+    "id": "hualien-origin-provenance",
+    "left": "hualien-earthquake-2024",
+    "relationship": "Release-era geographic and narrative sources",
+    "right": "hualien-usgs-contributor-origin"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/imf-portwatch-early2024",
+    "id": "suez-trade-estimate-location",
+    "left": "imf-suez-early2024-trade",
+    "relationship": "Trade volume estimate is about the canal",
+    "right": "suez-canal"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/panama-acp-january-outcome",
+    "id": "panama-reported-capacity-evidence",
+    "left": "panama-canal",
+    "relationship": "January schedule confirmed after the fact",
+    "right": "panama-reported-midjanuary-schedule"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/panama-acp-december-revision",
+    "id": "panama-revised-plan-evidence",
+    "left": "panama-canal",
+    "relationship": "Authority released an updated plan",
+    "right": "panama-acp-december-revision"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/panama-acp-october-advisory",
+    "id": "panama-low-water-capacity",
+    "left": "panama-watershed-drought-2023",
+    "relationship": "Operator linked drought to capacity restrictions",
+    "right": "panama-canal"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/toyota-ordering-outage-release",
+    "id": "toyota-confirmed-involvement",
+    "left": "toyota-domestic-ordering-outage-2023",
+    "relationship": "Issuer reports own domestic operations affected",
+    "right": "toyota-company"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/renesas-naka-recertificate",
+    "id": "naka-november-status",
+    "left": "renesas-naka-line",
+    "relationship": "Full production confirmed in November",
+    "right": "renesas-naka-full-by-notice"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/renesas-naka-june-status",
+    "id": "naka-endmay-status",
+    "left": "renesas-naka-line",
+    "relationship": "End-May capacity reported for the line",
+    "right": "renesas-naka-partial-recovery"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/suez-sca-march31-navigation",
+    "id": "suez-navigation-outcome",
+    "left": "suez-blockage-2021",
+    "relationship": "Authority-reported navigation outcome",
+    "right": "suez-navigation-restored"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/suez-pi-march29-update",
+    "id": "suez-obstruction-refloat-evidence",
+    "left": "suez-blockage-2021",
+    "relationship": "Reported grounding-to-refloat interval",
+    "right": "suez-pi-march29-update"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/suez-imo-march26-statement",
+    "id": "suez-canal-obstructed",
+    "left": "suez-blockage-2021",
+    "relationship": "Reported obstruction of canal",
+    "right": "suez-canal"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/renesas-naka-fire-notice",
+    "id": "naka-fire-affected-line",
+    "left": "naka-fire-2021",
+    "relationship": "Issuer identified the affected line",
+    "right": "renesas-naka-line"
+  },
+  {
+    "case_id": "global-intelligence",
+    "classification": "public",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_ref": "global-intelligence/naka-2011-renesas-march-update",
+    "id": "naka-2011-recovery-source",
+    "left": "renesas-naka-recovery-2011",
+    "relationship": "Contemporary issuer recovery update",
+    "right": "naka-2011-renesas-march-update"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "taiwan-fab-a",
+    "left": "taiwan",
+    "relationship": "contains illustrative facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "atlas-semi-fab-a",
+    "left": "atlas-semi",
+    "relationship": "depends on",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "fabricator-fab-a",
+    "left": "fabricator",
+    "relationship": "operates fictional facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "substrate-chip-x",
+    "left": "substrate",
+    "relationship": "required by",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-substrate",
+    "left": "backup",
+    "relationship": "alternative supply",
+    "right": "substrate"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-air-cargo",
+    "left": "backup",
+    "relationship": "ships via",
+    "right": "air-cargo"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "air-cargo-stock-x",
+    "left": "air-cargo",
+    "relationship": "replenishes",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "chip-x-stock-x",
+    "left": "chip-x",
+    "relationship": "tracked by",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "stock-x-order-17",
+    "left": "stock-x",
+    "relationship": "satisfies",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "order-17-nova",
+    "left": "order-17",
+    "relationship": "committed to",
+    "right": "nova"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "fab-a-chip-x",
+    "left": "fab-a",
+    "relationship": "manufactures",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "chip-x-order-17",
+    "left": "chip-x",
+    "relationship": "allocated to",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "reported",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/usgs-report",
+    "id": "hualien-taiwan",
+    "left": "hualien",
+    "relationship": "occurred in",
+    "right": "taiwan"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "taiwan-fab-a",
+    "left": "taiwan",
+    "relationship": "contains illustrative facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "atlas-semi-fab-a",
+    "left": "atlas-semi",
+    "relationship": "depends on",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "fabricator-fab-a",
+    "left": "fabricator",
+    "relationship": "operates fictional facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "substrate-chip-x",
+    "left": "substrate",
+    "relationship": "required by",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-substrate",
+    "left": "backup",
+    "relationship": "alternative supply",
+    "right": "substrate"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-air-cargo",
+    "left": "backup",
+    "relationship": "ships via",
+    "right": "air-cargo"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "air-cargo-stock-x",
+    "left": "air-cargo",
+    "relationship": "replenishes",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "chip-x-stock-x",
+    "left": "chip-x",
+    "relationship": "tracked by",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "stock-x-order-17",
+    "left": "stock-x",
+    "relationship": "satisfies",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "order-17-nova",
+    "left": "order-17",
+    "relationship": "committed to",
+    "right": "nova"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "fab-a-chip-x",
+    "left": "fab-a",
+    "relationship": "manufactures",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "chip-x-order-17",
+    "left": "chip-x",
+    "relationship": "allocated to",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "reported",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/usgs-report",
+    "id": "hualien-taiwan",
+    "left": "hualien",
+    "relationship": "occurred in",
+    "right": "taiwan"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "taiwan-fab-a",
+    "left": "taiwan",
+    "relationship": "contains illustrative facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "atlas-semi-fab-a",
+    "left": "atlas-semi",
+    "relationship": "depends on",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "fabricator-fab-a",
+    "left": "fabricator",
+    "relationship": "operates fictional facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "substrate-chip-x",
+    "left": "substrate",
+    "relationship": "required by",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-substrate",
+    "left": "backup",
+    "relationship": "alternative supply",
+    "right": "substrate"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-air-cargo",
+    "left": "backup",
+    "relationship": "ships via",
+    "right": "air-cargo"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "air-cargo-stock-x",
+    "left": "air-cargo",
+    "relationship": "replenishes",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "chip-x-stock-x",
+    "left": "chip-x",
+    "relationship": "tracked by",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "stock-x-order-17",
+    "left": "stock-x",
+    "relationship": "satisfies",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "order-17-nova",
+    "left": "order-17",
+    "relationship": "committed to",
+    "right": "nova"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "fab-a-chip-x",
+    "left": "fab-a",
+    "relationship": "manufactures",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "chip-x-order-17",
+    "left": "chip-x",
+    "relationship": "allocated to",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "reported",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/usgs-report",
+    "id": "hualien-taiwan",
+    "left": "hualien",
+    "relationship": "occurred in",
+    "right": "taiwan"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "taiwan-fab-a",
+    "left": "taiwan",
+    "relationship": "contains illustrative facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "atlas-semi-fab-a",
+    "left": "atlas-semi",
+    "relationship": "depends on",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "fabricator-fab-a",
+    "left": "fabricator",
+    "relationship": "operates fictional facility",
+    "right": "fab-a"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "substrate-chip-x",
+    "left": "substrate",
+    "relationship": "required by",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-substrate",
+    "left": "backup",
+    "relationship": "alternative supply",
+    "right": "substrate"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "backup-air-cargo",
+    "left": "backup",
+    "relationship": "ships via",
+    "right": "air-cargo"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "air-cargo-stock-x",
+    "left": "air-cargo",
+    "relationship": "replenishes",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "chip-x-stock-x",
+    "left": "chip-x",
+    "relationship": "tracked by",
+    "right": "stock-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "stock-x-order-17",
+    "left": "stock-x",
+    "relationship": "satisfies",
+    "right": "order-17"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/enterprise-relationships",
+    "id": "order-17-nova",
+    "left": "order-17",
+    "relationship": "committed to",
+    "right": "nova"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "reported",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/tsmc-call",
+    "id": "tsmc-disclosure-hualien",
+    "left": "tsmc-disclosure",
+    "relationship": "reports tool recovery after",
+    "right": "hualien"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "fab-a-chip-x",
+    "left": "fab-a",
+    "relationship": "manufactures",
+    "right": "chip-x"
+  },
+  {
+    "case_id": "taiwan-2024",
+    "classification": "synthetic",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_ref": "taiwan-2024/fab-a-intake",
+    "id": "chip-x-order-17",
+    "left": "chip-x",
+    "relationship": "allocated to",
+    "right": "order-17"
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "classification": "documented",
+    "cutoff": "2021-03-20T12:00:00Z",
+    "evidence_ref": "naka-fire-2021/renesas-first-fire",
+    "id": "naka-fire-facility",
+    "left": "naka-n3-fire",
+    "relationship": "issuer identified affected line",
+    "right": "renesas-naka-n3"
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "classification": "documented",
+    "cutoff": "2021-03-20T12:00:00Z",
+    "evidence_ref": "naka-fire-2021/renesas-first-fire",
+    "id": "renesas-naka-site",
+    "left": "renesas-electronics",
+    "relationship": "issuer disclosed subsidiary manufacturing site",
+    "right": "renesas-naka-n3"
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "classification": "documented",
+    "cutoff": "2021-06-02T12:00:00Z",
+    "evidence_ref": "naka-fire-2021/renesas-first-fire",
+    "id": "naka-fire-facility",
+    "left": "naka-n3-fire",
+    "relationship": "issuer identified affected line",
+    "right": "renesas-naka-n3"
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "classification": "documented",
+    "cutoff": "2021-06-02T12:00:00Z",
+    "evidence_ref": "naka-fire-2021/renesas-first-fire",
+    "id": "renesas-naka-site",
+    "left": "renesas-electronics",
+    "relationship": "issuer disclosed subsidiary manufacturing site",
+    "right": "renesas-naka-n3"
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "classification": "documented",
+    "cutoff": "2021-11-16T12:00:00Z",
+    "evidence_ref": "naka-fire-2021/renesas-first-fire",
+    "id": "naka-fire-facility",
+    "left": "naka-n3-fire",
+    "relationship": "issuer identified affected line",
+    "right": "renesas-naka-n3"
+  },
+  {
+    "case_id": "naka-fire-2021",
+    "classification": "documented",
+    "cutoff": "2021-11-16T12:00:00Z",
+    "evidence_ref": "naka-fire-2021/renesas-first-fire",
+    "id": "renesas-naka-site",
+    "left": "renesas-electronics",
+    "relationship": "issuer disclosed subsidiary manufacturing site",
+    "right": "renesas-naka-n3"
+  },
+  {
+    "case_id": "panama-drought-2023",
+    "classification": "documented",
+    "cutoff": "2023-10-31T12:00:00Z",
+    "evidence_ref": "panama-drought-2023/acp-october-plan",
+    "id": "gatun-panama-capacity",
+    "left": "gatun-water",
+    "relationship": "source reported operating constraint",
+    "right": "panama-canal"
+  },
+  {
+    "case_id": "panama-drought-2023",
+    "classification": "documented",
+    "cutoff": "2023-12-16T12:00:00Z",
+    "evidence_ref": "panama-drought-2023/acp-october-plan",
+    "id": "gatun-panama-capacity",
+    "left": "gatun-water",
+    "relationship": "source reported operating constraint",
+    "right": "panama-canal"
+  },
+  {
+    "case_id": "panama-drought-2023",
+    "classification": "documented",
+    "cutoff": "2024-02-10T12:00:00Z",
+    "evidence_ref": "panama-drought-2023/acp-october-plan",
+    "id": "gatun-panama-capacity",
+    "left": "gatun-water",
+    "relationship": "source reported operating constraint",
+    "right": "panama-canal"
+  },
+  {
+    "case_id": "suez-2021",
+    "classification": "documented",
+    "cutoff": "2021-03-27T12:00:00Z",
+    "evidence_ref": "suez-2021/imo-closure-26-mar",
+    "id": "ever-given-closure",
+    "left": "ever-given",
+    "relationship": "grounding associated with closure",
+    "right": "suez-closure"
+  },
+  {
+    "case_id": "suez-2021",
+    "classification": "documented",
+    "cutoff": "2021-03-27T12:00:00Z",
+    "evidence_ref": "suez-2021/imo-closure-26-mar",
+    "id": "suez-closure-waterway",
+    "left": "suez-closure",
+    "relationship": "closure affected navigability",
+    "right": "suez-canal"
+  },
+  {
+    "case_id": "suez-2021",
+    "classification": "documented",
+    "cutoff": "2021-03-29T15:00:00Z",
+    "evidence_ref": "suez-2021/imo-closure-26-mar",
+    "id": "ever-given-closure",
+    "left": "ever-given",
+    "relationship": "grounding associated with closure",
+    "right": "suez-closure"
+  },
+  {
+    "case_id": "suez-2021",
+    "classification": "documented",
+    "cutoff": "2021-03-29T15:00:00Z",
+    "evidence_ref": "suez-2021/imo-closure-26-mar",
+    "id": "suez-closure-waterway",
+    "left": "suez-closure",
+    "relationship": "closure affected navigability",
+    "right": "suez-canal"
+  },
+  {
+    "case_id": "suez-2021",
+    "classification": "documented",
+    "cutoff": "2021-04-01T12:00:00Z",
+    "evidence_ref": "suez-2021/imo-closure-26-mar",
+    "id": "ever-given-closure",
+    "left": "ever-given",
+    "relationship": "grounding associated with closure",
+    "right": "suez-closure"
+  },
+  {
+    "case_id": "suez-2021",
+    "classification": "documented",
+    "cutoff": "2021-04-01T12:00:00Z",
+    "evidence_ref": "suez-2021/imo-closure-26-mar",
+    "id": "suez-closure-waterway",
+    "left": "suez-closure",
+    "relationship": "closure affected navigability",
+    "right": "suez-canal"
+  }
+]

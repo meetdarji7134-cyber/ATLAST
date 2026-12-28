@@ -1,0 +1,2337 @@
+{
+  "format": "atlas.world-registry.v1",
+  "replay_at": "2025-04-20T12:00:00Z",
+  "entities": [
+    {
+      "id": "myanmar-usgs-pager-mar29",
+      "kind": "evidence",
+      "name": "USGS archived Mandalay origin and PAGER",
+      "domain": "natural-hazards",
+      "available_at": "2025-03-29T19:27:04Z",
+      "source_url": "https://earthquake.usgs.gov/product/losspager/us7000pn9s/us/1743276423606/onepager.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The selected March 29 product identifies a magnitude 7.7 March 28 earthquake near Mandalay. PAGER estimates are excluded from event outcomes.",
+      "attributes": {
+        "source_publisher": "USGS",
+        "measurements": [
+          {
+            "label": "Moment magnitude",
+            "metric": "Moment magnitude",
+            "value": 7.7,
+            "unit": "Mw",
+            "classification": "reported",
+            "comparator": "="
+          },
+          {
+            "label": "Hypocentral depth",
+            "metric": "Hypocentral depth",
+            "value": 10,
+            "unit": "km",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "myanmar-earthquake-2025",
+      "kind": "event",
+      "name": "Mandalay earthquake",
+      "domain": "natural-hazards",
+      "available_at": "2025-03-29T19:27:04Z",
+      "source_url": "https://earthquake.usgs.gov/product/losspager/us7000pn9s/us/1743276423606/onepager.pdf",
+      "verification": "verified",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        95.9258,
+        21.9963
+      ],
+      "description": "Origin coordinates come from the archived March 29 product, not a later preferred solution. The marker represents an epicenter, not a damage boundary.",
+      "observed_at": "2025-03-28T06:20:52Z",
+      "attributes": {
+        "incident_date": "2025-03-28",
+        "measurements": [
+          {
+            "label": "Moment magnitude",
+            "metric": "Moment magnitude",
+            "value": 7.7,
+            "unit": "Mw",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "coordinate_precision": "published snapshot",
+        "radius_basis": "No magnitude-based exposure radius is inferred.",
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "hualien-usgs-apr3-report",
+      "kind": "evidence",
+      "name": "USGS Hualien event summary",
+      "domain": "natural-hazards",
+      "available_at": "2024-04-04T12:00:00Z",
+      "source_url": "https://www.usgs.gov/news/featured-story/strong-quake-and-aftershocks-rattle-eastern-taiwan",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "USGS reported a magnitude 7.4 mainshock near Hualien. That report provides no supplier or facility operating status.",
+      "attributes": {
+        "source_publisher": "USGS",
+        "measurements": [
+          {
+            "label": "Reported magnitude",
+            "metric": "Reported magnitude",
+            "value": 7.4,
+            "unit": "Mw",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "hualien-earthquake-2024",
+      "kind": "event",
+      "name": "Hualien earthquake",
+      "domain": "natural-hazards",
+      "available_at": "2024-04-04T12:00:00Z",
+      "source_url": "https://www.usgs.gov/news/featured-story/strong-quake-and-aftershocks-rattle-eastern-taiwan",
+      "verification": "verified",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        121.7,
+        23.8
+      ],
+      "description": "The rounded illustrative screening marker follows a release-era corroborating origin from the case corpus.",
+      "observed_at": "2024-04-02T23:58:09Z",
+      "attributes": {
+        "incident_date": "2024-04-03",
+        "coordinate_precision": "release-era contributor point",
+        "measurements": [
+          {
+            "label": "USGS report magnitude",
+            "metric": "USGS report magnitude",
+            "value": 7.4,
+            "unit": "Mw",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "hualien-usgs-contributor-origin",
+      "kind": "evidence",
+      "name": "Release-era Hualien origin product",
+      "domain": "natural-hazards",
+      "available_at": "2024-04-04T12:00:00Z",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us7000m9g4",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "ATLAS selects the contemporary contributor origin released at 00:11:50 UTC after the mainshock. The reporter's magnitude can differ from that origin solution.",
+      "attributes": {
+        "source_publisher": "USGS event detail, contributor AT",
+        "measurements": [
+          {
+            "label": "Contributor origin magnitude",
+            "metric": "Contributor origin magnitude",
+            "value": 7.5,
+            "unit": "Mw",
+            "classification": "reported",
+            "comparator": "="
+          },
+          {
+            "label": "Contributor origin depth",
+            "metric": "Contributor origin depth",
+            "value": 11,
+            "unit": "km",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "us-march-storm-summary",
+      "kind": "evidence",
+      "name": "NOAA March 2025 U.S. climate assessment",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-12T12:00:00Z",
+      "source_url": "https://www.ncei.noaa.gov/news/national-climate-202503",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The March summary records a mid-month severe-weather outbreak with impacts from Texas to Tennessee. It does not identify disruption at any commercial site.",
+      "attributes": {
+        "source_publisher": "NOAA NCEI",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "United States"
+      }
+    },
+    {
+      "id": "us-mid-march-severe-weather-2025",
+      "kind": "event",
+      "name": "Mid-March U.S. severe weather",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-12T12:00:00Z",
+      "source_url": "https://www.ncei.noaa.gov/news/national-climate-202503",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "This is a multi-state weather event. No single map point is assigned.",
+      "attributes": {
+        "incident_date": "2025-03",
+        "geographic_scope": "multi-state; southeastern and central United States",
+        "region": "United States"
+      }
+    },
+    {
+      "id": "suez-imo-march26-statement",
+      "kind": "evidence",
+      "name": "IMO closure report, March 26",
+      "domain": "maritime",
+      "available_at": "2021-03-27T12:00:00Z",
+      "source_url": "https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The March 26 statement described temporary canal closure and continuing refloating efforts.",
+      "attributes": {
+        "source_publisher": "International Maritime Organization",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Egypt"
+      }
+    },
+    {
+      "id": "suez-pi-march29-update",
+      "kind": "evidence",
+      "name": "Ever Given refloat timestamp from insurer",
+      "domain": "maritime",
+      "available_at": "2021-03-29T15:00:00Z",
+      "source_url": "https://www.ukpandi.com/news-and-resources/news/article/press-release-articles/2021/ever-given-media-statement/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The insurer dated the grounding to March 23 and the refloat to March 29, approximately six calendar days later.",
+      "attributes": {
+        "source_publisher": "UK P&I Club",
+        "measurements": [
+          {
+            "label": "Grounding-to-refloat interval",
+            "metric": "Grounding-to-refloat interval",
+            "value": 6,
+            "unit": "calendar-days",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Egypt"
+      }
+    },
+    {
+      "id": "suez-sca-march31-navigation",
+      "kind": "evidence",
+      "name": "Canal Authority two-way navigation statement",
+      "domain": "maritime",
+      "available_at": "2021-04-01T12:00:00Z",
+      "source_url": "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/31-3-2021.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Canal operator reported that navigation in both directions had resumed following refloating.",
+      "attributes": {
+        "source_publisher": "Suez Canal Authority",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Egypt"
+      }
+    },
+    {
+      "id": "suez-blockage-2021",
+      "kind": "event",
+      "name": "Ever Given canal obstruction",
+      "domain": "maritime",
+      "available_at": "2021-03-27T12:00:00Z",
+      "source_url": "https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        32.58,
+        30.02
+      ],
+      "description": "Approximate canal marker. A closed route does not identify any named company's shipment or cost.",
+      "attributes": {
+        "incident_date": "2021-03-23",
+        "coordinate_precision": "regional navigation corridor",
+        "region": "Egypt"
+      }
+    },
+    {
+      "id": "suez-canal",
+      "kind": "infrastructure",
+      "name": "Suez Canal",
+      "domain": "maritime",
+      "available_at": "2021-03-27T12:00:00Z",
+      "source_url": "https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        32.58,
+        30.02
+      ],
+      "attributes": {
+        "coordinate_precision": "regional navigation corridor",
+        "region": "Egypt"
+      }
+    },
+    {
+      "id": "suez-navigation-restored",
+      "kind": "outcome",
+      "name": "Two-way navigation restored",
+      "domain": "maritime",
+      "available_at": "2021-04-01T12:00:00Z",
+      "source_url": "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/31-3-2021.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The public statement describes the waterway's state, not a particular ship's later itinerary or cargo settlement.",
+      "attributes": {
+        "region": "Egypt"
+      }
+    },
+    {
+      "id": "panama-acp-october-advisory",
+      "kind": "evidence",
+      "name": "Authority drought and capacity advisory",
+      "domain": "environment",
+      "available_at": "2023-10-31T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2023/01/ADV48-2023-Reduction-in-Transits-Due-to-the-Ongoing-Deficit-in-Precipitation-in-the-Canal-Watershed.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The operator attributed booking restrictions to rainfall deficit and falling Gatun Lake levels. October advisory planned twenty daily slots for January.",
+      "attributes": {
+        "source_publisher": "Panama Canal Authority",
+        "measurements": [
+          {
+            "label": "Planned January daily slots",
+            "metric": "Planned January daily slots",
+            "value": 20,
+            "unit": "transits/day",
+            "classification": "forecast",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Panama"
+      }
+    },
+    {
+      "id": "panama-acp-december-revision",
+      "kind": "evidence",
+      "name": "Authority revises January plan",
+      "domain": "maritime",
+      "available_at": "2023-12-16T12:00:00Z",
+      "source_url": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The revised plan announced twenty-four daily transit opportunities from January 16.",
+      "attributes": {
+        "source_publisher": "Panama Canal Authority",
+        "measurements": [
+          {
+            "label": "Revised January daily slot plan",
+            "metric": "Revised January daily slot plan",
+            "value": 24,
+            "unit": "transits/day",
+            "classification": "forecast",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Panama"
+      }
+    },
+    {
+      "id": "panama-acp-january-outcome",
+      "kind": "evidence",
+      "name": "Operator reports January scheduled capacity",
+      "domain": "maritime",
+      "available_at": "2024-02-10T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2024/01/ADV04-2024-Monthly-Canal-Operations-Summary-%E2%80%93-January-2024.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The January operations summary reports a 24-per-day schedule from January 16. It separately lists realized monthly transits.",
+      "attributes": {
+        "source_publisher": "Panama Canal Authority",
+        "measurements": [
+          {
+            "label": "Reported mid-January schedule",
+            "metric": "Reported mid-January schedule",
+            "value": 24,
+            "unit": "transits/day",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Panama"
+      }
+    },
+    {
+      "id": "panama-watershed-drought-2023",
+      "kind": "event",
+      "name": "Canal watershed drought restriction",
+      "domain": "environment",
+      "available_at": "2023-10-31T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2023/01/ADV48-2023-Reduction-in-Transits-Due-to-the-Ongoing-Deficit-in-Precipitation-in-the-Canal-Watershed.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        -79.9,
+        9.1
+      ],
+      "description": "The marker denotes the broad watershed, not a single water level gauge.",
+      "attributes": {
+        "incident_date": "2023-10",
+        "coordinate_precision": "watershed overview",
+        "region": "Panama"
+      }
+    },
+    {
+      "id": "panama-canal",
+      "kind": "infrastructure",
+      "name": "Panama Canal",
+      "domain": "maritime",
+      "available_at": "2023-10-31T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2023/01/ADV48-2023-Reduction-in-Transits-Due-to-the-Ongoing-Deficit-in-Precipitation-in-the-Canal-Watershed.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        -79.7,
+        9.1
+      ],
+      "attributes": {
+        "coordinate_precision": "regional transportation corridor",
+        "region": "Panama"
+      }
+    },
+    {
+      "id": "panama-reported-midjanuary-schedule",
+      "kind": "outcome",
+      "name": "Mid-January opening schedule",
+      "domain": "maritime",
+      "available_at": "2024-02-10T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2024/01/ADV04-2024-Monthly-Canal-Operations-Summary-%E2%80%93-January-2024.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "measurements": [
+          {
+            "label": "Reported capacity from January 16",
+            "metric": "Reported capacity from January 16",
+            "value": 24,
+            "unit": "transits/day",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "region": "Panama"
+      }
+    },
+    {
+      "id": "chile-coordinador-march-report",
+      "kind": "evidence",
+      "name": "Chile system operator report submission",
+      "domain": "energy",
+      "available_at": "2025-03-20T12:00:00Z",
+      "source_url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-entrega-a-la-sec-informe-sobre-el-apagon-del-25-de-febrero/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The system operator reported submitting a February 25 outage analysis to the electricity regulator, covering the incident and recovery plan.",
+      "attributes": {
+        "source_publisher": "Coordinador Eléctrico Nacional",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Chile"
+      }
+    },
+    {
+      "id": "chile-national-blackout-2025",
+      "kind": "event",
+      "name": "Chile February electricity outage",
+      "domain": "energy",
+      "available_at": "2025-03-20T12:00:00Z",
+      "source_url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-entrega-a-la-sec-informe-sobre-el-apagon-del-25-de-febrero/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        -70.7,
+        -33.5
+      ],
+      "description": "Country context marker near the capital. This does not identify a fault, vulnerable component or restoration route.",
+      "attributes": {
+        "incident_date": "2025-02-25",
+        "coordinate_precision": "national context only",
+        "region": "Chile"
+      }
+    },
+    {
+      "id": "chile-national-electric-system",
+      "kind": "infrastructure",
+      "name": "Chile National Electric System",
+      "domain": "energy",
+      "available_at": "2025-03-20T12:00:00Z",
+      "source_url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-entrega-a-la-sec-informe-sobre-el-apagon-del-25-de-febrero/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Country-level public infrastructure context. The registry retains no control systems, switching sequences or individual components.",
+      "attributes": {
+        "region": "Chile"
+      }
+    },
+    {
+      "id": "wto-april2025-outlook",
+      "kind": "evidence",
+      "name": "WTO April 2025 trade outlook",
+      "domain": "trade",
+      "available_at": "2025-04-17T12:00:00Z",
+      "source_url": "https://www.wto.org/english/news_e/news25_e/tfore_16apr25_e.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The WTO projected a 0.2 percent decline in global merchandise-trade volume for 2025 under the policies included at the release cutoff.",
+      "attributes": {
+        "source_publisher": "WTO",
+        "measurements": [
+          {
+            "label": "2025 merchandise trade volume change",
+            "metric": "2025 merchandise trade volume change",
+            "value": -0.2,
+            "unit": "%",
+            "classification": "forecast",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Global"
+      }
+    },
+    {
+      "id": "wto-merchandise-april2025",
+      "kind": "event",
+      "name": "April merchandise trade forecast release",
+      "domain": "trade",
+      "available_at": "2025-04-17T12:00:00Z",
+      "source_url": "https://www.wto.org/english/news_e/news25_e/tfore_16apr25_e.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "This is a dated scenario forecast, not an observed annual result, carrier booking count or forecast for an individual company.",
+      "attributes": {
+        "incident_date": "2025-04-16",
+        "measurements": [
+          {
+            "label": "Global volume forecast under the reported policy",
+            "metric": "Global volume forecast under the reported policy",
+            "value": -0.2,
+            "unit": "%",
+            "classification": "forecast",
+            "comparator": "="
+          }
+        ],
+        "region": "Global"
+      }
+    },
+    {
+      "id": "imf-portwatch-early2024",
+      "kind": "evidence",
+      "name": "IMF PortWatch early-2024 canal trade estimates",
+      "domain": "trade",
+      "available_at": "2024-03-08T12:00:00Z",
+      "source_url": "https://www.imf.org/en/Blogs/Articles/2024/03/07/Red-Sea-Attacks-Disrupt-Global-Trade",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "IMF reported an estimated 50 percent year-over-year decline in Suez trade volume in the first two months of 2024. This is a separate period from the Ever Given grounding.",
+      "attributes": {
+        "source_publisher": "IMF",
+        "measurements": [
+          {
+            "label": "Suez first-two-month volume change",
+            "metric": "Suez first-two-month volume change",
+            "value": -50,
+            "unit": "%",
+            "classification": "estimate",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Global"
+      }
+    },
+    {
+      "id": "imf-suez-early2024-trade",
+      "kind": "event",
+      "name": "Early-2024 canal trade-volume change",
+      "domain": "trade",
+      "available_at": "2024-03-08T12:00:00Z",
+      "source_url": "https://www.imf.org/en/Blogs/Articles/2024/03/07/Red-Sea-Attacks-Disrupt-Global-Trade",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "incident_date": "2024-01 through 2024-02",
+        "measurement_method": "port traffic estimate",
+        "region": "Global"
+      }
+    },
+    {
+      "id": "toyota-ordering-outage-release",
+      "kind": "evidence",
+      "name": "Toyota production-order outage statement",
+      "domain": "enterprise",
+      "available_at": "2023-09-07T12:00:00Z",
+      "source_url": "https://global.toyota/en/newsroom/corporate/39732568.html",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Toyota reported an ordering system failure that paused domestic plant operations. The issuer says operations resumed after restoring the service.",
+      "attributes": {
+        "source_publisher": "Toyota Motor Corporation",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "toyota-domestic-ordering-outage-2023",
+      "kind": "event",
+      "name": "Toyota domestic ordering-service outage",
+      "domain": "enterprise",
+      "available_at": "2023-09-07T12:00:00Z",
+      "source_url": "https://global.toyota/en/newsroom/corporate/39732568.html",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        137.16,
+        35.08
+      ],
+      "description": "Region marker only. The issuer describes domestic disruption at aggregate level and no individual affected suppliers are identified here.",
+      "attributes": {
+        "incident_date": "2023-08",
+        "coordinate_precision": "regional corporate context",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "toyota-company",
+      "kind": "organization",
+      "name": "Toyota Motor Corporation",
+      "domain": "enterprise",
+      "available_at": "2023-09-07T12:00:00Z",
+      "source_url": "https://global.toyota/en/newsroom/corporate/39732568.html",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "aliases": [
+          "Toyota"
+        ],
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "tsmc-fy2023-filing",
+      "kind": "evidence",
+      "name": "TSMC FY2023 consolidated revenue filing",
+      "domain": "enterprise",
+      "available_at": "2024-04-19T12:00:00Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/d592628d20f.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "TSMC disclosed 2,161,735,800,000 Taiwan dollars of consolidated FY2023 revenue. It is neither earthquake exposure nor a supplier purchasing estimate.",
+      "attributes": {
+        "source_publisher": "SEC EDGAR / TSMC",
+        "measurements": [
+          {
+            "label": "FY2023 consolidated revenue",
+            "metric": "FY2023 consolidated revenue",
+            "value": 2161735800000,
+            "unit": "TWD",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "tsmc-fy2023-disclosure-event",
+      "kind": "event",
+      "name": "TSMC FY2023 filing availability",
+      "domain": "enterprise",
+      "available_at": "2024-04-19T12:00:00Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/d592628d20f.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "incident_date": "2024-04-18",
+        "accession_id": "0001193125-24-099840",
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "tsmc-company",
+      "kind": "organization",
+      "name": "Taiwan Semiconductor Manufacturing Co.",
+      "domain": "enterprise",
+      "available_at": "2024-04-19T12:00:00Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/d592628d20f.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "aliases": [
+          "TSMC"
+        ],
+        "company_identifier": "sec:0001046179",
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "tsmc-april18-tool-recovery",
+      "kind": "evidence",
+      "name": "TSMC April 18 tool-recovery report",
+      "domain": "enterprise",
+      "available_at": "2024-04-19T12:00:00Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000050/a20240418.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "TSMC reported tool recovery after the Hualien earthquake. Company tool status does not quantify general facility uptime, individual shipments or customer backlog.",
+      "attributes": {
+        "source_publisher": "SEC EDGAR / TSMC",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Taiwan"
+      }
+    },
+    {
+      "id": "renesas-naka-fire-notice",
+      "kind": "evidence",
+      "name": "Initial Renesas notice of fire at N3",
+      "domain": "manufacturing",
+      "available_at": "2021-03-20T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The issuer identifies a fire affecting part of the 300 mm line at Naka. The notice does not identify impacted customers.",
+      "attributes": {
+        "source_publisher": "Renesas Electronics",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "renesas-naka-june-status",
+      "kind": "evidence",
+      "name": "Renesas reported partial capacity recovery",
+      "domain": "manufacturing",
+      "available_at": "2021-06-02T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Renesas stated that by end-May the N3 building was at 88 percent of its prior capacity.",
+      "attributes": {
+        "source_publisher": "Renesas Electronics",
+        "measurements": [
+          {
+            "label": "Pre-fire capacity at end of May",
+            "metric": "Pre-fire capacity at end of May",
+            "value": 88,
+            "unit": "%",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "renesas-naka-recertificate",
+      "kind": "evidence",
+      "name": "Renesas later reported full production",
+      "domain": "manufacturing",
+      "available_at": "2021-11-16T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/document/rep/announcement-iatf-recertification",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The recertification letter reports return to pre-fire production levels. It does not state the exact date full production first returned.",
+      "attributes": {
+        "source_publisher": "Renesas Electronics",
+        "measurements": [
+          {
+            "label": "Production restored by November notice",
+            "metric": "Production restored by November notice",
+            "value": 100,
+            "unit": "%",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "naka-fire-2021",
+      "kind": "event",
+      "name": "Renesas Naka factory fire",
+      "domain": "manufacturing",
+      "available_at": "2021-03-20T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        140.53,
+        36.39
+      ],
+      "description": "The point denotes the reported locality, rather than the position of a line or industrial infrastructure.",
+      "attributes": {
+        "incident_date": "2021-03-19",
+        "coordinate_precision": "illustrative regional marker",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "renesas-naka-line",
+      "kind": "infrastructure",
+      "name": "Naka N3 manufacturing line",
+      "domain": "manufacturing",
+      "available_at": "2021-03-20T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The public plant name is sourced. No customer names or product allocations are inferred.",
+      "attributes": {
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "renesas-naka-partial-recovery",
+      "kind": "observation",
+      "name": "Reported partial capacity recovery",
+      "domain": "manufacturing",
+      "available_at": "2021-06-02T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "measurements": [
+          {
+            "label": "End-May capacity",
+            "metric": "End-May capacity",
+            "value": 88,
+            "unit": "%",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "renesas-naka-full-by-notice",
+      "kind": "outcome",
+      "name": "Full production confirmed by November notice",
+      "domain": "manufacturing",
+      "available_at": "2021-11-16T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/document/rep/announcement-iatf-recertification",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "attributes": {
+        "measurements": [
+          {
+            "label": "Production by November notice",
+            "metric": "Production by November notice",
+            "value": 100,
+            "unit": "%",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "naka-2011-renesas-march-update",
+      "kind": "evidence",
+      "name": "Renesas earthquake recovery update",
+      "domain": "manufacturing",
+      "available_at": "2011-03-30T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "The company reported Naka damage after the March 2011 earthquake and discussed provisional steps to resume production.",
+      "attributes": {
+        "source_publisher": "Renesas Electronics",
+        "measurements": [],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "renesas-naka-recovery-2011",
+      "kind": "event",
+      "name": "Naka earthquake recovery briefing",
+      "domain": "manufacturing",
+      "available_at": "2011-03-30T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Separate 2011 recovery case. It is not the 2021 Naka fire.",
+      "attributes": {
+        "incident_date": "2011-03-11",
+        "region": "Japan"
+      }
+    },
+    {
+      "id": "baltimore-usace-full-restoration",
+      "kind": "evidence",
+      "name": "USACE restoration statement for Baltimore channel",
+      "domain": "transportation",
+      "available_at": "2024-06-11T12:00:00Z",
+      "source_url": "https://www.nad.usace.army.mil/Media/News-Releases/Article/3802402/us-army-corps-of-engineers-announces-full-restoration-of-baltimores-fort-mchenr/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "On June 10 USACE announced the federal navigation channel was restored to its original 700 ft width and 50 ft depth. The restoration allowed full commercial maritime transit.",
+      "attributes": {
+        "source_publisher": "U.S. Army Corps of Engineers",
+        "measurements": [
+          {
+            "label": "Restoration channel width",
+            "metric": "Restoration channel width",
+            "value": 700,
+            "unit": "ft",
+            "classification": "reported",
+            "comparator": "="
+          },
+          {
+            "label": "Restoration channel depth",
+            "metric": "Restoration channel depth",
+            "value": 50,
+            "unit": "ft",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "United States"
+      }
+    },
+    {
+      "id": "baltimore-channel-restoration-2024",
+      "kind": "event",
+      "name": "Baltimore channel restoration announcement",
+      "domain": "transportation",
+      "available_at": "2024-06-11T12:00:00Z",
+      "source_url": "https://www.nad.usace.army.mil/Media/News-Releases/Article/3802402/us-army-corps-of-engineers-announces-full-restoration-of-baltimores-fort-mchenr/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        -76.57,
+        39.23
+      ],
+      "attributes": {
+        "incident_date": "2024-06-10",
+        "coordinate_precision": "broad port-area marker",
+        "region": "United States"
+      }
+    },
+    {
+      "id": "baltimore-fort-mchenry-channel",
+      "kind": "infrastructure",
+      "name": "Fort McHenry Federal Channel",
+      "domain": "transportation",
+      "available_at": "2024-06-11T12:00:00Z",
+      "source_url": "https://www.nad.usace.army.mil/Media/News-Releases/Article/3802402/us-army-corps-of-engineers-announces-full-restoration-of-baltimores-fort-mchenr/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Public navigation asset context only. No neighborhood or vessel-level data.",
+      "attributes": {
+        "region": "United States"
+      }
+    },
+    {
+      "id": "ocha-myanmar-april12-situation-report",
+      "kind": "evidence",
+      "name": "OCHA Myanmar earthquake response summary",
+      "domain": "humanitarian",
+      "available_at": "2025-04-14T12:00:00Z",
+      "source_url": "https://myanmar.un.org/en/292673-ocha-myanmar-earthquake-response-situation-report-no-2",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "OCHA described the April 11 response-plan addendum as an appeal of USD 275 million intended to reach 1.1 million people.",
+      "attributes": {
+        "source_publisher": "UN OCHA",
+        "measurements": [
+          {
+            "label": "Appeal amount",
+            "metric": "Appeal amount",
+            "value": 275000000,
+            "unit": "USD",
+            "classification": "appeal",
+            "comparator": "="
+          },
+          {
+            "label": "People intended to reach",
+            "metric": "People intended to reach",
+            "value": 1100000,
+            "unit": "people",
+            "classification": "target",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "myanmar-humanitarian-appeal-2025",
+      "kind": "event",
+      "name": "Myanmar earthquake humanitarian appeal",
+      "domain": "humanitarian",
+      "available_at": "2025-04-14T12:00:00Z",
+      "source_url": "https://myanmar.un.org/en/292673-ocha-myanmar-earthquake-response-situation-report-no-2",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "coordinates": [
+        96.1,
+        21.96
+      ],
+      "description": "Area-level marker. Appeal and target are not spend, delivery, or affected-population measurements.",
+      "attributes": {
+        "incident_date": "2025-04-11",
+        "coordinate_precision": "broad reporting region",
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "wfp-myanmar-april3-distribution",
+      "kind": "evidence",
+      "name": "WFP emergency food distribution update",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-04T12:00:00Z",
+      "source_url": "https://www.wfp.org/news/wfp-delivers-aid-hardest-hit-areas-earthquake-stricken-myanmar",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "On April 3 WFP said its food distributions had reached more than 24,000 people. It identified access and communications challenges at aggregate level.",
+      "attributes": {
+        "source_publisher": "UN World Food Programme",
+        "measurements": [
+          {
+            "label": "Reported people reached by April 3",
+            "metric": "Reported people reached by April 3",
+            "value": 24000,
+            "unit": "people",
+            "classification": "reported",
+            "comparator": ">"
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "myanmar-relief-food-distribution-2025",
+      "kind": "event",
+      "name": "WFP earthquake food-distribution update",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-04T12:00:00Z",
+      "source_url": "https://www.wfp.org/news/wfp-delivers-aid-hardest-hit-areas-earthquake-stricken-myanmar",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Aggregate historical response only. No names, beneficiary locations, operational routes or dispatch details.",
+      "attributes": {
+        "incident_date": "2025-04-03",
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "myanmar-relief-access-constraints",
+      "kind": "constraint",
+      "name": "WFP aggregate access and communications constraints",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-04T12:00:00Z",
+      "source_url": "https://www.wfp.org/news/wfp-delivers-aid-hardest-hit-areas-earthquake-stricken-myanmar",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "Published qualitative constraint. The registry does not describe how to access sensitive sites.",
+      "attributes": {
+        "region": "Myanmar"
+      }
+    },
+    {
+      "id": "noaa-ncei-global-march2025",
+      "kind": "evidence",
+      "name": "NCEI global surface-temperature assessment",
+      "domain": "environment",
+      "available_at": "2025-04-11T12:00:00Z",
+      "source_url": "https://www.ncei.noaa.gov/news/global-climate-202503",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "NOAA NCEI's April 10 publication ranked March 2025 third warmest globally and measured a surface temperature 1.31 degrees Celsius above its 20th-century comparison period.",
+      "attributes": {
+        "source_publisher": "NOAA NCEI",
+        "measurements": [
+          {
+            "label": "Global surface temperature anomaly",
+            "metric": "Global surface temperature anomaly",
+            "value": 1.31,
+            "unit": "°C",
+            "classification": "reported",
+            "comparator": "="
+          },
+          {
+            "label": "March warmth rank at publication",
+            "metric": "March warmth rank at publication",
+            "value": 3,
+            "unit": "rank",
+            "classification": "reported",
+            "comparator": "="
+          }
+        ],
+        "snapshot_precision": "fixed archival cutoff",
+        "region": "Global"
+      }
+    },
+    {
+      "id": "global-march-temperature-2025",
+      "kind": "event",
+      "name": "March global climate assessment release",
+      "domain": "environment",
+      "available_at": "2025-04-11T12:00:00Z",
+      "source_url": "https://www.ncei.noaa.gov/news/global-climate-202503",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "description": "A global monthly observation. It does not allocate cause or severity to a particular operational incident.",
+      "attributes": {
+        "incident_date": "2025-04-10",
+        "measurement_period": "2025-03",
+        "comparison_period": "20th century",
+        "region": "Global"
+      }
+    },
+    {
+      "id": "exercise-shelter-allocation",
+      "kind": "event",
+      "name": "Synthetic storm shelter intake",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "coordinates": [
+        -116.2,
+        43.61
+      ],
+      "description": "Compare the remaining overnight shelter places against synthetic reserve and mutual-aid arrangements.",
+      "attributes": {
+        "incident_date": "2025-04-18",
+        "scenario_models": [
+          "shelter-allocation"
+        ],
+        "scenario_inputs": {
+          "people": 680,
+          "existing_beds": 380,
+          "reserve_beds": 200,
+          "mutual_aid_beds": 200,
+          "budget": 35000
+        },
+        "coordinate_precision": "illustrative regional marker",
+        "synthetic_exercise": true,
+        "region": "Illustrative western US planning area"
+      }
+    },
+    {
+      "id": "exercise-shelter-allocation-assumptions",
+      "kind": "evidence",
+      "name": "Fictional inputs: shelter-allocation",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Hand-built planning assumptions for demonstration. No commercial or response records were supplied.",
+      "attributes": {
+        "inputs": {
+          "people": 680,
+          "existing_beds": 380,
+          "reserve_beds": 200,
+          "mutual_aid_beds": 200,
+          "budget": 35000
+        },
+        "model_id": "shelter-allocation",
+        "currency": "USD",
+        "region": "Illustrative western US planning area"
+      }
+    },
+    {
+      "id": "exercise-shelter-allocation-scenario",
+      "kind": "scenario",
+      "name": "Compare: Synthetic storm shelter intake",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Compare the remaining overnight shelter places against synthetic reserve and mutual-aid arrangements.",
+      "attributes": {
+        "scenario_models": [
+          "shelter-allocation"
+        ],
+        "inputs": {
+          "people": 680,
+          "existing_beds": 380,
+          "reserve_beds": 200,
+          "mutual_aid_beds": 200,
+          "budget": 35000
+        },
+        "model_id": "shelter-allocation",
+        "region": "Illustrative western US planning area"
+      }
+    },
+    {
+      "id": "exercise-port-congestion",
+      "kind": "event",
+      "name": "Synthetic port backlog",
+      "domain": "maritime",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "coordinates": [
+        -43.17,
+        -22.9
+      ],
+      "description": "Compare clearing a fictional vessel queue with longer operating hours or contracted diversions.",
+      "attributes": {
+        "incident_date": "2025-04-18",
+        "scenario_models": [
+          "port-congestion"
+        ],
+        "scenario_inputs": {
+          "initial_queue": 68,
+          "arrivals_per_day": 14,
+          "base_capacity": 15,
+          "extra_capacity": 8,
+          "divert_per_day": 4,
+          "days": 7,
+          "budget": 170000
+        },
+        "coordinate_precision": "illustrative regional marker",
+        "synthetic_exercise": true,
+        "region": "Illustrative South Atlantic port area"
+      }
+    },
+    {
+      "id": "exercise-port-congestion-assumptions",
+      "kind": "evidence",
+      "name": "Fictional inputs: port-congestion",
+      "domain": "maritime",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Hand-built planning assumptions for demonstration. No commercial or response records were supplied.",
+      "attributes": {
+        "inputs": {
+          "initial_queue": 68,
+          "arrivals_per_day": 14,
+          "base_capacity": 15,
+          "extra_capacity": 8,
+          "divert_per_day": 4,
+          "days": 7,
+          "budget": 170000
+        },
+        "model_id": "port-congestion",
+        "currency": "USD",
+        "region": "Illustrative South Atlantic port area"
+      }
+    },
+    {
+      "id": "exercise-port-congestion-scenario",
+      "kind": "scenario",
+      "name": "Compare: Synthetic port backlog",
+      "domain": "maritime",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Compare clearing a fictional vessel queue with longer operating hours or contracted diversions.",
+      "attributes": {
+        "scenario_models": [
+          "port-congestion"
+        ],
+        "inputs": {
+          "initial_queue": 68,
+          "arrivals_per_day": 14,
+          "base_capacity": 15,
+          "extra_capacity": 8,
+          "divert_per_day": 4,
+          "days": 7,
+          "budget": 170000
+        },
+        "model_id": "port-congestion",
+        "region": "Illustrative South Atlantic port area"
+      }
+    },
+    {
+      "id": "exercise-energy-storage-coverage",
+      "kind": "event",
+      "name": "Synthetic commercial power disruption",
+      "domain": "energy",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "coordinates": [
+        4.48,
+        51.92
+      ],
+      "description": "Compare a bounded battery and temporary supply alternatives for a fictional commercial load.",
+      "attributes": {
+        "incident_date": "2025-04-18",
+        "scenario_models": [
+          "energy-storage-coverage"
+        ],
+        "scenario_inputs": {
+          "hours": 10,
+          "demand": 110,
+          "initial_charge": 240,
+          "grid_supply": 55,
+          "recharge_power": 12,
+          "lease_power": 35,
+          "budget": 12000
+        },
+        "coordinate_precision": "illustrative regional marker",
+        "synthetic_exercise": true,
+        "region": "Illustrative Western Europe service area"
+      }
+    },
+    {
+      "id": "exercise-energy-storage-coverage-assumptions",
+      "kind": "evidence",
+      "name": "Fictional inputs: energy-storage-coverage",
+      "domain": "energy",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Hand-built planning assumptions for demonstration. No commercial or response records were supplied.",
+      "attributes": {
+        "inputs": {
+          "hours": 10,
+          "demand": 110,
+          "initial_charge": 240,
+          "grid_supply": 55,
+          "recharge_power": 12,
+          "lease_power": 35,
+          "budget": 12000
+        },
+        "model_id": "energy-storage-coverage",
+        "currency": "USD",
+        "region": "Illustrative Western Europe service area"
+      }
+    },
+    {
+      "id": "exercise-energy-storage-coverage-scenario",
+      "kind": "scenario",
+      "name": "Compare: Synthetic commercial power disruption",
+      "domain": "energy",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Compare a bounded battery and temporary supply alternatives for a fictional commercial load.",
+      "attributes": {
+        "scenario_models": [
+          "energy-storage-coverage"
+        ],
+        "inputs": {
+          "hours": 10,
+          "demand": 110,
+          "initial_charge": 240,
+          "grid_supply": 55,
+          "recharge_power": 12,
+          "lease_power": 35,
+          "budget": 12000
+        },
+        "model_id": "energy-storage-coverage",
+        "region": "Illustrative Western Europe service area"
+      }
+    },
+    {
+      "id": "exercise-civilian-relief-cargo",
+      "kind": "event",
+      "name": "Synthetic civilian food distribution backlog",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "coordinates": [
+        151.21,
+        -33.86
+      ],
+      "description": "Compare aggregate cargo and contracting alternatives. No actual relief sites, vehicle routes or recipients are included.",
+      "attributes": {
+        "incident_date": "2025-04-18",
+        "scenario_models": [
+          "civilian-relief-cargo"
+        ],
+        "scenario_inputs": {
+          "required_tonnes": 120,
+          "trip_capacity": 10,
+          "local_trips": 5,
+          "contract_trips": 10,
+          "budget": 46000
+        },
+        "coordinate_precision": "illustrative regional marker",
+        "synthetic_exercise": true,
+        "region": "Illustrative southern Pacific distribution area"
+      }
+    },
+    {
+      "id": "exercise-civilian-relief-cargo-assumptions",
+      "kind": "evidence",
+      "name": "Fictional inputs: civilian-relief-cargo",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Hand-built planning assumptions for demonstration. No commercial or response records were supplied.",
+      "attributes": {
+        "inputs": {
+          "required_tonnes": 120,
+          "trip_capacity": 10,
+          "local_trips": 5,
+          "contract_trips": 10,
+          "budget": 46000
+        },
+        "model_id": "civilian-relief-cargo",
+        "currency": "USD",
+        "region": "Illustrative southern Pacific distribution area"
+      }
+    },
+    {
+      "id": "exercise-civilian-relief-cargo-scenario",
+      "kind": "scenario",
+      "name": "Compare: Synthetic civilian food distribution backlog",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Compare aggregate cargo and contracting alternatives. No actual relief sites, vehicle routes or recipients are included.",
+      "attributes": {
+        "scenario_models": [
+          "civilian-relief-cargo"
+        ],
+        "inputs": {
+          "required_tonnes": 120,
+          "trip_capacity": 10,
+          "local_trips": 5,
+          "contract_trips": 10,
+          "budget": 46000
+        },
+        "model_id": "civilian-relief-cargo",
+        "region": "Illustrative southern Pacific distribution area"
+      }
+    },
+    {
+      "id": "exercise-transport-disruption",
+      "kind": "event",
+      "name": "Synthetic passenger service interruption",
+      "domain": "transportation",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "coordinates": [
+        -97.14,
+        49.9
+      ],
+      "description": "Compare replacement capacity for a fictional passenger service interruption.",
+      "attributes": {
+        "incident_date": "2025-04-18",
+        "scenario_models": [
+          "transport-disruption"
+        ],
+        "scenario_inputs": {
+          "passengers": 900,
+          "base_capacity": 300,
+          "detour_capacity": 420,
+          "shuttle_capacity": 360,
+          "budget": 70000
+        },
+        "coordinate_precision": "illustrative regional marker",
+        "synthetic_exercise": true,
+        "region": "Illustrative central Canada service area"
+      }
+    },
+    {
+      "id": "exercise-transport-disruption-assumptions",
+      "kind": "evidence",
+      "name": "Fictional inputs: transport-disruption",
+      "domain": "transportation",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Hand-built planning assumptions for demonstration. No commercial or response records were supplied.",
+      "attributes": {
+        "inputs": {
+          "passengers": 900,
+          "base_capacity": 300,
+          "detour_capacity": 420,
+          "shuttle_capacity": 360,
+          "budget": 70000
+        },
+        "model_id": "transport-disruption",
+        "currency": "USD",
+        "region": "Illustrative central Canada service area"
+      }
+    },
+    {
+      "id": "exercise-transport-disruption-scenario",
+      "kind": "scenario",
+      "name": "Compare: Synthetic passenger service interruption",
+      "domain": "transportation",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Compare replacement capacity for a fictional passenger service interruption.",
+      "attributes": {
+        "scenario_models": [
+          "transport-disruption"
+        ],
+        "inputs": {
+          "passengers": 900,
+          "base_capacity": 300,
+          "detour_capacity": 420,
+          "shuttle_capacity": 360,
+          "budget": 70000
+        },
+        "model_id": "transport-disruption",
+        "region": "Illustrative central Canada service area"
+      }
+    },
+    {
+      "id": "exercise-manufacturing-inventory",
+      "kind": "event",
+      "name": "Synthetic components backlog",
+      "domain": "manufacturing",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "coordinates": [
+        129.08,
+        35.19
+      ],
+      "description": "Compare advancing an emergency inventory order with no order, using the fictional benchmark cases.",
+      "attributes": {
+        "incident_date": "2025-04-18",
+        "scenario_models": [
+          "manufacturing-inventory"
+        ],
+        "scenario_inputs": {
+          "days": 14,
+          "stock": 600,
+          "capacity": 800
+        },
+        "coordinate_precision": "illustrative regional marker",
+        "synthetic_exercise": true,
+        "region": "Illustrative East Asia procurement area"
+      }
+    },
+    {
+      "id": "exercise-manufacturing-inventory-assumptions",
+      "kind": "evidence",
+      "name": "Fictional inputs: manufacturing-inventory",
+      "domain": "manufacturing",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Hand-built planning assumptions for demonstration. No commercial or response records were supplied.",
+      "attributes": {
+        "inputs": {
+          "days": 14,
+          "stock": 600,
+          "capacity": 800
+        },
+        "model_id": "manufacturing-inventory",
+        "currency": "USD",
+        "region": "Illustrative East Asia procurement area"
+      }
+    },
+    {
+      "id": "exercise-manufacturing-inventory-scenario",
+      "kind": "scenario",
+      "name": "Compare: Synthetic components backlog",
+      "domain": "manufacturing",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "description": "Compare advancing an emergency inventory order with no order, using the fictional benchmark cases.",
+      "attributes": {
+        "scenario_models": [
+          "manufacturing-inventory"
+        ],
+        "inputs": {
+          "days": 14,
+          "stock": 600,
+          "capacity": 800
+        },
+        "model_id": "manufacturing-inventory",
+        "region": "Illustrative East Asia procurement area"
+      }
+    },
+    {
+      "id": "exercise-relief-restricted-note",
+      "kind": "constraint",
+      "name": "Exercise-only restricted planning label",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "restricted",
+      "description": "Synthetic example used to exercise access projections. It contains no information about an actual relief operation.",
+      "attributes": {
+        "synthetic_exercise": true
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "myanmar-origin-provenance",
+      "kind": "relationship",
+      "name": "Evidence for the selected earthquake origin",
+      "domain": "natural-hazards",
+      "available_at": "2025-03-29T19:27:04Z",
+      "source_url": "https://earthquake.usgs.gov/product/losspager/us7000pn9s/us/1743276423606/onepager.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "myanmar-earthquake-2025",
+      "target_id": "myanmar-usgs-pager-mar29",
+      "evidence_ids": [
+        "myanmar-usgs-pager-mar29"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "hualien-origin-provenance",
+      "kind": "relationship",
+      "name": "Release-era geographic and narrative sources",
+      "domain": "natural-hazards",
+      "available_at": "2024-04-04T12:00:00Z",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us7000m9g4",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "hualien-earthquake-2024",
+      "target_id": "hualien-usgs-contributor-origin",
+      "evidence_ids": [
+        "hualien-usgs-contributor-origin",
+        "hualien-usgs-apr3-report"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "us-march-storm-provenance",
+      "kind": "relationship",
+      "name": "Weather chronology comes from month-end assessment",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-12T12:00:00Z",
+      "source_url": "https://www.ncei.noaa.gov/news/national-climate-202503",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "us-mid-march-severe-weather-2025",
+      "target_id": "us-march-storm-summary",
+      "evidence_ids": [
+        "us-march-storm-summary"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "suez-canal-obstructed",
+      "kind": "relationship",
+      "name": "Reported obstruction of canal",
+      "domain": "maritime",
+      "available_at": "2021-03-27T12:00:00Z",
+      "source_url": "https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "suez-blockage-2021",
+      "target_id": "suez-canal",
+      "evidence_ids": [
+        "suez-imo-march26-statement"
+      ],
+      "attributes": {
+        "relation": "reported-operating-effect"
+      }
+    },
+    {
+      "id": "suez-obstruction-refloat-evidence",
+      "kind": "relationship",
+      "name": "Reported grounding-to-refloat interval",
+      "domain": "maritime",
+      "available_at": "2021-03-29T15:00:00Z",
+      "source_url": "https://www.ukpandi.com/news-and-resources/news/article/press-release-articles/2021/ever-given-media-statement/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "suez-blockage-2021",
+      "target_id": "suez-pi-march29-update",
+      "evidence_ids": [
+        "suez-pi-march29-update"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "suez-navigation-outcome",
+      "kind": "relationship",
+      "name": "Authority-reported navigation outcome",
+      "domain": "maritime",
+      "available_at": "2021-04-01T12:00:00Z",
+      "source_url": "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/31-3-2021.aspx",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "suez-blockage-2021",
+      "target_id": "suez-navigation-restored",
+      "evidence_ids": [
+        "suez-sca-march31-navigation"
+      ],
+      "attributes": {
+        "relation": "reported-outcome"
+      }
+    },
+    {
+      "id": "panama-low-water-capacity",
+      "kind": "relationship",
+      "name": "Operator linked drought to capacity restrictions",
+      "domain": "environment",
+      "available_at": "2023-10-31T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2023/01/ADV48-2023-Reduction-in-Transits-Due-to-the-Ongoing-Deficit-in-Precipitation-in-the-Canal-Watershed.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "panama-watershed-drought-2023",
+      "target_id": "panama-canal",
+      "evidence_ids": [
+        "panama-acp-october-advisory"
+      ],
+      "attributes": {
+        "relation": "reported-operating-effect"
+      }
+    },
+    {
+      "id": "panama-revised-plan-evidence",
+      "kind": "relationship",
+      "name": "Authority released an updated plan",
+      "domain": "maritime",
+      "available_at": "2023-12-16T12:00:00Z",
+      "source_url": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "panama-canal",
+      "target_id": "panama-acp-december-revision",
+      "evidence_ids": [
+        "panama-acp-december-revision"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "panama-reported-capacity-evidence",
+      "kind": "relationship",
+      "name": "January schedule confirmed after the fact",
+      "domain": "maritime",
+      "available_at": "2024-02-10T12:00:00Z",
+      "source_url": "https://pancanal.com/wp-content/uploads/2024/01/ADV04-2024-Monthly-Canal-Operations-Summary-%E2%80%93-January-2024.pdf",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "panama-canal",
+      "target_id": "panama-reported-midjanuary-schedule",
+      "evidence_ids": [
+        "panama-acp-january-outcome"
+      ],
+      "attributes": {
+        "relation": "reported-outcome"
+      }
+    },
+    {
+      "id": "chile-blackout-grid-impact",
+      "kind": "relationship",
+      "name": "System operator documented widespread grid outage",
+      "domain": "energy",
+      "available_at": "2025-03-20T12:00:00Z",
+      "source_url": "https://www.coordinador.cl/novedades/coordinador-electrico-nacional-entrega-a-la-sec-informe-sobre-el-apagon-del-25-de-febrero/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "chile-national-blackout-2025",
+      "target_id": "chile-national-electric-system",
+      "evidence_ids": [
+        "chile-coordinador-march-report"
+      ],
+      "attributes": {
+        "relation": "reported-operating-effect"
+      }
+    },
+    {
+      "id": "wto-forecast-release-evidence",
+      "kind": "relationship",
+      "name": "Trade outlook sourced to the publication",
+      "domain": "trade",
+      "available_at": "2025-04-17T12:00:00Z",
+      "source_url": "https://www.wto.org/english/news_e/news25_e/tfore_16apr25_e.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "wto-merchandise-april2025",
+      "target_id": "wto-april2025-outlook",
+      "evidence_ids": [
+        "wto-april2025-outlook"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "suez-trade-estimate-location",
+      "kind": "relationship",
+      "name": "Trade volume estimate is about the canal",
+      "domain": "trade",
+      "available_at": "2024-03-08T12:00:00Z",
+      "source_url": "https://www.imf.org/en/Blogs/Articles/2024/03/07/Red-Sea-Attacks-Disrupt-Global-Trade",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "imf-suez-early2024-trade",
+      "target_id": "suez-canal",
+      "evidence_ids": [
+        "imf-portwatch-early2024"
+      ],
+      "attributes": {
+        "relation": "measured-in"
+      }
+    },
+    {
+      "id": "toyota-confirmed-involvement",
+      "kind": "relationship",
+      "name": "Issuer reports own domestic operations affected",
+      "domain": "enterprise",
+      "available_at": "2023-09-07T12:00:00Z",
+      "source_url": "https://global.toyota/en/newsroom/corporate/39732568.html",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "toyota-domestic-ordering-outage-2023",
+      "target_id": "toyota-company",
+      "evidence_ids": [
+        "toyota-ordering-outage-release"
+      ],
+      "attributes": {
+        "relation": "reported-operating-effect"
+      }
+    },
+    {
+      "id": "tsmc-issuer-filing",
+      "kind": "relationship",
+      "name": "Filing explicitly identifies the issuer",
+      "domain": "enterprise",
+      "available_at": "2024-04-19T12:00:00Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/d592628d20f.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "tsmc-fy2023-disclosure-event",
+      "target_id": "tsmc-company",
+      "evidence_ids": [
+        "tsmc-fy2023-filing"
+      ],
+      "attributes": {
+        "relation": "company-disclosure"
+      }
+    },
+    {
+      "id": "hualien-tsmc-report-context",
+      "kind": "relationship",
+      "name": "Issuer discussed tool recovery after Hualien",
+      "domain": "enterprise",
+      "available_at": "2024-04-19T12:00:00Z",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000050/a20240418.htm",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "hualien-earthquake-2024",
+      "target_id": "tsmc-company",
+      "evidence_ids": [
+        "tsmc-april18-tool-recovery"
+      ],
+      "attributes": {
+        "relation": "reported-company-context"
+      },
+      "description": "Links an issuer report to the event. It does not imply a relationship to the synthetic factory or an unknown named supplier."
+    },
+    {
+      "id": "naka-fire-affected-line",
+      "kind": "relationship",
+      "name": "Issuer identified the affected line",
+      "domain": "manufacturing",
+      "available_at": "2021-03-20T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "naka-fire-2021",
+      "target_id": "renesas-naka-line",
+      "evidence_ids": [
+        "renesas-naka-fire-notice"
+      ],
+      "attributes": {
+        "relation": "reported-operating-effect"
+      }
+    },
+    {
+      "id": "naka-endmay-status",
+      "kind": "relationship",
+      "name": "End-May capacity reported for the line",
+      "domain": "manufacturing",
+      "available_at": "2021-06-02T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "renesas-naka-line",
+      "target_id": "renesas-naka-partial-recovery",
+      "evidence_ids": [
+        "renesas-naka-june-status"
+      ],
+      "attributes": {
+        "relation": "reported-outcome"
+      }
+    },
+    {
+      "id": "naka-november-status",
+      "kind": "relationship",
+      "name": "Full production confirmed in November",
+      "domain": "manufacturing",
+      "available_at": "2021-11-16T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/document/rep/announcement-iatf-recertification",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "renesas-naka-line",
+      "target_id": "renesas-naka-full-by-notice",
+      "evidence_ids": [
+        "renesas-naka-recertificate"
+      ],
+      "attributes": {
+        "relation": "reported-outcome"
+      }
+    },
+    {
+      "id": "naka-2011-recovery-source",
+      "kind": "relationship",
+      "name": "Contemporary issuer recovery update",
+      "domain": "manufacturing",
+      "available_at": "2011-03-30T12:00:00Z",
+      "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "renesas-naka-recovery-2011",
+      "target_id": "naka-2011-renesas-march-update",
+      "evidence_ids": [
+        "naka-2011-renesas-march-update"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "baltimore-federal-channel-restored",
+      "kind": "relationship",
+      "name": "USACE confirms restored channel",
+      "domain": "transportation",
+      "available_at": "2024-06-11T12:00:00Z",
+      "source_url": "https://www.nad.usace.army.mil/Media/News-Releases/Article/3802402/us-army-corps-of-engineers-announces-full-restoration-of-baltimores-fort-mchenr/",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "baltimore-channel-restoration-2024",
+      "target_id": "baltimore-fort-mchenry-channel",
+      "evidence_ids": [
+        "baltimore-usace-full-restoration"
+      ],
+      "attributes": {
+        "relation": "reported-outcome"
+      }
+    },
+    {
+      "id": "myanmar-appeal-response-to-earthquake",
+      "kind": "relationship",
+      "name": "OCHA appeal refers to the documented earthquake",
+      "domain": "humanitarian",
+      "available_at": "2025-04-14T12:00:00Z",
+      "source_url": "https://myanmar.un.org/en/292673-ocha-myanmar-earthquake-response-situation-report-no-2",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "myanmar-earthquake-2025",
+      "target_id": "myanmar-humanitarian-appeal-2025",
+      "evidence_ids": [
+        "ocha-myanmar-april12-situation-report"
+      ],
+      "attributes": {
+        "relation": "documented-response"
+      }
+    },
+    {
+      "id": "myanmar-food-response-to-earthquake",
+      "kind": "relationship",
+      "name": "WFP linked its distribution to the earthquake",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-04T12:00:00Z",
+      "source_url": "https://www.wfp.org/news/wfp-delivers-aid-hardest-hit-areas-earthquake-stricken-myanmar",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "myanmar-earthquake-2025",
+      "target_id": "myanmar-relief-food-distribution-2025",
+      "evidence_ids": [
+        "wfp-myanmar-april3-distribution"
+      ],
+      "attributes": {
+        "relation": "documented-response"
+      }
+    },
+    {
+      "id": "myanmar-relief-constraint-evidence",
+      "kind": "relationship",
+      "name": "WFP reported constraints on the response",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-04T12:00:00Z",
+      "source_url": "https://www.wfp.org/news/wfp-delivers-aid-hardest-hit-areas-earthquake-stricken-myanmar",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "myanmar-relief-food-distribution-2025",
+      "target_id": "myanmar-relief-access-constraints",
+      "evidence_ids": [
+        "wfp-myanmar-april3-distribution"
+      ],
+      "attributes": {
+        "relation": "reported-constraint"
+      }
+    },
+    {
+      "id": "myanmar-appeal-and-relief-context",
+      "kind": "relationship",
+      "name": "Two distinct dated reports address the same response",
+      "domain": "humanitarian",
+      "available_at": "2025-04-14T12:00:00Z",
+      "source_url": "https://myanmar.un.org/en/292673-ocha-myanmar-earthquake-response-situation-report-no-2",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "medium",
+      "origin_id": "myanmar-humanitarian-appeal-2025",
+      "target_id": "myanmar-relief-food-distribution-2025",
+      "evidence_ids": [
+        "ocha-myanmar-april12-situation-report",
+        "wfp-myanmar-april3-distribution"
+      ],
+      "attributes": {
+        "relation": "related-public-report"
+      },
+      "description": "Different measures, windows and purposes. The appeal target is not the delivery count."
+    },
+    {
+      "id": "noaa-march-climate-provenance",
+      "kind": "relationship",
+      "name": "Global assessment release cites month-end observations",
+      "domain": "environment",
+      "available_at": "2025-04-11T12:00:00Z",
+      "source_url": "https://www.ncei.noaa.gov/news/global-climate-202503",
+      "verification": "reported",
+      "classification": "public",
+      "access": "public",
+      "confidence": "high",
+      "origin_id": "global-march-temperature-2025",
+      "target_id": "noaa-ncei-global-march2025",
+      "evidence_ids": [
+        "noaa-ncei-global-march2025"
+      ],
+      "attributes": {
+        "relation": "described-by"
+      }
+    },
+    {
+      "id": "exercise-shelter-allocation-scenario-link",
+      "kind": "relationship",
+      "name": "Exercise can be analyzed with typed scenario inputs",
+      "domain": "natural-hazards",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "confidence": "unknown",
+      "origin_id": "exercise-shelter-allocation",
+      "target_id": "exercise-shelter-allocation-scenario",
+      "evidence_ids": [
+        "exercise-shelter-allocation-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-scenario"
+      }
+    },
+    {
+      "id": "exercise-port-congestion-scenario-link",
+      "kind": "relationship",
+      "name": "Exercise can be analyzed with typed scenario inputs",
+      "domain": "maritime",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "confidence": "unknown",
+      "origin_id": "exercise-port-congestion",
+      "target_id": "exercise-port-congestion-scenario",
+      "evidence_ids": [
+        "exercise-port-congestion-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-scenario"
+      }
+    },
+    {
+      "id": "exercise-energy-storage-coverage-scenario-link",
+      "kind": "relationship",
+      "name": "Exercise can be analyzed with typed scenario inputs",
+      "domain": "energy",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "confidence": "unknown",
+      "origin_id": "exercise-energy-storage-coverage",
+      "target_id": "exercise-energy-storage-coverage-scenario",
+      "evidence_ids": [
+        "exercise-energy-storage-coverage-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-scenario"
+      }
+    },
+    {
+      "id": "exercise-civilian-relief-cargo-scenario-link",
+      "kind": "relationship",
+      "name": "Exercise can be analyzed with typed scenario inputs",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "confidence": "unknown",
+      "origin_id": "exercise-civilian-relief-cargo",
+      "target_id": "exercise-civilian-relief-cargo-scenario",
+      "evidence_ids": [
+        "exercise-civilian-relief-cargo-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-scenario"
+      }
+    },
+    {
+      "id": "exercise-transport-disruption-scenario-link",
+      "kind": "relationship",
+      "name": "Exercise can be analyzed with typed scenario inputs",
+      "domain": "transportation",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "confidence": "unknown",
+      "origin_id": "exercise-transport-disruption",
+      "target_id": "exercise-transport-disruption-scenario",
+      "evidence_ids": [
+        "exercise-transport-disruption-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-scenario"
+      }
+    },
+    {
+      "id": "exercise-manufacturing-inventory-scenario-link",
+      "kind": "relationship",
+      "name": "Exercise can be analyzed with typed scenario inputs",
+      "domain": "manufacturing",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "public",
+      "confidence": "unknown",
+      "origin_id": "exercise-manufacturing-inventory",
+      "target_id": "exercise-manufacturing-inventory-scenario",
+      "evidence_ids": [
+        "exercise-manufacturing-inventory-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-scenario"
+      }
+    },
+    {
+      "id": "exercise-relief-restricted-link",
+      "kind": "relationship",
+      "name": "Private-view synthetic assumption marker",
+      "domain": "civilian-relief-logistics",
+      "available_at": "2025-04-18T12:00:00Z",
+      "source_url": null,
+      "verification": "unverified",
+      "classification": "synthetic",
+      "access": "restricted",
+      "confidence": "unknown",
+      "origin_id": "exercise-civilian-relief-cargo",
+      "target_id": "exercise-relief-restricted-note",
+      "evidence_ids": [
+        "exercise-civilian-relief-cargo-assumptions"
+      ],
+      "attributes": {
+        "relation": "synthetic-restriction"
+      }
+    }
+  ]
+}

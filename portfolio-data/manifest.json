@@ -1,0 +1,42 @@
+{
+  "contract": "atlas.portfolio.v1",
+  "files": {
+    "analyst-examples.json": {
+      "bytes": 67907,
+      "sha256": "7f0ecd96a165e146458d383ed9e00b7e04fea7100983892cdf4cb2777fc075c1"
+    },
+    "capabilities.json": {
+      "bytes": 440,
+      "sha256": "0ae2c1fede0dfad94b5babf45ac11a98abcda5c6b77e8c1ef9c53be1932e3187"
+    },
+    "cases.json": {
+      "bytes": 5751,
+      "sha256": "54f13752e8c5af0ffdc6ba0098ca5d2bb3710559eba7f929827a059b2c199032"
+    },
+    "evaluation-summary.json": {
+      "bytes": 4515,
+      "sha256": "906e64fff72290d93d0e79d84904b8c6d03680e77b242c8c7f7098910740783c"
+    },
+    "evidence.json": {
+      "bytes": 175833,
+      "sha256": "32cb0f1a4e649fdb52518067b0e13424a0eacd440b1589706a3193bccbb05765"
+    },
+    "historical-results.json": {
+      "bytes": 76096,
+      "sha256": "f4f7f3a706a79c0fc6da8969402972eb8a19676ef5227f2f8ed263f460ccf761"
+    },
+    "model-metadata.json": {
+      "bytes": 12199,
+      "sha256": "993b49ce11754a19e741aad608498443b8842fce2b4e9dfa70552a5866d28f4a"
+    },
+    "relationships.json": {
+      "bytes": 39619,
+      "sha256": "52379be1e89634152ac2edbc813c6bbdfd8cd6478fa0e2f858e123b9bff51f4e"
+    },
+    "scenarios.json": {
+      "bytes": 56925,
+      "sha256": "61294e7926cf2b4539f8c1e3032a3b914bd0e0162657decd2855744e1712cbae"
+    }
+  },
+  "scope": "bundled scenarios and public source references only"
+}

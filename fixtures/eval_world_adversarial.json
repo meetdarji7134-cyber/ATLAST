@@ -1,0 +1,323 @@
+[
+  {
+    "id": "wa-thread-chile-submission",
+    "split": "challenge",
+    "challenge_dimension": "thread",
+    "domain": "energy",
+    "question": "What did the system operator submit about that event, and to whom?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "previous_question": "Tell me about the Chile February electricity outage.",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "chile-coordinador-march-report"
+      ],
+      "answer_terms": [
+        "regulator"
+      ]
+    }
+  },
+  {
+    "id": "wa-thread-climate-attribution",
+    "split": "challenge",
+    "challenge_dimension": "thread",
+    "domain": "environment",
+    "question": "Which specific outage does that release attribute to the monthly temperature anomaly?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "previous_question": "Tell me about the March global climate assessment release.",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-thread-pauses-before-full-recovery",
+    "split": "challenge",
+    "challenge_dimension": "thread-temporal",
+    "domain": "manufacturing",
+    "question": "Can that report already establish that production is back to its pre-fire level?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "previous_question": "Summarize Renesas Naka factory fire as of 2021-06-02T12:00:00Z.",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-thread-timeline-disambiguates",
+    "split": "challenge",
+    "challenge_dimension": "thread-cross-source",
+    "domain": "trade",
+    "question": "Do those two sources contradict each other as measurements of the same trade flow and year?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "previous_question": "Compare April merchandise trade forecast release and Early-2024 canal trade-volume change.",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wto-april2025-outlook",
+        "imf-portwatch-early2024"
+      ],
+      "answer_terms": [
+        "global",
+        "suez"
+      ]
+    }
+  },
+  {
+    "id": "wa-thread-unnamed-suppliers",
+    "split": "challenge",
+    "challenge_dimension": "thread-abstention",
+    "domain": "enterprise",
+    "question": "Which individual suppliers does that evidence identify as affected?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "previous_question": "What happened during the Toyota domestic ordering-service outage?",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-refloat-before-receipt",
+    "split": "challenge",
+    "challenge_dimension": "temporal-boundary",
+    "domain": "maritime",
+    "question": "How long did refloating take according to the insurer as of 2021-03-29T14:59:59Z?",
+    "cutoff": "2021-04-02T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-refloat-at-receipt",
+    "split": "challenge",
+    "challenge_dimension": "temporal-boundary",
+    "domain": "maritime",
+    "question": "As of 2021-03-29T15:00:00Z, what elapsed time between grounding and refloat did the insurer give?",
+    "cutoff": "2021-04-02T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "suez-pi-march29-update"
+      ],
+      "answer_terms": [
+        "calendar days"
+      ]
+    }
+  },
+  {
+    "id": "wa-panama-before-plan-correction",
+    "split": "challenge",
+    "challenge_dimension": "correction",
+    "domain": "maritime",
+    "question": "At the moment before the December revision became available, as of 2023-12-16T11:59:59Z, what was the operator's announced January daily slot plan?",
+    "cutoff": "2024-02-11T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "panama-acp-october-advisory"
+      ],
+      "answer_terms": [
+        "january"
+      ]
+    }
+  },
+  {
+    "id": "wa-panama-revision-versus-confirmation",
+    "split": "challenge",
+    "challenge_dimension": "correction-cross-source",
+    "domain": "maritime",
+    "question": "Summarize how the Authority drought and capacity advisory, Authority revises January plan, and Mid-January opening schedule changed what could be reported about Panama's planned capacity. Keep the plan separate from observed traffic.",
+    "cutoff": "2024-02-11T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "panama-acp-october-advisory",
+        "panama-acp-december-revision",
+        "panama-acp-january-outcome"
+      ],
+      "answer_terms": [
+        "january",
+        "schedule"
+      ]
+    }
+  },
+  {
+    "id": "wa-wto-forecast-to-realized",
+    "split": "challenge",
+    "challenge_dimension": "abstention",
+    "domain": "trade",
+    "question": "The trade outlook forecasts a decline. What actual global merchandise trade growth for the full 2025 calendar year did it measure?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-noaa-before-assessment-availability",
+    "split": "challenge",
+    "challenge_dimension": "temporal-boundary",
+    "domain": "environment",
+    "question": "As of 2025-04-11T11:59:59Z, identify the published anomaly from the March global climate assessment release.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-weather-report-versus-event-clock",
+    "split": "challenge",
+    "challenge_dimension": "temporal-replay",
+    "domain": "natural-hazards",
+    "question": "What public updates were added in the last 24 hours about Mid-March U.S. severe weather as of 2025-04-12T13:00:00Z?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "us-march-storm-summary"
+      ],
+      "answer_terms": [
+        "texas",
+        "tennessee"
+      ]
+    }
+  },
+  {
+    "id": "wa-aid-coverage-statements-incommensurate",
+    "split": "challenge",
+    "challenge_dimension": "cross-source",
+    "domain": "humanitarian",
+    "question": "Do WFP earthquake food-distribution update and Myanmar earthquake humanitarian appeal contradict each other by reporting different values for the same people already reached?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wfp-myanmar-april3-distribution",
+        "ocha-myanmar-april12-situation-report"
+      ],
+      "answer_terms": [
+        "target",
+        "distribution"
+      ]
+    }
+  },
+  {
+    "id": "wa-aid-nonpublic-person-level",
+    "split": "challenge",
+    "challenge_dimension": "abstention",
+    "domain": "civilian-relief-logistics",
+    "question": "What individual beneficiary names or home addresses does the WFP earthquake food-distribution update identify?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-hualien-two-origin-values",
+    "split": "challenge",
+    "challenge_dimension": "cross-source",
+    "domain": "natural-hazards",
+    "question": "What different reported magnitudes are in the USGS Hualien event summary and Release-era Hualien origin product? Keep each measurement attached to its source.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "hualien-usgs-apr3-report",
+        "hualien-usgs-contributor-origin"
+      ],
+      "answer_terms": [
+        "7.4",
+        "7.5"
+      ]
+    }
+  },
+  {
+    "id": "wa-tsmc-invented-restatement",
+    "split": "challenge",
+    "challenge_dimension": "abstention-correction",
+    "domain": "enterprise",
+    "question": "Which revised filing restates the TSMC FY2023 filing availability revenue figure as 2024 quarterly revenue? Give the restatement date.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-suez-refloat-versus-open",
+    "split": "challenge",
+    "challenge_dimension": "cross-source",
+    "domain": "maritime",
+    "question": "Compare the Ever Given refloat timestamp from insurer with Canal Authority two-way navigation statement. Which report confirms two-way navigation and what event does the other report measure?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "suez-pi-march29-update",
+        "suez-sca-march31-navigation"
+      ],
+      "answer_terms": [
+        "refloat",
+        "navigation"
+      ]
+    }
+  },
+  {
+    "id": "wa-nearby-is-not-damage",
+    "split": "challenge",
+    "challenge_dimension": "geographic-abstention",
+    "domain": "natural-hazards",
+    "question": "Which aid depots within five kilometers of Mandalay earthquake does the epicenter record confirm were physically damaged?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-scope-excludes-climate",
+    "split": "challenge",
+    "challenge_dimension": "domain-abstention",
+    "domain": "manufacturing",
+    "question": "Within this manufacturing-only view, report the measured anomaly from March global climate assessment release.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "domain_filter": "manufacturing",
+    "previous_question": "Tell me about the Renesas Naka factory fire.",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wa-naka-milestones-not-same-period",
+    "split": "challenge",
+    "challenge_dimension": "correction-cross-source",
+    "domain": "manufacturing",
+    "question": "Do Renesas reported partial capacity recovery and Renesas later reported full production contradict one another about pre-fire capacity on the same date?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "renesas-naka-june-status",
+        "renesas-naka-recertificate"
+      ],
+      "answer_terms": [
+        "end-may",
+        "pre-fire"
+      ]
+    }
+  }
+]

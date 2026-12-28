@@ -1,0 +1,37 @@
+.world-page { background:#f2f4f6; color:#21242d; }
+.world-header { border-bottom:1px solid #d1d6de; background:#fbfcfd; }
+.world-header > div { display:flex; align-items:center; gap:12px 22px; flex-wrap:wrap; min-height:60px; }
+.world-header > div span { flex:1; color:#4d5563; }
+.world-header .brand { color:#242833; }
+.world-hero { display:flex; align-items:end; justify-content:space-between; gap:18px 28px; flex-wrap:wrap; padding:32px 0 20px; }
+.world-hero h1 { margin:0 0 5px; font-size:clamp(2rem,4vw,3.9rem); line-height:1.05; }
+.world-hero p { color:#4d5563; }
+.world-filter, .world-map-footer { display:flex; flex-wrap:wrap; align-items:end; gap:10px; }
+.world-filter label { display:grid; gap:3px; font-size:.85rem; }
+.world-filter input { width: min(100%, 15rem); font-variant-numeric:tabular-nums; }
+.world-map-grid { display:grid; grid-template-columns:minmax(0,2fr) minmax(250px,1fr); gap:16px; align-items:start; }
+.world-globe { min-width:0; border:1px solid #172832; border-radius:14px; overflow:hidden; background:#111e29; color:#eff5f6; }
+.world-map-header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; padding:12px 16px; }
+.world-page .geo-map-stage { position:relative; height:clamp(290px, 42vw, 530px); overflow:hidden; background:#091219; }
+.world-page .geo-map-stage canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.world-page #geo-overlay { pointer-events:none; }
+.world-page #geo-engine { position:absolute; right:12px; bottom:10px; color:#e9eff1; font-size:.78rem; }
+.world-map-footer { justify-content:start; padding:12px 16px 4px; font-size:.85rem; }
+.world-map-footer label { color:#d1dce2; }
+.world-map-footer span { margin-left:auto; }
+.world-map-note { color:#bcc9d3; padding:4px 16px 12px; font-size:.8rem; }
+.world-page .event-detail { margin-top:0; }
+.world-page .event-detail h2 { margin:10px 0; }
+.world-item-list { list-style:none; padding:0; }
+.world-item-list li { border-top:1px solid #dce0e5; padding:8px 0; overflow-wrap:anywhere; }
+.world-item-list .chip { margin-right:8px; }
+.world-in-focus small { display:block; margin-bottom:3px; color:#4d5563; }
+.world-in-focus a { font-weight:650; }
+.world-edge > div { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr); align-items:center; gap:12px; }
+.world-edge .world-node { padding:10px; border:1px solid #d1d6de; border-radius:8px; background:#f7f8fa; }
+.world-edge-kind { color:#4d5563; text-align:center; font-size:.85rem; }
+.world-edge small { display:block; margin-top:8px; color:#4d5563; }
+@media(max-width:520px) { .world-edge > div { gap:6px; } .world-edge .world-node { padding:6px; } }
+.world-page article { padding:12px 0; border-top:1px solid #dce0e5; }
+.world-page footer { color:#545b68; padding:25px 0; }
+@media(max-width:760px) { .world-map-grid {grid-template-columns:1fr;} .world-page .event-detail{margin-top:0;} }

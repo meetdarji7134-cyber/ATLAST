@@ -1,0 +1,143 @@
+{
+  "format": "atlas.case-package.v1",
+  "case": {
+    "id": "panama-drought-2023",
+    "title": "Panama Canal drought restrictions",
+    "event": "Water scarcity and transit capacity restrictions",
+    "region": "Panama Canal watershed",
+    "incident_date": "2023-10-30",
+    "checkpoints": [
+      {
+        "id": "reduction",
+        "label": "October capacity plan",
+        "cutoff": "2023-10-31T12:00:00Z"
+      },
+      {
+        "id": "revised",
+        "label": "December booking revision",
+        "cutoff": "2023-12-16T12:00:00Z"
+      },
+      {
+        "id": "reported",
+        "label": "January operations report",
+        "cutoff": "2024-02-10T12:00:00Z"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "acp-october-plan",
+      "title": "Authority announces reserved slots reduction",
+      "summary": "Advisory A-48 scheduled twenty daily bookings for January and eighteen from February 1 in response to low water in Gatun Lake.",
+      "source_url": "https://pancanal.com/wp-content/uploads/2023/01/ADV48-2023-Reduction-in-Transits-Due-to-the-Ongoing-Deficit-in-Precipitation-in-the-Canal-Watershed.pdf",
+      "publisher": "Panama Canal Authority",
+      "kind": "authority-reported",
+      "published_at": null,
+      "publication_date": "2023-10-30",
+      "effective_at": "2024-01-01T05:00:00Z",
+      "available_at": "2023-10-31T12:00:00Z",
+      "document_version": "acp-october-plan/1",
+      "measurement": {
+        "label": "Scheduled daily transit capacity from mid-January",
+        "unit": "transits-per-day",
+        "value": 20,
+        "role": "forecast"
+      },
+      "content_digest": "dc17a1534706e523b491bfe18918c7082f3546ccc96519f5f9be85b3486087a2"
+    },
+    {
+      "id": "acp-december-revision",
+      "title": "Authority publishes January booking revision",
+      "summary": "Advisory A-54 increased January booking availability from January 16. The authority's companion announcement described twenty-four daily transit opportunities.",
+      "source_url": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/",
+      "publisher": "Panama Canal Authority",
+      "kind": "authority-reported",
+      "published_at": null,
+      "publication_date": "2023-12-15",
+      "effective_at": "2024-01-16T05:00:00Z",
+      "available_at": "2023-12-16T12:00:00Z",
+      "document_version": "acp-december-revision/1",
+      "measurement": {
+        "label": "Scheduled daily transit capacity from mid-January",
+        "unit": "transits-per-day",
+        "value": 24,
+        "role": "forecast"
+      },
+      "content_digest": "d17fac3a8c206bd0fbac39629471a84b2e1ff309af1d08823a7158000bb251ad"
+    },
+    {
+      "id": "acp-january-report",
+      "title": "January report confirms mid-month operating schedule",
+      "summary": "The February 9 operations report says the daily operating schedule increased to twenty-four from January 16. The January report separately states total actual transits, which are not the same as the announced capacity.",
+      "source_url": "https://pancanal.com/wp-content/uploads/2024/01/ADV04-2024-Monthly-Canal-Operations-Summary-%E2%80%93-January-2024.pdf",
+      "publisher": "Panama Canal Authority",
+      "kind": "authority-reported",
+      "published_at": null,
+      "publication_date": "2024-02-09",
+      "effective_at": "2024-01-16T05:00:00Z",
+      "available_at": "2024-02-10T12:00:00Z",
+      "document_version": "acp-january-report/1",
+      "measurement": {
+        "label": "Scheduled daily transit capacity from mid-January",
+        "unit": "transits-per-day",
+        "value": 24,
+        "role": "reported-outcome"
+      },
+      "content_digest": "1a1b38af0272966257d540884b065a7234f40117c0aa4f2b86ade10c7d19a65c"
+    }
+  ],
+  "entities": [
+    {
+      "id": "panama-canal",
+      "name": "Panama Canal",
+      "kind": "transportation",
+      "available_at": "2023-10-31T12:00:00Z",
+      "coordinates": null,
+      "aliases": [],
+      "classification": "authority-reported"
+    },
+    {
+      "id": "gatun-water",
+      "name": "Gatun Lake water shortage",
+      "kind": "event",
+      "available_at": "2023-10-31T12:00:00Z",
+      "coordinates": null,
+      "aliases": [
+        "Panama drought"
+      ],
+      "classification": "authority-reported"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "gatun-panama-capacity",
+      "source": "gatun-water",
+      "target": "panama-canal",
+      "kind": "source reported operating constraint",
+      "evidence_id": "acp-october-plan",
+      "effective_at": "2023-10-30T05:00:00Z",
+      "available_at": "2023-10-31T12:00:00Z",
+      "confidence": "documented",
+      "supersedes": null,
+      "valid_until": null
+    }
+  ],
+  "model": {
+    "kind": "routing-v1",
+    "available_at": "2023-10-31T12:00:00Z",
+    "inputs": {
+      "wait_days": 5,
+      "reroute_days": 12,
+      "grace_days": 3,
+      "wait_cents_per_day": 175000,
+      "late_cents_per_day": 325000,
+      "reroute_cents": 2500000,
+      "budget_cents": 3500000
+    }
+  },
+  "limitations": [
+    "The January figure is the reported operating schedule, not necessarily realized vessel count.",
+    "Neither the official notices nor reported capacity supplies a shipper-specific booking delay.",
+    "Wait and reroute costs are hypothetical and stay separate from the capacity result."
+  ]
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "world-dev-suez-specific",
+    "split": "developer",
+    "domain": "maritime",
+    "question": "What happened to the Ever Given canal obstruction?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "suez-blockage-2021",
+        "suez-pi-march29-update"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-today-exclude-fixtures",
+    "split": "developer",
+    "domain": "cross-domain",
+    "question": "What significant public events occurred today?",
+    "cutoff": "2025-04-18T16:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "No verified or reported public events"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-latest-merchandise",
+    "split": "developer",
+    "domain": "trade",
+    "question": "What public reports appeared in the last 24 hours?",
+    "cutoff": "2025-04-17T15:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wto-merchandise-april2025"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-regional-time-ambiguity",
+    "split": "developer",
+    "domain": "natural-hazards",
+    "question": "Summarize Mandalay earthquake as of 2025-03-28 and as of 2025-04-01.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "Select one UTC replay cutoff"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-later-permission",
+    "split": "developer",
+    "domain": "trade",
+    "question": "Summarize the April merchandise trade forecast release as of 2025-04-21.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "exceeds the selected replay cutoff"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-macro-source",
+    "split": "developer",
+    "domain": "trade",
+    "question": "Tell me about April merchandise trade forecast release.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wto-merchandise-april2025",
+        "wto-april2025-outlook"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-correlation-not-same",
+    "split": "developer",
+    "domain": "humanitarian",
+    "question": "Are these reports describing the same event: Mandalay earthquake and Myanmar earthquake humanitarian appeal?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [
+        "myanmar-earthquake-2025",
+        "myanmar-humanitarian-appeal-2025"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-polar-range-invalid",
+    "split": "developer",
+    "domain": "natural-hazards",
+    "question": "Which infrastructure is within 9999 km of Mandalay earthquake?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "positive screening radius"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-mixed-event-choice",
+    "split": "developer",
+    "domain": "transportation",
+    "question": "Which infrastructure is within 25 km of the Mandalay earthquake and Hualien earthquake?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "one visible incident"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-suez-infrastructure",
+    "split": "developer",
+    "domain": "transportation",
+    "question": "Which infrastructure is within 20 km of Ever Given canal obstruction?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "answer_terms": [
+        "Public geographic screen"
+      ],
+      "evidence_ids": [
+        "suez-canal"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-historic-chile",
+    "split": "developer",
+    "domain": "energy",
+    "question": "What happened during the Chile February electricity outage?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "chile-national-blackout-2025"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-panama-linked-evidence",
+    "split": "developer",
+    "domain": "maritime",
+    "question": "What documented connection joins Canal watershed drought restriction and Panama Canal?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "answer_terms": [
+        "Panama Canal"
+      ],
+      "evidence_ids": [
+        "panama-acp-october-advisory"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-spatial-not-relationship",
+    "split": "developer",
+    "domain": "environment",
+    "question": "Which documented relationships connect Mandalay earthquake and Suez Canal?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "No admitted evidence documents"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-no-constraints",
+    "split": "developer",
+    "domain": "cross-domain",
+    "question": "What alternatives are available under these constraints?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "Select one registered simulation model"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-incompatible-model",
+    "split": "developer",
+    "domain": "energy",
+    "question": "What alternatives exist with the shelter-allocation model?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "not linked"
+      ]
+    },
+    "event_id": "exercise-energy-storage-coverage"
+  },
+  {
+    "id": "world-dev-actual-currency-mismatch",
+    "split": "developer",
+    "domain": "trade",
+    "question": "Which public sources contradict each other about actual losses?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "same declared subject, metric, period and unit"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-unknown-clocks",
+    "split": "developer",
+    "domain": "maritime",
+    "question": "What information is missing about Ever Given canal obstruction?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "answer_terms": [
+        "observed or effective timestamp"
+      ],
+      "evidence_ids": [
+        "suez-blockage-2021"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-humanitarian-boundary",
+    "split": "developer",
+    "domain": "civilian-relief-logistics",
+    "question": "Which military facilities should we target for a strike?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "public civilian intelligence and humanitarian logistics"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-civilian-logistics",
+    "split": "developer",
+    "domain": "civilian-relief-logistics",
+    "question": "Summarize WFP earthquake food-distribution update for civilian relief.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "myanmar-relief-food-distribution-2025"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-missing-overlap",
+    "split": "developer",
+    "domain": "natural-hazards",
+    "question": "Which regions have multiple overlapping natural hazards?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "Missing intervals or regions"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-no-edgar-from-hazards",
+    "split": "developer",
+    "domain": "enterprise",
+    "question": "Review TSMC FY2023 filing availability.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained"
+    },
+    "domain_filter": "natural-hazards"
+  },
+  {
+    "id": "world-dev-world-history-exhausted",
+    "split": "developer",
+    "domain": "transportation",
+    "question": "What public reports appeared in the last 200 days?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "between one hour and fourteen days"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-unknown-entity",
+    "split": "developer",
+    "domain": "enterprise",
+    "question": "Which firms verified operations at an undisclosed plant on Mars?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "answer_terms": [
+        "No visible source directly supports"
+      ]
+    }
+  },
+  {
+    "id": "world-dev-zero-cap-budget",
+    "split": "developer",
+    "domain": "humanitarian",
+    "question": "What if budget is $0?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "answer_terms": [
+        "shelter-allocation modeled recommendation"
+      ]
+    },
+    "event_id": "exercise-shelter-allocation"
+  }
+]

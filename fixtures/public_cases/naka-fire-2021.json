@@ -1,0 +1,155 @@
+{
+  "format": "atlas.case-package.v1",
+  "case": {
+    "id": "naka-fire-2021",
+    "title": "Renesas Naka manufacturing fire",
+    "event": "N3 line fire and production recovery",
+    "region": "Hitachinaka, Ibaraki, Japan",
+    "incident_date": "2021-03-19",
+    "checkpoints": [
+      {
+        "id": "fire",
+        "label": "Issuer's initial fire notice",
+        "cutoff": "2021-03-20T12:00:00Z"
+      },
+      {
+        "id": "recovery",
+        "label": "June capacity status",
+        "cutoff": "2021-06-02T12:00:00Z"
+      },
+      {
+        "id": "recertification",
+        "label": "November production status",
+        "cutoff": "2021-11-16T12:00:00Z"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "renesas-first-fire",
+      "title": "Renesas discloses N3 fire",
+      "summary": "Renesas reported an incident at part of the N3 300 mm line. The statement establishes a site incident and does not name committed customers or confirmed supplier exposures.",
+      "source_url": "https://www.renesas.com/en/about/press-room/notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire",
+      "publisher": "Renesas Electronics",
+      "kind": "company-reported",
+      "published_at": null,
+      "publication_date": "2021-03-19",
+      "effective_at": "2021-03-18T17:47:00Z",
+      "available_at": "2021-03-20T12:00:00Z",
+      "document_version": "renesas-first-fire/1",
+      "content_digest": "280812e3373d3064c81805bc94c73f00c18d135cdac02e44da27e9384b1915f2"
+    },
+    {
+      "id": "renesas-june-capacity",
+      "title": "Renesas reports partial capacity recovery",
+      "summary": "The June 1 notice says operations resumed on April 17 and N3 production capacity reached eighty-eight percent of the pre-fire level by the end of May.",
+      "source_url": "https://www.renesas.com/en/about/press-room/update-9-notice-regarding-semiconductor-manufacturing-factory-naka-factory-fire-production-capacity",
+      "publisher": "Renesas Electronics",
+      "kind": "company-reported",
+      "published_at": null,
+      "publication_date": "2021-06-01",
+      "effective_at": "2021-05-31T14:59:59Z",
+      "available_at": "2021-06-02T12:00:00Z",
+      "document_version": "renesas-june-capacity/1",
+      "measurement": {
+        "label": "N3 production capacity relative to pre-fire",
+        "unit": "percent-capacity",
+        "value": 88,
+        "role": "reported-outcome"
+      },
+      "content_digest": "c6ea74de30c9fc7974b4eda67c8ef1f7d743305b8b6dfe03d166b691e1ab82a9"
+    },
+    {
+      "id": "renesas-recertification",
+      "title": "Renesas confirms restored production and recertification",
+      "summary": "The November notice says production had returned to the pre-fire level and confirms IATF recertification on November 11. It does not specify the precise date of full production recovery.",
+      "source_url": "https://www.renesas.com/en/document/rep/announcement-iatf-recertification",
+      "publisher": "Renesas Electronics",
+      "kind": "company-reported",
+      "published_at": null,
+      "publication_date": "2021-11-15",
+      "effective_at": "2021-11-15T00:00:00Z",
+      "available_at": "2021-11-16T12:00:00Z",
+      "document_version": "renesas-recertification/1",
+      "measurement": {
+        "label": "N3 production capacity relative to pre-fire",
+        "unit": "percent-capacity",
+        "value": 100,
+        "role": "reported-outcome"
+      },
+      "content_digest": "32d1f23389f46818dd7641686854ec6bcbfe1b05c62dc0c4aa6fc5f12286aab4"
+    }
+  ],
+  "entities": [
+    {
+      "id": "renesas-electronics",
+      "name": "Renesas Electronics",
+      "kind": "company",
+      "available_at": "2021-03-20T12:00:00Z",
+      "coordinates": null,
+      "aliases": [
+        "Renesas"
+      ],
+      "classification": "company-reported"
+    },
+    {
+      "id": "renesas-naka-n3",
+      "name": "Naka N3 line",
+      "kind": "facility",
+      "available_at": "2021-03-20T12:00:00Z",
+      "coordinates": null,
+      "aliases": [
+        "Naka 300 mm line"
+      ],
+      "classification": "company-reported"
+    },
+    {
+      "id": "naka-n3-fire",
+      "name": "March 2021 Naka fire",
+      "kind": "event",
+      "available_at": "2021-03-20T12:00:00Z",
+      "coordinates": null,
+      "aliases": [],
+      "classification": "company-reported"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "naka-fire-facility",
+      "source": "naka-n3-fire",
+      "target": "renesas-naka-n3",
+      "kind": "issuer identified affected line",
+      "evidence_id": "renesas-first-fire",
+      "effective_at": "2021-03-18T17:47:00Z",
+      "available_at": "2021-03-20T12:00:00Z",
+      "confidence": "documented",
+      "supersedes": null,
+      "valid_until": null
+    },
+    {
+      "id": "renesas-naka-site",
+      "source": "renesas-electronics",
+      "target": "renesas-naka-n3",
+      "kind": "issuer disclosed subsidiary manufacturing site",
+      "evidence_id": "renesas-first-fire",
+      "effective_at": "2021-03-18T17:47:00Z",
+      "available_at": "2021-03-20T12:00:00Z",
+      "confidence": "documented",
+      "supersedes": null,
+      "valid_until": null
+    }
+  ],
+  "model": {
+    "kind": "inventory-v1",
+    "available_at": "2021-03-20T12:00:00Z",
+    "inputs": {
+      "days": 21,
+      "stock": 800,
+      "capacity": 500
+    }
+  },
+  "limitations": [
+    "The completion date of pre-fire production recovery is unknown. November 15 is when the recertification notice can confirm it.",
+    "The synthetic inventory assumptions are for independent decision practice, with no connection to Renesas stock, procurement or financial losses."
+  ]
+}

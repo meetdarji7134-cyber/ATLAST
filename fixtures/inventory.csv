@@ -1,0 +1,13 @@
+record_id,supplier,part,quantity,unit
+INV-100,Formosa Foundry,CHIP-X,600,lots
+INV-101,Pacific Backup,CHIP-X,800,lots
+INV-102,Formosa,CHIP-X,230,lots
+INV-103,Formosa Foundry,CHIP-X,-15,lots
+INV-104,Formosa Foundry,CHIP-X,300,wafers
+INV-105,Formosa Foundry,CHIP-X,15.5,lots
+INV-106,Formosa Foundry,CHIP-X,10,lots
+INV-106,Pacific Backup,CHIP-X,20,lots
+INV-107,Pacific Backup,,42,lots
+INV-108,Pacific Backup,CHIP-X,100001,lots
+INV-109,Unknown Co,CHIP-X,14,lots
+=7+3,Pacific Backup,CHIP-X,22,lots

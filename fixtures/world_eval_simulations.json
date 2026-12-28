@@ -1,0 +1,604 @@
+[
+  {
+    "id": "sim-shelter-existing-cover",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "Run the shelter plan with 150 people and 180 existing beds. Should any reserve places be funded?",
+    "model_id": "shelter-allocation",
+    "inputs": {
+      "people": 150,
+      "existing_beds": 180,
+      "reserve_beds": 100,
+      "mutual_aid_beds": 40,
+      "budget": 2000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "existing",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "sheltered_people": 150,
+        "unmet_people": 0,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-shelter-reserve-aid-budget",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "For 400 people, 250 existing beds, 50 reserve beds and 200 aid beds, use a $10,000 budget to estimate placement and shortage.",
+    "model_id": "shelter-allocation",
+    "inputs": {
+      "people": 400,
+      "existing_beds": 250,
+      "reserve_beds": 50,
+      "mutual_aid_beds": 200,
+      "budget": 10000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "combined",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "sheltered_people": 352,
+        "reserve_people": 50,
+        "mutual_aid_people": 52,
+        "unmet_people": 48,
+        "incremental_cost": 9970
+      }
+    }
+  },
+  {
+    "id": "sim-shelter-cheaper-reserve",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "Compare reserve and mutual-aid shelter for 230 people, 100 existing beds, 160 reserve beds, 120 aid beds and $12,000.",
+    "model_id": "shelter-allocation",
+    "inputs": {
+      "people": 230,
+      "existing_beds": 100,
+      "reserve_beds": 160,
+      "mutual_aid_beds": 120,
+      "budget": 12000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "reserve",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "sheltered_people": 230,
+        "reserve_people": 130,
+        "mutual_aid_people": 0,
+        "incremental_cost": 11050
+      }
+    }
+  },
+  {
+    "id": "sim-shelter-zero-budget",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "If 90 people need shelter, 35 beds already exist and the incremental budget is zero, report the unresolved requirement.",
+    "model_id": "shelter-allocation",
+    "inputs": {
+      "people": 90,
+      "existing_beds": 35,
+      "reserve_beds": 30,
+      "mutual_aid_beds": 90,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "existing",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "sheltered_people": 35,
+        "unmet_people": 55,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-port-shift-vs-divert",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "Compare capacity and spending for the original seven-day port congestion exercise.",
+    "model_id": "port-congestion",
+    "inputs": {
+      "initial_queue": 32,
+      "arrivals_per_day": 12,
+      "base_capacity": 9,
+      "extra_capacity": 5,
+      "divert_per_day": 2,
+      "days": 7,
+      "budget": 120000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "additional-shift",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "processed_vessels": 98,
+        "ending_queue": 18,
+        "modeled_queue_ship_days": 168,
+        "incremental_cost": 63000
+      }
+    }
+  },
+  {
+    "id": "sim-port-zero-budget",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "With a queue of 10, five new vessels daily, normal handling of three daily, and zero new budget, calculate the four-day response.",
+    "model_id": "port-congestion",
+    "inputs": {
+      "initial_queue": 10,
+      "arrivals_per_day": 5,
+      "base_capacity": 3,
+      "extra_capacity": 4,
+      "divert_per_day": 3,
+      "days": 4,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "normal",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "processed_vessels": 12,
+        "ending_queue": 18,
+        "modeled_queue_ship_days": 60,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-port-divert-affordable",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "For one day, eight ships arrive, four can berth normally, and up to four can divert. Extra-shift capacity is 20 and the budget is $25,000. Which option clears the queue affordably?",
+    "model_id": "port-congestion",
+    "inputs": {
+      "initial_queue": 0,
+      "arrivals_per_day": 8,
+      "base_capacity": 4,
+      "extra_capacity": 20,
+      "divert_per_day": 4,
+      "days": 1,
+      "budget": 25000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "schedule-diversion",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "processed_vessels": 4,
+        "ending_queue": 0,
+        "diverted_vessels": 4,
+        "incremental_cost": 20000
+      }
+    }
+  },
+  {
+    "id": "sim-port-existing-backlog",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "There are ten vessels already waiting and no incoming vessels over two days. With two daily berths and no extra shift, what remains?",
+    "model_id": "port-congestion",
+    "inputs": {
+      "initial_queue": 10,
+      "arrivals_per_day": 0,
+      "base_capacity": 2,
+      "extra_capacity": 0,
+      "divert_per_day": 10,
+      "days": 2,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "normal",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "processed_vessels": 4,
+        "ending_queue": 6,
+        "diverted_vessels": 0,
+        "modeled_queue_ship_days": 14
+      }
+    }
+  },
+  {
+    "id": "sim-energy-charge-conservation",
+    "split": "holdout",
+    "domain": "energy",
+    "question": "With a 10 kW load, 4 kW grid supply, a full 12 kWh battery and 3 kW independent charging, calculate service over three hours without a lease.",
+    "model_id": "energy-storage-coverage",
+    "inputs": {
+      "hours": 3,
+      "demand": 10,
+      "grid_supply": 4,
+      "initial_charge": 12,
+      "recharge_power": 3,
+      "lease_power": 0,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "storage",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "covered_kwh": 30,
+        "unserved_kwh": 0,
+        "discharged_kwh": 18,
+        "remaining_storage_kwh": 0
+      }
+    }
+  },
+  {
+    "id": "sim-energy-insufficient-storage",
+    "split": "holdout",
+    "domain": "energy",
+    "question": "The load is 15 kW, grid power 5 kW, and usable storage 11 kWh. How much goes unserved over four hours without funds for temporary supply?",
+    "model_id": "energy-storage-coverage",
+    "inputs": {
+      "hours": 4,
+      "demand": 15,
+      "grid_supply": 5,
+      "initial_charge": 11,
+      "recharge_power": 0,
+      "lease_power": 15,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "storage",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "covered_kwh": 31,
+        "unserved_kwh": 29,
+        "discharged_kwh": 11,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-energy-temporary-supply",
+    "split": "holdout",
+    "domain": "energy",
+    "question": "With 90 kW demand, 45 kW grid supply, 270 kWh of usable storage, and 25 kW of offered temporary supply, compare the 12-hour plans under a $1,000 budget.",
+    "model_id": "energy-storage-coverage",
+    "inputs": {
+      "hours": 12,
+      "demand": 90,
+      "initial_charge": 270,
+      "grid_supply": 45,
+      "recharge_power": 10,
+      "lease_power": 25,
+      "budget": 1000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "temporary-supply",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "covered_kwh": 1080,
+        "unserved_kwh": 0,
+        "remaining_storage_kwh": 140,
+        "incremental_cost": 800
+      }
+    }
+  },
+  {
+    "id": "sim-energy-no-battery",
+    "split": "holdout",
+    "domain": "energy",
+    "question": "For four hours of 10 kW demand, there is no grid power or usable battery. The charging connection offers 10 kW. How much can this configuration serve?",
+    "model_id": "energy-storage-coverage",
+    "inputs": {
+      "hours": 4,
+      "demand": 10,
+      "grid_supply": 0,
+      "initial_charge": 0,
+      "recharge_power": 10,
+      "lease_power": 0,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "storage",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "covered_kwh": 0,
+        "unserved_kwh": 40,
+        "remaining_storage_kwh": 0
+      }
+    }
+  },
+  {
+    "id": "sim-relief-budget-bound",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "Plan 120 tonnes of civilian supplies with nine local trips at eight tonnes each and $1,600 for supplemental trips. What shortage remains?",
+    "model_id": "civilian-relief-cargo",
+    "inputs": {
+      "required_tonnes": 120,
+      "trip_capacity": 8,
+      "local_trips": 9,
+      "contract_trips": 9,
+      "budget": 1600
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "contract-within-budget",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "delivered_tonnes": 104,
+        "unmet_tonnes": 16,
+        "contracted_trips": 4,
+        "incremental_cost": 1600
+      }
+    }
+  },
+  {
+    "id": "sim-relief-partial-final-trip",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "Carry nine tonnes with eight-tonne trips. There are no local trips, two contract trips and an $800 cargo budget. How many trips must be booked?",
+    "model_id": "civilian-relief-cargo",
+    "inputs": {
+      "required_tonnes": 9,
+      "trip_capacity": 8,
+      "local_trips": 0,
+      "contract_trips": 2,
+      "budget": 800
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "contract",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "delivered_tonnes": 9,
+        "unmet_tonnes": 0,
+        "contracted_trips": 2,
+        "incremental_cost": 800
+      }
+    }
+  },
+  {
+    "id": "sim-relief-existing-load",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "Can six scheduled four-tonne relief trips cover a 24-tonne request without another purchase?",
+    "model_id": "civilian-relief-cargo",
+    "inputs": {
+      "required_tonnes": 24,
+      "trip_capacity": 4,
+      "local_trips": 6,
+      "contract_trips": 10,
+      "budget": 10000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "local",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "delivered_tonnes": 24,
+        "unmet_tonnes": 0,
+        "contracted_trips": 0,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-relief-no-new-logistics-budget",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "For 30 tonnes of relief supplies and one existing ten-tonne trip, estimate the unmet amount with a zero incremental budget.",
+    "model_id": "civilian-relief-cargo",
+    "inputs": {
+      "required_tonnes": 30,
+      "trip_capacity": 10,
+      "local_trips": 1,
+      "contract_trips": 3,
+      "budget": 0
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "local",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "delivered_tonnes": 10,
+        "unmet_tonnes": 20,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-transport-combination",
+    "split": "holdout",
+    "domain": "transportation",
+    "question": "For 820 passengers, 410 existing seats, 260 detour seats and 290 shuttle seats, how many can travel under $4,200?",
+    "model_id": "transport-disruption",
+    "inputs": {
+      "passengers": 820,
+      "base_capacity": 410,
+      "detour_capacity": 260,
+      "shuttle_capacity": 290,
+      "budget": 4200
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "combined",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "served_passengers": 802,
+        "delayed_passengers": 18,
+        "incremental_cost": 4192
+      }
+    }
+  },
+  {
+    "id": "sim-transport-marginal-budget",
+    "split": "holdout",
+    "domain": "transportation",
+    "question": "With 320 passengers, 200 normal seats, 80 detour seats and 90 shuttle seats, allocate at most $800 of extra capacity.",
+    "model_id": "transport-disruption",
+    "inputs": {
+      "passengers": 320,
+      "base_capacity": 200,
+      "detour_capacity": 80,
+      "shuttle_capacity": 90,
+      "budget": 800
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "combined",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "served_passengers": 290,
+        "detour_passengers": 80,
+        "shuttle_passengers": 10,
+        "delayed_passengers": 30,
+        "incremental_cost": 800
+      }
+    }
+  },
+  {
+    "id": "sim-transport-shuttle-only",
+    "split": "holdout",
+    "domain": "transportation",
+    "question": "No detour seats are available. Can 120 normal seats and up to 100 shuttle seats serve 200 passengers for $1,280?",
+    "model_id": "transport-disruption",
+    "inputs": {
+      "passengers": 200,
+      "base_capacity": 120,
+      "detour_capacity": 0,
+      "shuttle_capacity": 100,
+      "budget": 1280
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "shuttle",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "served_passengers": 200,
+        "shuttle_passengers": 80,
+        "delayed_passengers": 0,
+        "incremental_cost": 1280
+      }
+    }
+  },
+  {
+    "id": "sim-transport-no-extra-necessary",
+    "split": "holdout",
+    "domain": "transportation",
+    "question": "Only 100 passengers need service and 500 normal seats are available. Would adding detour or shuttle seats improve the modeled result?",
+    "model_id": "transport-disruption",
+    "inputs": {
+      "passengers": 100,
+      "base_capacity": 500,
+      "detour_capacity": 300,
+      "shuttle_capacity": 250,
+      "budget": 10000
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "normal",
+      "model_status": "best_of_modeled_options",
+      "metrics": {
+        "served_passengers": 100,
+        "detour_passengers": 0,
+        "shuttle_passengers": 0,
+        "delayed_passengers": 0,
+        "incremental_cost": 0
+      }
+    }
+  },
+  {
+    "id": "sim-inventory-reference",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "Run the 14-day manufacturing reference with 600 existing and 800 eligible backup lots. Which order minimizes the modeled cost?",
+    "model_id": "manufacturing-inventory",
+    "inputs": {
+      "days": 14,
+      "stock": 600,
+      "capacity": 800
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "optimized-order",
+      "model_status": "proven_optimal",
+      "metrics": {
+        "ordered_lots": 800,
+        "expected_cost": 97000,
+        "modeled_savings": 63000
+      }
+    }
+  },
+  {
+    "id": "sim-inventory-limited-backup",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "For the 14-day manufacturing model with 600 inventory lots, restrict the eligible backup to 400 lots and compare cost and savings.",
+    "model_id": "manufacturing-inventory",
+    "inputs": {
+      "days": 14,
+      "stock": 600,
+      "capacity": 400
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "optimized-order",
+      "model_status": "proven_optimal",
+      "metrics": {
+        "ordered_lots": 400,
+        "expected_cost": 134000,
+        "modeled_savings": 26000
+      }
+    }
+  },
+  {
+    "id": "sim-inventory-six-day-risk",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "In the reference inventory model, set the duration to six days with 600 lots in stock and 800 backup lots. What is the chosen plan and expected cost?",
+    "model_id": "manufacturing-inventory",
+    "inputs": {
+      "days": 6,
+      "stock": 600,
+      "capacity": 800
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "no-order",
+      "model_status": "proven_optimal",
+      "metrics": {
+        "ordered_lots": 0,
+        "expected_cost": 15000,
+        "modeled_savings": 0
+      }
+    }
+  },
+  {
+    "id": "sim-inventory-fee-tie",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "Use 14 days, 600 stock and a 200-lot backup cap. If max backup merely covers the fixed fee, which order wins the original tie-break?",
+    "model_id": "manufacturing-inventory",
+    "inputs": {
+      "days": 14,
+      "stock": 600,
+      "capacity": 200
+    },
+    "expected": {
+      "status": "answered",
+      "recommendation": "no-order",
+      "model_status": "proven_optimal",
+      "metrics": {
+        "ordered_lots": 0,
+        "expected_cost": 160000,
+        "modeled_savings": 0
+      }
+    }
+  }
+]

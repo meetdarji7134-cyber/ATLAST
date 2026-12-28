@@ -1,0 +1,44 @@
+/* Core workbench only. The protected public portfolio has its own assets. */
+:root {
+  color-scheme: light;
+  --page: #f2f4f6;
+  --header: #fbfcfd;
+  --panel: #fff;
+  --field: #f7f8fa;
+  --border: #d1d6de;
+  --text: #21242d;
+  --secondary: #444b57;
+  --muted: #4d5563;
+  --teal: #9b2837;
+  --deep-teal: #faecee;
+  --focus: #a31f38;
+  --amber: #78501b;
+  --rose: #9b2837;
+}
+body { background: var(--page); color: var(--text); }
+a { color: var(--teal); }
+a:hover { color: #701c28; }
+.masthead { border-bottom-color: var(--border); }
+.brand-icon { color: var(--teal); }
+.mode { color: #4d5563; }
+button, .button { color: #fff; background: #9b2837; border-color: #9b2837; }
+button:hover, .button:hover { color:#fff; background: #701c28; }
+.button.secondary, button.secondary { color: #353b45; background:#fff; border-color:#b7bec8; }
+.button.secondary:hover, button.secondary:hover { color:#7b2637; background:#f8e9ec; }
+.panel, .scenario-form input, .scenario-form select, textarea { box-shadow: none; }
+.panel { border-color:var(--border); }
+select, input, textarea, .input-wrap { border-color:#aeb7c2; }
+button[disabled] { color:#626976; background:#e8ebee; border-color:#c9cdd3; }
+.source-status.okay { background: #e7f4ed; color:#22604b; }
+.source-status.caution, .clock-stale, .chip.warning { background: #fff3de; color:#734b18; }
+.chip.accent, .chip.accepted { background:#faecee; color:#872537; }
+.chip { color:#4a505d; border-color:#adb5c0; }
+.context-note { border-color:#a37179; }
+input[type=checkbox], input[type=radio] { accent-color:#9b2837; }
+.flash { color:#254f40; background:#e8f4ed; border-color:#9abfab; }
+.flash.error { color:#862235; background:#ffedef; border-color:#d3a8af; }
+meter::-webkit-meter-bar { background:#e1e4e9; }
+meter::-webkit-meter-optimum-value { background:#9b2837; }
+meter.baseline::-webkit-meter-optimum-value { background:#646d7c; }
+.evidence-register article { padding: 12px 0; border-top: 1px solid var(--border); }
+.evidence-register h3 { margin-top: 8px; }

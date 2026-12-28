@@ -1,0 +1,253 @@
+[
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-03T12:00:00.000000Z",
+        "id": "2025-04-03"
+      },
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public and labeled synthetic exercises",
+    "id": "global-intelligence",
+    "title": "Global intelligence replay"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2024-04-02T23:58:12Z",
+        "id": "0"
+      },
+      {
+        "cutoff": "2024-04-03T23:58:12Z",
+        "id": "24"
+      },
+      {
+        "cutoff": "2024-04-04T23:58:12Z",
+        "id": "48"
+      },
+      {
+        "cutoff": "2024-04-18T23:58:12Z",
+        "id": "384"
+      }
+    ],
+    "classification": "synthetic enterprise with public evidence",
+    "id": "taiwan-2024",
+    "title": "Taiwan semiconductor enterprise exercise"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-portugal",
+    "title": "Portugal location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-lisbon",
+    "title": "Lisbon location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-porto",
+    "title": "Porto location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-faro",
+    "title": "Faro location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-netherlands",
+    "title": "Netherlands location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-rotterdam",
+    "title": "Rotterdam location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-amsterdam",
+    "title": "Amsterdam location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2025-04-20T12:00:00.000000Z",
+        "id": "2025-04-20"
+      }
+    ],
+    "classification": "public replay",
+    "id": "location-eindhoven",
+    "title": "Eindhoven location briefing"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2024-04-04T00:00:00Z",
+        "id": "hualien-initial",
+        "label": "Hualien · April 4"
+      },
+      {
+        "cutoff": "2024-04-19T00:00:00Z",
+        "id": "hualien-april",
+        "label": "Replay 2024-04-19"
+      },
+      {
+        "cutoff": "2024-08-15T00:00:00Z",
+        "id": "hualien-august",
+        "label": "Replay 2024-08-15"
+      }
+    ],
+    "classification": "curated-public",
+    "id": "hualien-2024",
+    "title": "TSMC tool recovery"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2011-03-12T00:00:00Z",
+        "id": "naka-initial",
+        "label": "Naka · March 12"
+      },
+      {
+        "cutoff": "2011-03-30T00:00:00Z",
+        "id": "naka-march",
+        "label": "Replay 2011-03-30"
+      },
+      {
+        "cutoff": "2011-04-23T00:00:00Z",
+        "id": "naka-april",
+        "label": "Replay 2011-04-23"
+      },
+      {
+        "cutoff": "2011-05-12T00:00:00Z",
+        "id": "naka-may",
+        "label": "Replay 2011-05-12"
+      },
+      {
+        "cutoff": "2011-06-11T00:00:00Z",
+        "id": "naka-june",
+        "label": "Replay 2011-06-11"
+      },
+      {
+        "cutoff": "2011-08-03T00:00:00Z",
+        "id": "naka-august",
+        "label": "Replay 2011-08-03"
+      }
+    ],
+    "classification": "curated-public",
+    "id": "naka-2011",
+    "title": "Renesas Naka factory"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2021-03-20T12:00:00Z",
+        "id": "fire",
+        "label": "Issuer's initial fire notice"
+      },
+      {
+        "cutoff": "2021-06-02T12:00:00Z",
+        "id": "recovery",
+        "label": "Replay 2021-06-02"
+      },
+      {
+        "cutoff": "2021-11-16T12:00:00Z",
+        "id": "recertification",
+        "label": "Replay 2021-11-16"
+      }
+    ],
+    "classification": "curated-public",
+    "id": "naka-fire-2021",
+    "title": "Renesas Naka manufacturing fire"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2023-10-31T12:00:00Z",
+        "id": "reduction",
+        "label": "October capacity plan"
+      },
+      {
+        "cutoff": "2023-12-16T12:00:00Z",
+        "id": "revised",
+        "label": "Replay 2023-12-16"
+      },
+      {
+        "cutoff": "2024-02-10T12:00:00Z",
+        "id": "reported",
+        "label": "Replay 2024-02-10"
+      }
+    ],
+    "classification": "curated-public",
+    "id": "panama-drought-2023",
+    "title": "Panama Canal drought restrictions"
+  },
+  {
+    "checkpoints": [
+      {
+        "cutoff": "2021-03-27T12:00:00Z",
+        "id": "closure",
+        "label": "26 March closure statement"
+      },
+      {
+        "cutoff": "2021-03-29T15:00:00Z",
+        "id": "refloated",
+        "label": "Replay 2021-03-29"
+      },
+      {
+        "cutoff": "2021-04-01T12:00:00Z",
+        "id": "navigation",
+        "label": "Replay 2021-04-01"
+      }
+    ],
+    "classification": "curated-public",
+    "id": "suez-2021",
+    "title": "Suez Canal blockage"
+  }
+]

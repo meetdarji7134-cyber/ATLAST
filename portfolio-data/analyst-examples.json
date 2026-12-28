@@ -1,0 +1,2202 @@
+[
+  {
+    "answer": "The visible event reports do not establish overlapping active time windows in the same declared region. Missing intervals or regions remain unknown.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "global-intelligence",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "c2f98e7db538d830611851d1",
+    "limitations": [
+      "The visible event reports do not establish overlapping active time windows in the same declared region. Missing intervals or regions remain unknown."
+    ],
+    "model_version": null,
+    "question": "Which regions have overlapping natural hazards?",
+    "status": "abstained"
+  },
+  {
+    "answer": "No verified or reported public events are available for the current UTC day at this cutoff.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "global-intelligence",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "587170f4470d88df37fa19b6",
+    "limitations": [
+      "No verified or reported public events are available for the current UTC day at this cutoff."
+    ],
+    "model_version": null,
+    "question": "What significant public events occurred today?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Name one visible incident to screen nearby infrastructure.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "global-intelligence",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2025-04-03T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "a6ed89353fe0fd08a9f4b27a",
+    "limitations": [
+      "Name one visible incident to screen nearby infrastructure."
+    ],
+    "model_version": null,
+    "question": "Which known public infrastructure may be near the Myanmar earthquake?",
+    "status": "abstained"
+  },
+  {
+    "answer": "The visible event reports do not establish overlapping active time windows in the same declared region. Missing intervals or regions remain unknown.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "global-intelligence",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "51861bd13fca4146774f03a9",
+    "limitations": [
+      "The visible event reports do not establish overlapping active time windows in the same declared region. Missing intervals or regions remain unknown."
+    ],
+    "model_version": null,
+    "question": "Which regions have overlapping natural hazards?",
+    "status": "abstained"
+  },
+  {
+    "answer": "No verified or reported public events are available for the current UTC day at this cutoff.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "global-intelligence",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "a95e01fe558d97ea46e75ffb",
+    "limitations": [
+      "No verified or reported public events are available for the current UTC day at this cutoff."
+    ],
+    "model_version": null,
+    "question": "What significant public events occurred today?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Name one visible incident to screen nearby infrastructure.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "global-intelligence",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "38f2f6ceefa5a9051150dddf",
+    "limitations": [
+      "Name one visible incident to screen nearby infrastructure."
+    ],
+    "model_version": null,
+    "question": "Which known public infrastructure may be near the Myanmar earthquake?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Verified incident coordinates are unavailable at this replay cutoff.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_refs": [],
+    "id": "963e8336001581e5d152ddca",
+    "limitations": [
+      "Verified incident coordinates are unavailable at this replay cutoff."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "Which facilities are exposed to the earthquake?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Insufficient case evidence at this cutoff to answer the question.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_refs": [],
+    "id": "2d97d9153b5afcd410d6c0a3",
+    "limitations": [
+      "Insufficient case evidence at this cutoff to answer the question."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What tool recovery did TSMC report?",
+    "status": "abstained"
+  },
+  {
+    "answer": "The available evidence does not establish actual facility downtime or shipments.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_refs": [],
+    "id": "afcf39fd72987d9b2c3ceb39",
+    "limitations": [
+      "The available evidence does not establish actual facility downtime or shipments."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What verified operational downtime did Fab A experience?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Modeled recommendation: 400 lots. Expected cost is $134,000.00 versus $160,000.00 with no intervention.",
+    "assumptions": {
+      "inputs": {
+        "capacity": 400,
+        "days": 14,
+        "stock": 600
+      },
+      "model_version": "atlas-inventory-1",
+      "stress": {},
+      "synthetic": true
+    },
+    "calculation_trace": {
+      "baseline": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "change": "backup capacity down 50% to 400 lots",
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 400,
+        "cost": 134000.0,
+        "days": 14,
+        "order": 400,
+        "savings": 26000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 74000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 134000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 194000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "tool": "finance.versioned_inventory"
+    },
+    "case_id": "taiwan-2024",
+    "classification": "synthetic-model",
+    "confidence": "calculated-under-assumptions",
+    "cutoff": "2024-04-02T23:58:12Z",
+    "evidence_refs": [],
+    "id": "8068e108f734e524e44d9db7",
+    "limitations": [
+      "Actual supplier availability, disruption duration and realized costs require independent evidence."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What if backup capacity falls by half?",
+    "status": "answered"
+  },
+  {
+    "answer": "1 listed facility is within the 100 km screening radius.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_refs": [
+      "taiwan-2024/usgs-report"
+    ],
+    "id": "d85800f3e9509edd5efeed21",
+    "limitations": [
+      "Geographic proximity does not establish facility downtime."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "Which facilities are exposed to the earthquake?",
+    "status": "answered"
+  },
+  {
+    "answer": "Insufficient case evidence at this cutoff to answer the question.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_refs": [],
+    "id": "bc64a0a8b10cb3e2b15b4cd2",
+    "limitations": [
+      "Insufficient case evidence at this cutoff to answer the question."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What tool recovery did TSMC report?",
+    "status": "abstained"
+  },
+  {
+    "answer": "The available evidence does not establish actual facility downtime or shipments.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_refs": [],
+    "id": "0c0f32e4b3141e70727e8b01",
+    "limitations": [
+      "The available evidence does not establish actual facility downtime or shipments."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What verified operational downtime did Fab A experience?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Modeled recommendation: 400 lots. Expected cost is $134,000.00 versus $160,000.00 with no intervention.",
+    "assumptions": {
+      "inputs": {
+        "capacity": 400,
+        "days": 14,
+        "stock": 600
+      },
+      "model_version": "atlas-inventory-1",
+      "stress": {},
+      "synthetic": true
+    },
+    "calculation_trace": {
+      "baseline": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "change": "backup capacity down 50% to 400 lots",
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 400,
+        "cost": 134000.0,
+        "days": 14,
+        "order": 400,
+        "savings": 26000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 74000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 134000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 194000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "tool": "finance.versioned_inventory"
+    },
+    "case_id": "taiwan-2024",
+    "classification": "synthetic-model",
+    "confidence": "calculated-under-assumptions",
+    "cutoff": "2024-04-03T23:58:12Z",
+    "evidence_refs": [],
+    "id": "25119494e3f2a228a52881ba",
+    "limitations": [
+      "Actual supplier availability, disruption duration and realized costs require independent evidence."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What if backup capacity falls by half?",
+    "status": "answered"
+  },
+  {
+    "answer": "1 listed facility is within the 100 km screening radius.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_refs": [
+      "taiwan-2024/usgs-report"
+    ],
+    "id": "7794458683c9c94509aa97fd",
+    "limitations": [
+      "Geographic proximity does not establish facility downtime."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "Which facilities are exposed to the earthquake?",
+    "status": "answered"
+  },
+  {
+    "answer": "Insufficient case evidence at this cutoff to answer the question.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_refs": [],
+    "id": "c779ce5cfc333ca992189861",
+    "limitations": [
+      "Insufficient case evidence at this cutoff to answer the question."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What tool recovery did TSMC report?",
+    "status": "abstained"
+  },
+  {
+    "answer": "The available evidence does not establish actual facility downtime or shipments.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_refs": [],
+    "id": "97cd0014acbd4db2477f571f",
+    "limitations": [
+      "The available evidence does not establish actual facility downtime or shipments."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What verified operational downtime did Fab A experience?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Modeled recommendation: 400 lots. Expected cost is $134,000.00 versus $160,000.00 with no intervention.",
+    "assumptions": {
+      "inputs": {
+        "capacity": 400,
+        "days": 14,
+        "stock": 600
+      },
+      "model_version": "atlas-inventory-1",
+      "stress": {},
+      "synthetic": true
+    },
+    "calculation_trace": {
+      "baseline": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "change": "backup capacity down 50% to 400 lots",
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 400,
+        "cost": 134000.0,
+        "days": 14,
+        "order": 400,
+        "savings": 26000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 74000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 134000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 194000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "tool": "finance.versioned_inventory"
+    },
+    "case_id": "taiwan-2024",
+    "classification": "synthetic-model",
+    "confidence": "calculated-under-assumptions",
+    "cutoff": "2024-04-04T23:58:12Z",
+    "evidence_refs": [],
+    "id": "7b3344954f003887c3b4ebd2",
+    "limitations": [
+      "Actual supplier availability, disruption duration and realized costs require independent evidence."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What if backup capacity falls by half?",
+    "status": "answered"
+  },
+  {
+    "answer": "1 listed facility is within the 100 km screening radius.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_refs": [
+      "taiwan-2024/usgs-report"
+    ],
+    "id": "b1f04dca3ebbe0298578a046",
+    "limitations": [
+      "Geographic proximity does not establish facility downtime."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "Which facilities are exposed to the earthquake?",
+    "status": "answered"
+  },
+  {
+    "answer": "TSMC reported over 70% tool recovery within ten hours and full recovery by day three. This does not establish the status of the fictional supplier.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "matching-evidence",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_refs": [
+      "taiwan-2024/tsmc-call"
+    ],
+    "id": "650bb686973d0696889ab6b1",
+    "limitations": [],
+    "model_version": "atlas-inventory-1",
+    "question": "What tool recovery did TSMC report?",
+    "status": "retrieved"
+  },
+  {
+    "answer": "The available evidence does not establish actual facility downtime or shipments.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": null,
+    "case_id": "taiwan-2024",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_refs": [],
+    "id": "68b86b5044dfe93ab9c6fd9c",
+    "limitations": [
+      "The available evidence does not establish actual facility downtime or shipments."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What verified operational downtime did Fab A experience?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Modeled recommendation: 400 lots. Expected cost is $134,000.00 versus $160,000.00 with no intervention.",
+    "assumptions": {
+      "inputs": {
+        "capacity": 400,
+        "days": 14,
+        "stock": 600
+      },
+      "model_version": "atlas-inventory-1",
+      "stress": {},
+      "synthetic": true
+    },
+    "calculation_trace": {
+      "baseline": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "change": "backup capacity down 50% to 400 lots",
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 400,
+        "cost": 134000.0,
+        "days": 14,
+        "order": 400,
+        "savings": 26000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 74000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 134000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 194000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "tool": "finance.versioned_inventory"
+    },
+    "case_id": "taiwan-2024",
+    "classification": "synthetic-model",
+    "confidence": "calculated-under-assumptions",
+    "cutoff": "2024-04-18T23:58:12Z",
+    "evidence_refs": [],
+    "id": "d55442005156b3773f4b9616",
+    "limitations": [
+      "Actual supplier availability, disruption duration and realized costs require independent evidence."
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What if backup capacity falls by half?",
+    "status": "answered"
+  },
+  {
+    "answer": "Lisbon Humberto Delgado · Passenger traffic: 35,093,000 passengers (2024; airport). Published change versus 2023: +4.3%.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-portugal",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-portugal/lis-passengers-2024",
+      "location-portugal/lis-movements-2024",
+      "location-portugal/opo-passengers-2024",
+      "location-portugal/opo-movements-2024"
+    ],
+    "id": "9d7c354f6161f47361bd45eb",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Portugal?",
+    "status": "answered"
+  },
+  {
+    "answer": "Port of Leixões · Cargo volume change: -2.8 percent (Jan–Nov 2024; port).",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-portugal",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-portugal/leixoes-aggregate-nov-2024",
+      "location-portugal/faro-aggregate-nov-2024",
+      "location-portugal/lisbon-ship-calls-nov-2024",
+      "location-portugal/porto-ship-calls-nov-2024"
+    ],
+    "id": "2b7c389c45c689c254b64adf",
+    "limitations": [],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Portugal?",
+    "status": "answered"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Upcoming scheduled events.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-portugal",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "bde2da29714654415bcd62f0",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Portugal?",
+    "status": "answered"
+  },
+  {
+    "answer": "Lisbon Humberto Delgado · Passenger traffic: 35,093,000 passengers (2024; airport). Published change versus 2023: +4.3%.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-lisbon",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-lisbon/lis-passengers-2024",
+      "location-lisbon/lis-movements-2024",
+      "location-lisbon/vinci-ana-network"
+    ],
+    "id": "29cc5551393c57062a4797c7",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Lisbon?",
+    "status": "answered"
+  },
+  {
+    "answer": "Port of Lisbon · Vessel calls: 2,072 calls (Jan–Nov 2024; port). The same source lists 2,051 calls for Jan–Nov 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-lisbon",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-lisbon/lisbon-ship-calls-nov-2024",
+      "location-lisbon/lisbon-throughput-2024",
+      "location-lisbon/lisbon-container-change-2024"
+    ],
+    "id": "235eceec16e170e41e1c959a",
+    "limitations": [],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Lisbon?",
+    "status": "answered"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Upcoming scheduled events.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-lisbon",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "60bbb3de72033829842904c3",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Lisbon?",
+    "status": "answered"
+  },
+  {
+    "answer": "Porto Francisco Sá Carneiro · Passenger traffic: 15,930,000 passengers (2024; airport). Published change versus 2023: +4.8%.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-porto",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-porto/opo-passengers-2024",
+      "location-porto/opo-movements-2024",
+      "location-porto/vinci-ana-network"
+    ],
+    "id": "4c3854dad2d103099d66bef6",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Porto?",
+    "status": "answered"
+  },
+  {
+    "answer": "Port of Leixões · Cargo volume change: -2.8 percent (Jan–Nov 2024; port).",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-porto",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-porto/leixoes-aggregate-nov-2024",
+      "location-porto/porto-ship-calls-nov-2024",
+      "location-porto/leixoes-teu-nov-2024"
+    ],
+    "id": "9d0d18d0704e7065f0c94587",
+    "limitations": [],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Porto?",
+    "status": "answered"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Public events, Upcoming scheduled events.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-porto",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "a30099fe01f4ecb7a178dc6f",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Porto?",
+    "status": "answered"
+  },
+  {
+    "answer": "Faro Gago Coutinho · Passenger traffic: 9,830,000 passengers (2024; airport). Published change versus 2023: +2%.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-faro",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-faro/fao-passengers-2024",
+      "location-faro/fao-movements-2024",
+      "location-faro/vinci-ana-network"
+    ],
+    "id": "faed7ac366f182c09892dfe9",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Faro?",
+    "status": "answered"
+  },
+  {
+    "answer": "Port of Faro · Cargo volume change: -64.8 percent (Jan–Nov 2024; port).",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-faro",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-faro/faro-aggregate-nov-2024",
+      "location-faro/faro-ship-calls-nov-2024",
+      "location-faro/faro-tonnage-nov-2024"
+    ],
+    "id": "b2d8f894ade4d30fa49adce2",
+    "limitations": [],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Faro?",
+    "status": "answered"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Public events, Upcoming scheduled events, Government announcements.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-faro",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "18ecffc5b16b8e76b2dbecaf",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Faro?",
+    "status": "answered"
+  },
+  {
+    "answer": "Amsterdam Airport Schiphol · Passenger traffic: 66.8 million passengers (2024; airport). The same source lists 61.9 million passengers for 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-netherlands",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-netherlands/ams-passengers-2024",
+      "location-netherlands/ams-movements-2024",
+      "location-netherlands/ein-passengers-2024",
+      "location-netherlands/ein-movements-2024"
+    ],
+    "id": "b8ce94bf172a666a0af1cdc7",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Netherlands?",
+    "status": "answered"
+  },
+  {
+    "answer": "Port of Rotterdam · Cargo handled: 435.8 million tonnes (2024; port). The same source lists 438.8 million tonnes for 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-netherlands",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-netherlands/rotterdam-throughput-2024",
+      "location-netherlands/rotterdam-teu-2024",
+      "location-netherlands/rotterdam-ship-calls-2024",
+      "location-netherlands/rotterdam-inland-calls-2024"
+    ],
+    "id": "ec07adc65c43724235f82335",
+    "limitations": [],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Netherlands?",
+    "status": "answered"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Public events, Public news.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-netherlands",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "5283cf0a61f6a10cb80ed2d4",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Netherlands?",
+    "status": "answered"
+  },
+  {
+    "answer": "Rotterdam The Hague Airport · Passenger traffic: 2.3 million passengers (2024; airport). The same source lists 2.2 million passengers for 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-rotterdam",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-rotterdam/rtm-passengers-2024",
+      "location-rotterdam/rtm-movements-2024",
+      "location-rotterdam/schiphol-network-movements",
+      "location-rotterdam/rtm-airport-destinations-2024"
+    ],
+    "id": "75c35de5ecd3de7279a260b6",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Rotterdam?",
+    "status": "answered"
+  },
+  {
+    "answer": "Port of Rotterdam · Cargo handled: 435.8 million tonnes (2024; port). The same source lists 438.8 million tonnes for 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-rotterdam",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-rotterdam/rotterdam-throughput-2024",
+      "location-rotterdam/rotterdam-teu-2024",
+      "location-rotterdam/rotterdam-ship-calls-2024",
+      "location-rotterdam/rotterdam-inland-calls-2024"
+    ],
+    "id": "2dbca3cd1cd056982fc8fdb4",
+    "limitations": [],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Rotterdam?",
+    "status": "answered"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Public events, Upcoming scheduled events, Public news.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-rotterdam",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "130f9c8dceea01db57bb75ca",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Rotterdam?",
+    "status": "answered"
+  },
+  {
+    "answer": "Amsterdam Airport Schiphol · Passenger traffic: 66.8 million passengers (2024; airport). The same source lists 61.9 million passengers for 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-amsterdam",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-amsterdam/ams-passengers-2024",
+      "location-amsterdam/ams-movements-2024",
+      "location-amsterdam/ams-destinations-2024",
+      "location-amsterdam/ams-europe-2024"
+    ],
+    "id": "0b605151642d73d0a787ae64",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Amsterdam?",
+    "status": "answered"
+  },
+  {
+    "answer": "No scoped source in the Amsterdam briefing answers this at the selected cutoff.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-amsterdam",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient-scoped-evidence",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "4c83371d3759fcbfac4993f2",
+    "limitations": [
+      "Commercial maritime"
+    ],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Amsterdam?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Public events, Commercial maritime, Government announcements, Public news.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-amsterdam",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "86d4feea6513798236046bb7",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Amsterdam?",
+    "status": "answered"
+  },
+  {
+    "answer": "Eindhoven Airport · Passenger traffic: 6.8 million passengers (2024; airport). The same source lists 6.8 million passengers for 2023.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-eindhoven",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [
+      "location-eindhoven/ein-passengers-2024",
+      "location-eindhoven/ein-movements-2024",
+      "location-eindhoven/schiphol-network-movements",
+      "location-eindhoven/ein-destinations-2024"
+    ],
+    "id": "54abe3e42b7efd6cb689b6c1",
+    "limitations": [],
+    "model_version": null,
+    "question": "What has been reported about flight activity near Eindhoven?",
+    "status": "answered"
+  },
+  {
+    "answer": "No scoped source in the Eindhoven briefing answers this at the selected cutoff.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-eindhoven",
+    "classification": "scoped-evidence",
+    "confidence": "insufficient-scoped-evidence",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "5faf4b5428454db92923510d",
+    "limitations": [
+      "Commercial maritime"
+    ],
+    "model_version": null,
+    "question": "What evidence is available for commercial maritime activity near Eindhoven?",
+    "status": "abstained"
+  },
+  {
+    "answer": "Unfilled categories at this cutoff: Current weather, Weather forecast, Public events, Commercial maritime, Upcoming scheduled events, Government announcements, Public news.",
+    "assumptions": null,
+    "calculation_trace": null,
+    "case_id": "location-eindhoven",
+    "classification": "scoped-evidence",
+    "confidence": "source-bounded",
+    "cutoff": "2025-04-20T12:00:00.000000Z",
+    "evidence_refs": [],
+    "id": "1fc3791d24128fe9925e9626",
+    "limitations": [
+      "Publications, model estimates and curated aggregates provide limited time and geographic coverage."
+    ],
+    "model_version": null,
+    "question": "What source coverage is missing for Eindhoven?",
+    "status": "answered"
+  },
+  {
+    "answer": "Optimized inventory: lowest feasible modeled cost $97,000.00.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "capacity": 800,
+        "days": 14,
+        "stock": 600
+      },
+      "calculation_trace": [
+        "Evaluate demand at the registered duration offsets.",
+        "Minimize weighted contribution loss plus purchasing cash."
+      ],
+      "currency": "USD",
+      "model_version": "atlas-inventory-1",
+      "options": [
+        {
+          "feasible": true,
+          "id": "no-order",
+          "label": "No order",
+          "order_lots": 0,
+          "total_cents": 16000000
+        },
+        {
+          "feasible": true,
+          "id": "optimize",
+          "label": "Optimized inventory",
+          "order_lots": 800,
+          "total_cents": 9700000
+        }
+      ],
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "recommendation": "optimize",
+      "status": "optimal-for-single-supplier",
+      "synthetic": true,
+      "units": "USD; qualified lots; days"
+    },
+    "case_id": "hualien-2024",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2024-04-04T00:00:00Z",
+    "evidence_refs": [],
+    "id": "4271451800d38a10af4c3594",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What is the modeled inventory recommendation?",
+    "status": "answered"
+  },
+  {
+    "answer": "Optimized inventory: lowest feasible modeled cost $97,000.00.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "capacity": 800,
+        "days": 14,
+        "stock": 600
+      },
+      "calculation_trace": [
+        "Evaluate demand at the registered duration offsets.",
+        "Minimize weighted contribution loss plus purchasing cash."
+      ],
+      "currency": "USD",
+      "model_version": "atlas-inventory-1",
+      "options": [
+        {
+          "feasible": true,
+          "id": "no-order",
+          "label": "No order",
+          "order_lots": 0,
+          "total_cents": 16000000
+        },
+        {
+          "feasible": true,
+          "id": "optimize",
+          "label": "Optimized inventory",
+          "order_lots": 800,
+          "total_cents": 9700000
+        }
+      ],
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "recommendation": "optimize",
+      "status": "optimal-for-single-supplier",
+      "synthetic": true,
+      "units": "USD; qualified lots; days"
+    },
+    "case_id": "hualien-2024",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2024-04-19T00:00:00Z",
+    "evidence_refs": [],
+    "id": "ea0d235d749d0aafebefc7d3",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What is the modeled inventory recommendation?",
+    "status": "answered"
+  },
+  {
+    "answer": "Optimized inventory: lowest feasible modeled cost $97,000.00.",
+    "assumptions": {
+      "capacity": 800,
+      "days": 14,
+      "stock": 600
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "capacity": 800,
+        "days": 14,
+        "stock": 600
+      },
+      "calculation_trace": [
+        "Evaluate demand at the registered duration offsets.",
+        "Minimize weighted contribution loss plus purchasing cash."
+      ],
+      "currency": "USD",
+      "model_version": "atlas-inventory-1",
+      "options": [
+        {
+          "feasible": true,
+          "id": "no-order",
+          "label": "No order",
+          "order_lots": 0,
+          "total_cents": 16000000
+        },
+        {
+          "feasible": true,
+          "id": "optimize",
+          "label": "Optimized inventory",
+          "order_lots": 800,
+          "total_cents": 9700000
+        }
+      ],
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 160000.0,
+        "break_even": 200,
+        "capacity": 800,
+        "cost": 97000.0,
+        "days": 14,
+        "order": 800,
+        "savings": 63000.0,
+        "scenarios": [
+          {
+            "baseline": 100000.0,
+            "cost": 82000.0,
+            "days": 11,
+            "shortage": 500,
+            "weight": 0.25
+          },
+          {
+            "baseline": 160000.0,
+            "cost": 82000.0,
+            "days": 14,
+            "shortage": 800,
+            "weight": 0.5
+          },
+          {
+            "baseline": 220000.0,
+            "cost": 142000.0,
+            "days": 17,
+            "shortage": 1100,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 800,
+        "stock": 600
+      },
+      "recommendation": "optimize",
+      "status": "optimal-for-single-supplier",
+      "synthetic": true,
+      "units": "USD; qualified lots; days"
+    },
+    "case_id": "hualien-2024",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2024-08-15T00:00:00Z",
+    "evidence_refs": [],
+    "id": "6ae21922050cff0cad77d466",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What is the modeled inventory recommendation?",
+    "status": "answered"
+  },
+  {
+    "answer": "Optimized inventory: lowest feasible modeled cost $221,000.00.",
+    "assumptions": {
+      "capacity": 500,
+      "days": 21,
+      "stock": 800
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "capacity": 500,
+        "days": 21,
+        "stock": 800
+      },
+      "calculation_trace": [
+        "Evaluate demand at the registered duration offsets.",
+        "Minimize weighted contribution loss plus purchasing cash."
+      ],
+      "currency": "USD",
+      "model_version": "atlas-inventory-1",
+      "options": [
+        {
+          "feasible": true,
+          "id": "no-order",
+          "label": "No order",
+          "order_lots": 0,
+          "total_cents": 26000000
+        },
+        {
+          "feasible": true,
+          "id": "optimize",
+          "label": "Optimized inventory",
+          "order_lots": 500,
+          "total_cents": 22100000
+        }
+      ],
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 260000.0,
+        "break_even": 200,
+        "capacity": 500,
+        "cost": 221000.0,
+        "days": 21,
+        "order": 500,
+        "savings": 39000.0,
+        "scenarios": [
+          {
+            "baseline": 200000.0,
+            "cost": 161000.0,
+            "days": 18,
+            "shortage": 1000,
+            "weight": 0.25
+          },
+          {
+            "baseline": 260000.0,
+            "cost": 221000.0,
+            "days": 21,
+            "shortage": 1300,
+            "weight": 0.5
+          },
+          {
+            "baseline": 320000.0,
+            "cost": 281000.0,
+            "days": 24,
+            "shortage": 1600,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 1300,
+        "stock": 800
+      },
+      "recommendation": "optimize",
+      "status": "optimal-for-single-supplier",
+      "synthetic": true,
+      "units": "USD; qualified lots; days"
+    },
+    "case_id": "naka-fire-2021",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2021-03-20T12:00:00Z",
+    "evidence_refs": [],
+    "id": "22fdffe7055320c6ee6a1081",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What is the modeled inventory recommendation?",
+    "status": "answered"
+  },
+  {
+    "answer": "Optimized inventory: lowest feasible modeled cost $221,000.00.",
+    "assumptions": {
+      "capacity": 500,
+      "days": 21,
+      "stock": 800
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "capacity": 500,
+        "days": 21,
+        "stock": 800
+      },
+      "calculation_trace": [
+        "Evaluate demand at the registered duration offsets.",
+        "Minimize weighted contribution loss plus purchasing cash."
+      ],
+      "currency": "USD",
+      "model_version": "atlas-inventory-1",
+      "options": [
+        {
+          "feasible": true,
+          "id": "no-order",
+          "label": "No order",
+          "order_lots": 0,
+          "total_cents": 26000000
+        },
+        {
+          "feasible": true,
+          "id": "optimize",
+          "label": "Optimized inventory",
+          "order_lots": 500,
+          "total_cents": 22100000
+        }
+      ],
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 260000.0,
+        "break_even": 200,
+        "capacity": 500,
+        "cost": 221000.0,
+        "days": 21,
+        "order": 500,
+        "savings": 39000.0,
+        "scenarios": [
+          {
+            "baseline": 200000.0,
+            "cost": 161000.0,
+            "days": 18,
+            "shortage": 1000,
+            "weight": 0.25
+          },
+          {
+            "baseline": 260000.0,
+            "cost": 221000.0,
+            "days": 21,
+            "shortage": 1300,
+            "weight": 0.5
+          },
+          {
+            "baseline": 320000.0,
+            "cost": 281000.0,
+            "days": 24,
+            "shortage": 1600,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 1300,
+        "stock": 800
+      },
+      "recommendation": "optimize",
+      "status": "optimal-for-single-supplier",
+      "synthetic": true,
+      "units": "USD; qualified lots; days"
+    },
+    "case_id": "naka-fire-2021",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2021-06-02T12:00:00Z",
+    "evidence_refs": [],
+    "id": "994f2eeec07ce7f0bc582059",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What is the modeled inventory recommendation?",
+    "status": "answered"
+  },
+  {
+    "answer": "Optimized inventory: lowest feasible modeled cost $221,000.00.",
+    "assumptions": {
+      "capacity": 500,
+      "days": 21,
+      "stock": 800
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "capacity": 500,
+        "days": 21,
+        "stock": 800
+      },
+      "calculation_trace": [
+        "Evaluate demand at the registered duration offsets.",
+        "Minimize weighted contribution loss plus purchasing cash."
+      ],
+      "currency": "USD",
+      "model_version": "atlas-inventory-1",
+      "options": [
+        {
+          "feasible": true,
+          "id": "no-order",
+          "label": "No order",
+          "order_lots": 0,
+          "total_cents": 26000000
+        },
+        {
+          "feasible": true,
+          "id": "optimize",
+          "label": "Optimized inventory",
+          "order_lots": 500,
+          "total_cents": 22100000
+        }
+      ],
+      "plan": {
+        "assumptions": {
+          "demand": 100,
+          "fixed": 26000.0,
+          "margin": 200.0,
+          "premium": 70.0
+        },
+        "baseline": 260000.0,
+        "break_even": 200,
+        "capacity": 500,
+        "cost": 221000.0,
+        "days": 21,
+        "order": 500,
+        "savings": 39000.0,
+        "scenarios": [
+          {
+            "baseline": 200000.0,
+            "cost": 161000.0,
+            "days": 18,
+            "shortage": 1000,
+            "weight": 0.25
+          },
+          {
+            "baseline": 260000.0,
+            "cost": 221000.0,
+            "days": 21,
+            "shortage": 1300,
+            "weight": 0.5
+          },
+          {
+            "baseline": 320000.0,
+            "cost": 281000.0,
+            "days": 24,
+            "shortage": 1600,
+            "weight": 0.25
+          }
+        ],
+        "shortage": 1300,
+        "stock": 800
+      },
+      "recommendation": "optimize",
+      "status": "optimal-for-single-supplier",
+      "synthetic": true,
+      "units": "USD; qualified lots; days"
+    },
+    "case_id": "naka-fire-2021",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2021-11-16T12:00:00Z",
+    "evidence_refs": [],
+    "id": "32a8759aff00d527572aa109",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "atlas-inventory-1",
+    "question": "What is the modeled inventory recommendation?",
+    "status": "answered"
+  },
+  {
+    "answer": "Wait for the original route: lowest feasible modeled cost $15,250.00.",
+    "assumptions": {
+      "budget_cents": 3500000,
+      "grace_days": 3,
+      "late_cents_per_day": 325000,
+      "reroute_cents": 2500000,
+      "reroute_days": 12,
+      "wait_cents_per_day": 175000,
+      "wait_days": 5
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "budget_cents": 3500000,
+        "grace_days": 3,
+        "late_cents_per_day": 325000,
+        "reroute_cents": 2500000,
+        "reroute_days": 12,
+        "wait_cents_per_day": 175000,
+        "wait_days": 5
+      },
+      "calculation_trace": [
+        "Wait cash = wait_days × wait_cents_per_day.",
+        "Reroute cash = reroute_cents.",
+        "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+        "Minimize cash plus late cost subject to the cash budget."
+      ],
+      "currency": "USD",
+      "model_version": "routing-v1",
+      "options": [
+        {
+          "cash_cents": 875000,
+          "days": 5,
+          "feasible": true,
+          "id": "wait",
+          "label": "Wait for the original route",
+          "late_cost_cents": 650000,
+          "total_cents": 1525000
+        },
+        {
+          "cash_cents": 2500000,
+          "days": 12,
+          "feasible": true,
+          "id": "reroute",
+          "label": "Reroute cargo",
+          "late_cost_cents": 2925000,
+          "total_cents": 5425000
+        }
+      ],
+      "recommendation": "wait",
+      "status": "optimal-for-enumerated-options",
+      "synthetic": true,
+      "units": "USD cents; whole elapsed days"
+    },
+    "case_id": "panama-drought-2023",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2023-10-31T12:00:00Z",
+    "evidence_refs": [],
+    "id": "436d9b3d9472a436f3b1f637",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "routing-v1",
+    "question": "What is the lowest cost modeled routing intervention?",
+    "status": "answered"
+  },
+  {
+    "answer": "Wait for the original route: lowest feasible modeled cost $15,250.00.",
+    "assumptions": {
+      "budget_cents": 3500000,
+      "grace_days": 3,
+      "late_cents_per_day": 325000,
+      "reroute_cents": 2500000,
+      "reroute_days": 12,
+      "wait_cents_per_day": 175000,
+      "wait_days": 5
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "budget_cents": 3500000,
+        "grace_days": 3,
+        "late_cents_per_day": 325000,
+        "reroute_cents": 2500000,
+        "reroute_days": 12,
+        "wait_cents_per_day": 175000,
+        "wait_days": 5
+      },
+      "calculation_trace": [
+        "Wait cash = wait_days × wait_cents_per_day.",
+        "Reroute cash = reroute_cents.",
+        "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+        "Minimize cash plus late cost subject to the cash budget."
+      ],
+      "currency": "USD",
+      "model_version": "routing-v1",
+      "options": [
+        {
+          "cash_cents": 875000,
+          "days": 5,
+          "feasible": true,
+          "id": "wait",
+          "label": "Wait for the original route",
+          "late_cost_cents": 650000,
+          "total_cents": 1525000
+        },
+        {
+          "cash_cents": 2500000,
+          "days": 12,
+          "feasible": true,
+          "id": "reroute",
+          "label": "Reroute cargo",
+          "late_cost_cents": 2925000,
+          "total_cents": 5425000
+        }
+      ],
+      "recommendation": "wait",
+      "status": "optimal-for-enumerated-options",
+      "synthetic": true,
+      "units": "USD cents; whole elapsed days"
+    },
+    "case_id": "panama-drought-2023",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2023-12-16T12:00:00Z",
+    "evidence_refs": [],
+    "id": "316c9623661263c0f3e1dc28",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "routing-v1",
+    "question": "What is the lowest cost modeled routing intervention?",
+    "status": "answered"
+  },
+  {
+    "answer": "Wait for the original route: lowest feasible modeled cost $15,250.00.",
+    "assumptions": {
+      "budget_cents": 3500000,
+      "grace_days": 3,
+      "late_cents_per_day": 325000,
+      "reroute_cents": 2500000,
+      "reroute_days": 12,
+      "wait_cents_per_day": 175000,
+      "wait_days": 5
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "budget_cents": 3500000,
+        "grace_days": 3,
+        "late_cents_per_day": 325000,
+        "reroute_cents": 2500000,
+        "reroute_days": 12,
+        "wait_cents_per_day": 175000,
+        "wait_days": 5
+      },
+      "calculation_trace": [
+        "Wait cash = wait_days × wait_cents_per_day.",
+        "Reroute cash = reroute_cents.",
+        "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+        "Minimize cash plus late cost subject to the cash budget."
+      ],
+      "currency": "USD",
+      "model_version": "routing-v1",
+      "options": [
+        {
+          "cash_cents": 875000,
+          "days": 5,
+          "feasible": true,
+          "id": "wait",
+          "label": "Wait for the original route",
+          "late_cost_cents": 650000,
+          "total_cents": 1525000
+        },
+        {
+          "cash_cents": 2500000,
+          "days": 12,
+          "feasible": true,
+          "id": "reroute",
+          "label": "Reroute cargo",
+          "late_cost_cents": 2925000,
+          "total_cents": 5425000
+        }
+      ],
+      "recommendation": "wait",
+      "status": "optimal-for-enumerated-options",
+      "synthetic": true,
+      "units": "USD cents; whole elapsed days"
+    },
+    "case_id": "panama-drought-2023",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2024-02-10T12:00:00Z",
+    "evidence_refs": [],
+    "id": "c53275fa88d939416c7ecffa",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "routing-v1",
+    "question": "What is the lowest cost modeled routing intervention?",
+    "status": "answered"
+  },
+  {
+    "answer": "Reroute cargo: lowest feasible modeled cost $25,000.00.",
+    "assumptions": {
+      "budget_cents": 2500000,
+      "grace_days": 2,
+      "late_cents_per_day": 260000,
+      "reroute_cents": 1200000,
+      "reroute_days": 7,
+      "wait_cents_per_day": 125000,
+      "wait_days": 10
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "budget_cents": 2500000,
+        "grace_days": 2,
+        "late_cents_per_day": 260000,
+        "reroute_cents": 1200000,
+        "reroute_days": 7,
+        "wait_cents_per_day": 125000,
+        "wait_days": 10
+      },
+      "calculation_trace": [
+        "Wait cash = wait_days × wait_cents_per_day.",
+        "Reroute cash = reroute_cents.",
+        "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+        "Minimize cash plus late cost subject to the cash budget."
+      ],
+      "currency": "USD",
+      "model_version": "routing-v1",
+      "options": [
+        {
+          "cash_cents": 1250000,
+          "days": 10,
+          "feasible": true,
+          "id": "wait",
+          "label": "Wait for the original route",
+          "late_cost_cents": 2080000,
+          "total_cents": 3330000
+        },
+        {
+          "cash_cents": 1200000,
+          "days": 7,
+          "feasible": true,
+          "id": "reroute",
+          "label": "Reroute cargo",
+          "late_cost_cents": 1300000,
+          "total_cents": 2500000
+        }
+      ],
+      "recommendation": "reroute",
+      "status": "optimal-for-enumerated-options",
+      "synthetic": true,
+      "units": "USD cents; whole elapsed days"
+    },
+    "case_id": "suez-2021",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2021-03-27T12:00:00Z",
+    "evidence_refs": [],
+    "id": "601c5cfb1acea5218f6df546",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "routing-v1",
+    "question": "What is the lowest cost modeled routing intervention?",
+    "status": "answered"
+  },
+  {
+    "answer": "Reroute cargo: lowest feasible modeled cost $25,000.00.",
+    "assumptions": {
+      "budget_cents": 2500000,
+      "grace_days": 2,
+      "late_cents_per_day": 260000,
+      "reroute_cents": 1200000,
+      "reroute_days": 7,
+      "wait_cents_per_day": 125000,
+      "wait_days": 10
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "budget_cents": 2500000,
+        "grace_days": 2,
+        "late_cents_per_day": 260000,
+        "reroute_cents": 1200000,
+        "reroute_days": 7,
+        "wait_cents_per_day": 125000,
+        "wait_days": 10
+      },
+      "calculation_trace": [
+        "Wait cash = wait_days × wait_cents_per_day.",
+        "Reroute cash = reroute_cents.",
+        "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+        "Minimize cash plus late cost subject to the cash budget."
+      ],
+      "currency": "USD",
+      "model_version": "routing-v1",
+      "options": [
+        {
+          "cash_cents": 1250000,
+          "days": 10,
+          "feasible": true,
+          "id": "wait",
+          "label": "Wait for the original route",
+          "late_cost_cents": 2080000,
+          "total_cents": 3330000
+        },
+        {
+          "cash_cents": 1200000,
+          "days": 7,
+          "feasible": true,
+          "id": "reroute",
+          "label": "Reroute cargo",
+          "late_cost_cents": 1300000,
+          "total_cents": 2500000
+        }
+      ],
+      "recommendation": "reroute",
+      "status": "optimal-for-enumerated-options",
+      "synthetic": true,
+      "units": "USD cents; whole elapsed days"
+    },
+    "case_id": "suez-2021",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2021-03-29T15:00:00Z",
+    "evidence_refs": [],
+    "id": "021bc931ab148461a2d202b0",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "routing-v1",
+    "question": "What is the lowest cost modeled routing intervention?",
+    "status": "answered"
+  },
+  {
+    "answer": "Reroute cargo: lowest feasible modeled cost $25,000.00.",
+    "assumptions": {
+      "budget_cents": 2500000,
+      "grace_days": 2,
+      "late_cents_per_day": 260000,
+      "reroute_cents": 1200000,
+      "reroute_days": 7,
+      "wait_cents_per_day": 125000,
+      "wait_days": 10
+    },
+    "calculation_trace": {
+      "assumptions": {
+        "budget_cents": 2500000,
+        "grace_days": 2,
+        "late_cents_per_day": 260000,
+        "reroute_cents": 1200000,
+        "reroute_days": 7,
+        "wait_cents_per_day": 125000,
+        "wait_days": 10
+      },
+      "calculation_trace": [
+        "Wait cash = wait_days × wait_cents_per_day.",
+        "Reroute cash = reroute_cents.",
+        "Late cost = max(0, days − grace_days) × late_cents_per_day.",
+        "Minimize cash plus late cost subject to the cash budget."
+      ],
+      "currency": "USD",
+      "model_version": "routing-v1",
+      "options": [
+        {
+          "cash_cents": 1250000,
+          "days": 10,
+          "feasible": true,
+          "id": "wait",
+          "label": "Wait for the original route",
+          "late_cost_cents": 2080000,
+          "total_cents": 3330000
+        },
+        {
+          "cash_cents": 1200000,
+          "days": 7,
+          "feasible": true,
+          "id": "reroute",
+          "label": "Reroute cargo",
+          "late_cost_cents": 1300000,
+          "total_cents": 2500000
+        }
+      ],
+      "recommendation": "reroute",
+      "status": "optimal-for-enumerated-options",
+      "synthetic": true,
+      "units": "USD cents; whole elapsed days"
+    },
+    "case_id": "suez-2021",
+    "classification": "synthetic-model",
+    "confidence": "derived from synthetic assumptions",
+    "cutoff": "2021-04-01T12:00:00Z",
+    "evidence_refs": [],
+    "id": "b5e8b9022c7b02f7496d28f9",
+    "limitations": [
+      "Individual company losses or contract terms outside the cited case"
+    ],
+    "model_version": "routing-v1",
+    "question": "What is the lowest cost modeled routing intervention?",
+    "status": "answered"
+  }
+]

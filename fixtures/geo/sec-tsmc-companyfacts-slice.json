@@ -1,0 +1,42 @@
+{
+  "cik": 1046179,
+  "entityName": "Taiwan Semiconductor Manufacturing Company Limited",
+  "facts": {
+    "ifrs-full": {
+      "Revenue": {
+        "units": {
+          "TWD": [
+            {
+              "start": "2023-01-01",
+              "end": "2023-12-31",
+              "val": 2161735800000,
+              "accn": "0001193125-24-099840",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "20-F",
+              "filed": "2024-04-18"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "snapshot": {
+    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json",
+    "retrieved_at": "2026-12-26T17:35:41Z",
+    "raw_response_digest": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+    "transformation": "Retained the FY2023 TWD revenue fact from the original April 18 20-F accession only.",
+    "acceptance": {
+      "filingDate": "2024-04-18",
+      "reportDate": "2023-12-31",
+      "acceptanceDateTime": "2024-04-18T10:27:53.000Z",
+      "form": "20-F",
+      "primaryDocument": "d592628d20f.htm",
+      "accessionNumber": "0001193125-24-099840"
+    },
+    "acceptance_record_digest": "8c543037284a954d94e720eae29135996ee109f596abcdd123e0eab10216222f",
+    "acceptance_source": "https://data.sec.gov/submissions/CIK0001046179.json",
+    "acceptance_raw_response_digest": "b90594756d3cdaa98413ad659e9a72168225eefc066a108281d6049a4972a1f6",
+    "fact_slice_digest": "b67ba5de2695209a11e65a87b1297dda1705c1a6e20a4627e01787e4ea485213"
+  }
+}

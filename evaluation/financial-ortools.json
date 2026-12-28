@@ -1,0 +1,26 @@
+{
+  "ortools": "9.15.6755",
+  "python": "3.14.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "scope": "synthetic one-day common subset, fixed demand and no carry",
+  "samples": 100,
+  "matched_feasible_optima": 75,
+  "matched_infeasible": 25,
+  "builtin_p50_ms": 0.097,
+  "cp_sat_p50_ms": 0.247,
+  "cp_sat_import_ms": 6980.564,
+  "peak_process_rss_mib": 105.69,
+  "large": {
+    "lanes": 4,
+    "quotes": 12,
+    "builtin_status": "search_limit",
+    "grid_size": 368736278169776566314796884081,
+    "cp_sat": {
+      "status": "optimal",
+      "order": 969,
+      "cent_numerator": 876354000,
+      "denominator": 10000,
+      "solve_plus_build_ms": 4.029
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "format": "atlas.case-package.v1",
+  "case": {
+    "id": "suez-2021",
+    "title": "Suez Canal blockage",
+    "event": "Ever Given grounding",
+    "region": "Suez Canal, Egypt",
+    "incident_date": "2021-03-23",
+    "checkpoints": [
+      {
+        "id": "closure",
+        "label": "26 March closure statement",
+        "cutoff": "2021-03-27T12:00:00Z"
+      },
+      {
+        "id": "refloated",
+        "label": "29 March refloating update",
+        "cutoff": "2021-03-29T15:00:00Z"
+      },
+      {
+        "id": "navigation",
+        "label": "Canal Authority navigation update",
+        "cutoff": "2021-04-01T12:00:00Z"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "imo-closure-26-mar",
+      "title": "IMO reports temporary closure",
+      "summary": "In its March 26 statement the IMO described a temporary closure and ongoing refloating efforts. The archived publisher page carries both dated statements; this snapshot uses the earlier statement only.",
+      "source_url": "https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx",
+      "publisher": "International Maritime Organization",
+      "kind": "authority-reported",
+      "published_at": null,
+      "publication_date": "2021-03-26",
+      "effective_at": "2021-03-23T00:00:00Z",
+      "available_at": "2021-03-27T12:00:00Z",
+      "document_version": "imo-closure-26-mar/1",
+      "content_digest": "1053a268d8a9a0036481e72e8319a72acecb5896c2d574d3ce01888e1a35d3a6"
+    },
+    {
+      "id": "club-refloat-29-mar",
+      "title": "Insurer timestamps refloating",
+      "summary": "The vessel's P&I insurer reported grounding at approximately 05:40 UTC on March 23 and refloating near 13:00 UTC on March 29. The elapsed interval spans six calendar days.",
+      "source_url": "https://www.ukpandi.com/news-and-resources/news/article/press-release-articles/2021/ever-given-media-statement/",
+      "publisher": "UK P&I Club",
+      "kind": "company-reported",
+      "published_at": "2021-03-29T15:00:00Z",
+      "publication_date": "2021-03-29",
+      "effective_at": "2021-03-29T13:00:00Z",
+      "available_at": "2021-03-29T15:00:00Z",
+      "document_version": "club-refloat-29-mar/1",
+      "measurement": {
+        "label": "Grounding-to-refloat interval",
+        "unit": "calendar-days",
+        "value": 6,
+        "role": "reported-outcome"
+      },
+      "content_digest": "11dffc2675d34e03f3bcee5a5078dd40888fc5063333da4354cc2ac1a34274d3"
+    },
+    {
+      "id": "sca-navigation-31-mar",
+      "title": "Canal Authority confirms two-way navigation",
+      "summary": "The authority reported that traffic had resumed in both directions after refloating and that the canal was operating around the clock.",
+      "source_url": "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/31-3-2021.aspx",
+      "publisher": "Suez Canal Authority",
+      "kind": "authority-reported",
+      "published_at": null,
+      "publication_date": "2021-03-31",
+      "effective_at": null,
+      "available_at": "2021-04-01T12:00:00Z",
+      "document_version": "sca-navigation-31-mar/1",
+      "content_digest": "8147f1f492599519300d4a26085a00d4152f17f4da407a4df7a85f8106e1ff88"
+    }
+  ],
+  "entities": [
+    {
+      "id": "ever-given",
+      "name": "Ever Given",
+      "kind": "transportation",
+      "available_at": "2021-03-27T12:00:00Z",
+      "coordinates": null,
+      "aliases": [
+        "MV Ever Given"
+      ],
+      "classification": "authority-reported"
+    },
+    {
+      "id": "suez-canal",
+      "name": "Suez Canal",
+      "kind": "transportation",
+      "available_at": "2021-03-27T12:00:00Z",
+      "coordinates": null,
+      "aliases": [
+        "Suez"
+      ],
+      "classification": "authority-reported"
+    },
+    {
+      "id": "suez-closure",
+      "name": "March 2021 canal closure",
+      "kind": "event",
+      "available_at": "2021-03-27T12:00:00Z",
+      "coordinates": null,
+      "aliases": [],
+      "classification": "authority-reported"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ever-given-closure",
+      "source": "ever-given",
+      "target": "suez-closure",
+      "kind": "grounding associated with closure",
+      "evidence_id": "imo-closure-26-mar",
+      "effective_at": "2021-03-23T00:00:00Z",
+      "available_at": "2021-03-27T12:00:00Z",
+      "confidence": "documented",
+      "supersedes": null,
+      "valid_until": null
+    },
+    {
+      "id": "suez-closure-waterway",
+      "source": "suez-closure",
+      "target": "suez-canal",
+      "kind": "closure affected navigability",
+      "evidence_id": "imo-closure-26-mar",
+      "effective_at": "2021-03-23T00:00:00Z",
+      "available_at": "2021-03-27T12:00:00Z",
+      "confidence": "documented",
+      "supersedes": null,
+      "valid_until": null
+    }
+  ],
+  "model": {
+    "kind": "routing-v1",
+    "available_at": "2021-03-27T12:00:00Z",
+    "inputs": {
+      "wait_days": 10,
+      "reroute_days": 7,
+      "grace_days": 2,
+      "wait_cents_per_day": 125000,
+      "late_cents_per_day": 260000,
+      "reroute_cents": 1200000,
+      "budget_cents": 2500000
+    }
+  },
+  "limitations": [
+    "No cargo owner or carrier routing decision is asserted.",
+    "Refloating time is not a vessel-specific clearance or delivery time.",
+    "Costs and route timings are synthetic. The model counts forward from the planning cutoff. The later closure length is reported separately from the counterfactual remaining delay."
+  ]
+}

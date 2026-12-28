@@ -1,0 +1,49 @@
+{
+  "schema": "atlas.geo.origin.v1",
+  "original_record_id": "us7000m9g4",
+  "source_id": "usgs",
+  "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9g4",
+  "fetched_from": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us7000m9g4",
+  "retrieved_at": "2026-12-26T17:35:41Z",
+  "raw_response_digest": "4c10ee914df94720caecfc19aedbfb97e3d2c6d2b60618b52d0c6041f43b6dd2",
+  "rights": "USGS factual catalog data, U.S. public domain",
+  "classification": "observed",
+  "synthetic": false,
+  "transformations": [
+    "Retained first validated AT origin and later preferred US catalog origin",
+    "Converted update epoch to UTC",
+    "Excluded USGS products from later dates"
+  ],
+  "versions": [
+    {
+      "id": "urn:usgs-product:at:origin:at00sbcakx:1712103110712",
+      "updated_ms": 1712103110712,
+      "longitude": 121.7,
+      "latitude": 23.8,
+      "magnitude": 7.5,
+      "depth_km": 11.0,
+      "effective_at": "2024-04-02T23:58:09.000Z",
+      "contributor": "at",
+      "document_version": "2024-04-03T00:11:50.712Z",
+      "known_after": "2024-04-03T00:11:50.712Z",
+      "published_at": null,
+      "revision_kind": "early contributor solution",
+      "source_digest": "4e21854db78b808ef3fce5aefe71b4894c3888101e0193f7ab95083c97f05690"
+    },
+    {
+      "id": "urn:usgs-product:us:origin:us7000m9g4:1718229111040",
+      "updated_ms": 1718229111040,
+      "longitude": 121.5976,
+      "latitude": 23.8356,
+      "magnitude": 7.4,
+      "depth_km": 40.0,
+      "effective_at": "2024-04-02T23:58:12.173Z",
+      "contributor": "us",
+      "document_version": "2024-06-12T21:51:51.040Z",
+      "known_after": "2024-06-12T21:51:51.040Z",
+      "published_at": null,
+      "revision_kind": "preferred catalog revision",
+      "source_digest": "61d0b3ea7b897dcb2fff947a207648fccf2b06c397830fc0efc3161841ccf7f0"
+    }
+  ]
+}

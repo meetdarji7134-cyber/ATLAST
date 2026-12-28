@@ -1,0 +1,38 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.0",
+  "startup_ms": 61.89,
+  "sampled_server_rss_mib": 37.03,
+  "routes": {
+    "workspace_html": {
+      "requests": 200,
+      "p50_ms": 1.273,
+      "p95_ms": 1.411,
+      "response_bytes": 29923
+    },
+    "case_json": {
+      "requests": 200,
+      "p50_ms": 0.91,
+      "p95_ms": 1.002,
+      "response_bytes": 24875
+    },
+    "global_html": {
+      "requests": 200,
+      "p50_ms": 0.972,
+      "p95_ms": 1.046,
+      "response_bytes": 20597
+    },
+    "investigation_json": {
+      "requests": 200,
+      "p50_ms": 0.867,
+      "p95_ms": 0.973,
+      "response_bytes": 2472
+    },
+    "simulation_lab_json": {
+      "requests": 200,
+      "p50_ms": 5.829,
+      "p95_ms": 5.942,
+      "response_bytes": 20709
+    }
+  }
+}

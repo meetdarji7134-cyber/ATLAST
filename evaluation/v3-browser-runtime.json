@@ -1,0 +1,50 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "map_width": 919,
+      "map_height": 706.81
+    },
+    {
+      "width": 1512,
+      "height": 982,
+      "map_width": 991,
+      "map_height": 788.81
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "map_width": 1399,
+      "map_height": 886.81
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "map_width": 845,
+      "map_height": 574.81
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "map_width": 518,
+      "map_height": 986.81
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "map_width": 390,
+      "map_height": 362.91
+    }
+  ],
+  "initial_marks_ms": {
+    "atlas-shell-ready": 54.9,
+    "atlas-intelligence-ready": 84.2,
+    "atlas-workbench-ready": 84.6,
+    "atlas-map-ready": 119.8
+  },
+  "select_country_ms": 40.83,
+  "browser_js_heap_mib": 7.31,
+  "browser": "159.0.8154.113",
+  "browser_requests": 130
+}

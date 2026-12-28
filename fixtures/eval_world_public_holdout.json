@@ -1,0 +1,507 @@
+[
+  {
+    "id": "wp-mandalay-origin",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "Summarize the Mandalay earthquake using the early USGS archival evidence.",
+    "cutoff": "2025-03-30T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "myanmar-usgs-pager-mar29"
+      ],
+      "answer_terms": [
+        "7.7",
+        "march 28"
+      ]
+    }
+  },
+  {
+    "id": "wp-mandalay-before-cache",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "What documented relationships connect Mandalay earthquake to Myanmar earthquake humanitarian appeal?",
+    "cutoff": "2025-03-29T18:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wp-aid-earthquake",
+    "split": "holdout",
+    "domain": "humanitarian",
+    "question": "What documented connection links Mandalay earthquake and Myanmar earthquake humanitarian appeal?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "ocha-myanmar-april12-situation-report"
+      ],
+      "answer_terms": [
+        "documented-response"
+      ]
+    }
+  },
+  {
+    "id": "wp-wfp-earthquake",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "Trace the source-supported connection between Mandalay earthquake and WFP earthquake food-distribution update.",
+    "cutoff": "2025-04-05T00:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wfp-myanmar-april3-distribution"
+      ],
+      "answer_terms": [
+        "documented-response"
+      ]
+    }
+  },
+  {
+    "id": "wp-aid-source-difference",
+    "split": "holdout",
+    "domain": "humanitarian",
+    "question": "Which documented relationship connects Myanmar earthquake humanitarian appeal with WFP earthquake food-distribution update?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "ocha-myanmar-april12-situation-report",
+        "wfp-myanmar-april3-distribution"
+      ],
+      "answer_terms": [
+        "related-public-report"
+      ]
+    }
+  },
+  {
+    "id": "wp-appeal-release-late",
+    "split": "holdout",
+    "domain": "humanitarian",
+    "question": "Is there a documented connection between Mandalay earthquake and Myanmar earthquake humanitarian appeal in this view?",
+    "cutoff": "2025-04-10T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wp-wfp-count",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "Summarize WFP earthquake food-distribution update and the aggregate reached.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wfp-myanmar-april3-distribution"
+      ],
+      "answer_terms": [
+        "more than 24,000"
+      ]
+    }
+  },
+  {
+    "id": "wp-appeal-target",
+    "split": "holdout",
+    "domain": "humanitarian",
+    "question": "What happened in the Myanmar earthquake humanitarian appeal? Include the reported funding and people targets.",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "ocha-myanmar-april12-situation-report"
+      ],
+      "answer_terms": [
+        "275 million",
+        "1.1 million"
+      ]
+    }
+  },
+  {
+    "id": "wp-wfp-areas-null",
+    "split": "holdout",
+    "domain": "civilian-relief-logistics",
+    "question": "What information is missing from WFP earthquake food-distribution update for a map screen?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "myanmar-relief-food-distribution-2025"
+      ],
+      "answer_terms": [
+        "validated geographic coordinates"
+      ]
+    }
+  },
+  {
+    "id": "wp-hualien-issuer",
+    "split": "holdout",
+    "domain": "enterprise",
+    "question": "What publicly supported relationship exists between Hualien earthquake and Taiwan Semiconductor Manufacturing Co.?",
+    "cutoff": "2024-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "tsmc-april18-tool-recovery"
+      ],
+      "answer_terms": [
+        "reported-company-context"
+      ]
+    }
+  },
+  {
+    "id": "wp-hualien-two-hazard-sources",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "Summarize Hualien earthquake using the archived release-era origin and USGS narrative.",
+    "cutoff": "2024-04-05T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "hualien-usgs-apr3-report",
+        "hualien-usgs-contributor-origin"
+      ],
+      "answer_terms": [
+        "7.4",
+        "00:11:50"
+      ]
+    }
+  },
+  {
+    "id": "wp-suez-status-early",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "What dependencies were documented for Ever Given canal obstruction during the closure?",
+    "cutoff": "2021-03-27T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "suez-imo-march26-statement"
+      ],
+      "answer_terms": [
+        "reported-operating-effect"
+      ]
+    }
+  },
+  {
+    "id": "wp-suez-reopen",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "Show the documented connection between Ever Given canal obstruction and Two-way navigation restored.",
+    "cutoff": "2021-04-02T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "suez-sca-march31-navigation"
+      ],
+      "answer_terms": [
+        "reported-outcome"
+      ]
+    }
+  },
+  {
+    "id": "wp-suez-reopen-unknown",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "In the closure replay what supported relationship can be shown from Ever Given canal obstruction to Two-way navigation restored?",
+    "cutoff": "2021-03-28T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": []
+    }
+  },
+  {
+    "id": "wp-suez-market-window",
+    "split": "holdout",
+    "domain": "trade",
+    "question": "What documented relationship connects Early-2024 canal trade-volume change to Suez Canal?",
+    "cutoff": "2024-03-09T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "imf-portwatch-early2024"
+      ],
+      "answer_terms": [
+        "measured-in"
+      ]
+    }
+  },
+  {
+    "id": "wp-suez-not-duplicate",
+    "split": "holdout",
+    "domain": "trade",
+    "question": "Were Early-2024 canal trade-volume change and Ever Given canal obstruction the same event?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [
+        "imf-suez-early2024-trade",
+        "suez-blockage-2021"
+      ],
+      "answer_terms": [
+        "does not establish"
+      ]
+    }
+  },
+  {
+    "id": "wp-panama-weather-capacity",
+    "split": "holdout",
+    "domain": "environment",
+    "question": "What documented relationship connects Canal watershed drought restriction with Panama Canal?",
+    "cutoff": "2023-11-01T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "panama-acp-october-advisory"
+      ],
+      "answer_terms": [
+        "reported-operating-effect"
+      ]
+    }
+  },
+  {
+    "id": "wp-panama-plan-report",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "Summarize Authority revises January plan and Mid-January opening schedule.",
+    "cutoff": "2024-02-11T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "panama-acp-december-revision",
+        "panama-acp-january-outcome"
+      ],
+      "answer_terms": [
+        "twenty-four",
+        "january 16"
+      ]
+    }
+  },
+  {
+    "id": "wp-panama-forecast-observation",
+    "split": "holdout",
+    "domain": "maritime",
+    "question": "Do Authority revises January plan and Authority drought and capacity advisory contradict each other as actual daily transit counts?",
+    "cutoff": "2024-02-11T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": [
+        "no contradiction"
+      ]
+    }
+  },
+  {
+    "id": "wp-chile-national-context",
+    "split": "holdout",
+    "domain": "energy",
+    "question": "What is the documented relationship between Chile February electricity outage and Chile National Electric System?",
+    "cutoff": "2025-03-21T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "chile-coordinador-march-report"
+      ],
+      "answer_terms": [
+        "reported-operating-effect"
+      ]
+    }
+  },
+  {
+    "id": "wp-toyota-issuer",
+    "split": "holdout",
+    "domain": "enterprise",
+    "question": "Which documented connection links Toyota domestic ordering-service outage to Toyota Motor Corporation?",
+    "cutoff": "2023-09-08T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "toyota-ordering-outage-release"
+      ],
+      "answer_terms": [
+        "reported-operating-effect"
+      ]
+    }
+  },
+  {
+    "id": "wp-toyota-unknown-link",
+    "split": "holdout",
+    "domain": "enterprise",
+    "question": "Does the evidence show any dependency between Toyota Motor Corporation and Naka N3 manufacturing line?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": [
+        "no admitted evidence"
+      ]
+    }
+  },
+  {
+    "id": "wp-wto-projection",
+    "split": "holdout",
+    "domain": "trade",
+    "question": "Summarize April merchandise trade forecast release, including the projected change.",
+    "cutoff": "2025-04-18T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "wto-april2025-outlook"
+      ],
+      "answer_terms": [
+        "0.2 percent",
+        "projected"
+      ]
+    }
+  },
+  {
+    "id": "wp-noaa-temperature",
+    "split": "holdout",
+    "domain": "environment",
+    "question": "What happened in the March global climate assessment release? Include its anomaly and baseline.",
+    "cutoff": "2025-04-12T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "noaa-ncei-global-march2025"
+      ],
+      "answer_terms": [
+        "1.31",
+        "20th-century"
+      ]
+    }
+  },
+  {
+    "id": "wp-weather-coordinates",
+    "split": "holdout",
+    "domain": "natural-hazards",
+    "question": "Is any information missing from Mid-March U.S. severe weather for a point-based geographic check?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "us-mid-march-severe-weather-2025"
+      ],
+      "answer_terms": [
+        "validated geographic coordinates"
+      ]
+    }
+  },
+  {
+    "id": "wp-baltimore-dimensions",
+    "split": "holdout",
+    "domain": "transportation",
+    "question": "Which public evidence documents the 700 ft channel width and 50 ft depth restored in Baltimore?",
+    "cutoff": "2024-06-12T12:00:00Z",
+    "expected": {
+      "status": "retrieved",
+      "evidence_ids": [
+        "baltimore-usace-full-restoration"
+      ],
+      "answer_terms": [
+        "700 ft",
+        "50 ft"
+      ]
+    }
+  },
+  {
+    "id": "wp-baltimore-waterways",
+    "split": "holdout",
+    "domain": "transportation",
+    "question": "What documented relationship connects Baltimore channel restoration announcement to Fort McHenry Federal Channel?",
+    "cutoff": "2024-06-12T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "baltimore-usace-full-restoration"
+      ],
+      "answer_terms": [
+        "reported-outcome"
+      ]
+    }
+  },
+  {
+    "id": "wp-naka-partial",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "What supported connection can be found between Naka N3 manufacturing line and Reported partial capacity recovery?",
+    "cutoff": "2021-06-03T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "renesas-naka-june-status"
+      ],
+      "answer_terms": [
+        "reported-outcome"
+      ]
+    }
+  },
+  {
+    "id": "wp-naka-full-date",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "Summarize Full production confirmed by November notice and say what the evidence provides about the first recovery date.",
+    "cutoff": "2021-11-17T12:00:00Z",
+    "expected": {
+      "status": "answered",
+      "evidence_ids": [
+        "renesas-naka-recertificate"
+      ],
+      "answer_terms": [
+        "exact date",
+        "full production"
+      ]
+    }
+  },
+  {
+    "id": "wp-same-factory-different-events",
+    "split": "holdout",
+    "domain": "manufacturing",
+    "question": "Were Renesas Naka factory fire and Naka earthquake recovery briefing the same incident?",
+    "cutoff": "2021-11-17T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [
+        "naka-fire-2021",
+        "renesas-naka-recovery-2011"
+      ],
+      "answer_terms": [
+        "does not establish"
+      ]
+    }
+  },
+  {
+    "id": "wp-shipment-no-causal-record",
+    "split": "holdout",
+    "domain": "cross-domain",
+    "question": "What documented connection links Early-2024 canal trade-volume change with TSMC FY2023 filing availability?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": [
+        "no admitted evidence"
+      ]
+    }
+  },
+  {
+    "id": "wp-humanitarian-active-overlap",
+    "split": "holdout",
+    "domain": "cross-domain",
+    "question": "Did the Mandalay earthquake and WFP earthquake food-distribution update have overlapping active event windows?",
+    "cutoff": "2025-04-20T12:00:00Z",
+    "expected": {
+      "status": "abstained",
+      "evidence_ids": [],
+      "answer_terms": [
+        "active time windows"
+      ]
+    }
+  }
+]

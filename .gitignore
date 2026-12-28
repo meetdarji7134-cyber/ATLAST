@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.atlas/
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+.DS_Store
+.env
+.env.*
+models/
+.models/

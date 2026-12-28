@@ -1,0 +1,50 @@
+[
+  {
+    "schema": "atlas.finance.assumptions.v1",
+    "version": "atlas-inventory-1",
+    "method": "single-supplier-breakpoints-v1",
+    "label": "Original exercise economics",
+    "effective_from": "2024-04-02T23:58:12Z",
+    "available_at": "2024-04-02T23:58:12Z",
+    "currency": "USD",
+    "minor_unit": "cent",
+    "quantity_unit": "lot",
+    "demand_unit": "lots/day",
+    "provenance": {"kind": "synthetic", "reference": "atlas:baseline-engine", "description": "Original ATLAS exercise inputs. The weights are illustrative."},
+    "defaults": {"days": 14, "stock": 600, "capacity": 800},
+    "demand_lots_per_day": 100,
+    "contribution_cents_per_lot": 20000,
+    "revenue_cents_per_lot": 53000,
+    "expedite_cents_per_lot": 7000,
+    "setup_cents": 2600000,
+    "duration_distribution": [
+      {"offset_days": -3, "weight_bps": 2500},
+      {"offset_days": 0, "weight_bps": 5000},
+      {"offset_days": 3, "weight_bps": 2500}
+    ]
+  },
+  {
+    "schema": "atlas.finance.assumptions.v1",
+    "version": "atlas-inventory-2",
+    "method": "single-supplier-breakpoints-v1",
+    "label": "Costlier backup exercise",
+    "effective_from": "2024-04-18T23:58:12Z",
+    "available_at": "2024-04-18T23:58:12Z",
+    "currency": "USD",
+    "minor_unit": "cent",
+    "quantity_unit": "lot",
+    "demand_unit": "lots/day",
+    "provenance": {"kind": "synthetic", "reference": "atlas:alternate-planning-exercise", "description": "A fictional revised quote, available at the T+384h exercise checkpoint."},
+    "defaults": {"days": 14, "stock": 600, "capacity": 800},
+    "demand_lots_per_day": 100,
+    "contribution_cents_per_lot": 20000,
+    "revenue_cents_per_lot": 53000,
+    "expedite_cents_per_lot": 11000,
+    "setup_cents": 3500000,
+    "duration_distribution": [
+      {"offset_days": -3, "weight_bps": 2000},
+      {"offset_days": 0, "weight_bps": 5000},
+      {"offset_days": 6, "weight_bps": 3000}
+    ]
+  }
+]

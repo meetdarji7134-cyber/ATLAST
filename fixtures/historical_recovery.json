@@ -1,0 +1,422 @@
+{
+  "format": "atlas.historical.corpus.v1",
+  "snapshot_policy": "dated-public-documents-next-utc-day",
+  "cases": [
+    {
+      "id": "naka-2011",
+      "title": "Renesas Naka factory",
+      "incident": "2011 Great East Japan Earthquake",
+      "incident_local_date": "2011-03-11",
+      "region": "Hitachinaka, Ibaraki, Japan",
+      "limits": [
+        "Restart dates are for wafer input at the named lines. Customer shipment capacity had separate forecasts.",
+        "Reported group disaster loss spans multiple sites. Facility-level loss, supplier exposures and customer commitments are unavailable in this corpus."
+      ],
+      "targets": [
+        {
+          "id": "naka-first",
+          "label": "Partial Naka factory restart window",
+          "unit": "local_calendar_date",
+          "scored": false
+        },
+        {
+          "id": "naka-200",
+          "label": "Naka 200 mm mass production",
+          "unit": "local_calendar_date",
+          "scored": true
+        },
+        {
+          "id": "naka-300",
+          "label": "Naka 300 mm mass production",
+          "unit": "local_calendar_date",
+          "scored": true
+        },
+        {
+          "id": "naka-shipments",
+          "label": "Return to pre-quake shipment capacity with alternative supply",
+          "unit": "local_calendar_date",
+          "scored": false
+        },
+        {
+          "id": "renesas-disaster-loss-jpy",
+          "label": "Renesas group disaster loss, Q1 FY2012",
+          "unit": "JPY",
+          "scored": false
+        }
+      ],
+      "records": [
+        {
+          "id": "renesas-march-update",
+          "title": "Naka damage and provisional restart window",
+          "publisher": "Renesas",
+          "source_url": "https://www.renesas.com/en/about/newsroom/impact-march-11-tohoku-district-pacific-offshore-earthquake-renesas-electronics-operations-and-its",
+          "source_section": "Customer letter and Naka assessment",
+          "document_version": "renesas-march-update/v1",
+          "kind": "company_reported",
+          "effective_on": "2011-03-11",
+          "document_date": "2011-03-28",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2011-03-30T00:00:00Z",
+          "availability_basis": "The web heading is March 28 and the letter is signed March 29. Admission uses the next UTC day after the later date.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "Renesas reported internal equipment damage and a plan for limited Naka operations from July. Five wafer fabs and three assembly and test sites had halted across the group.",
+          "claims": [
+            {
+              "target": "naka-first",
+              "category": "forecast",
+              "lower": "2011-07-01",
+              "upper": "2011-07-31",
+              "description": "Limited operations projected for July, without a line-specific commitment."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "1504e4d7b1cbeaabebf46c38930ba67194c9c4076c0aaf6b9e1b0b053e86f7db",
+          "case_id": "naka-2011"
+        },
+        {
+          "id": "renesas-april-update",
+          "title": "First dated 200 mm mass-production forecast",
+          "publisher": "Renesas",
+          "source_url": "https://www.renesas.com/en/about/newsroom/renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+          "source_section": "April 22 preliminary schedule",
+          "document_version": "renesas-april-update/v1",
+          "kind": "company_reported",
+          "effective_on": "2011-04-22",
+          "document_date": "2011-04-22",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2011-04-23T00:00:00Z",
+          "availability_basis": "Conservative next UTC day after the dated release.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "Renesas forecast June 15 wafer input on the 200 mm line and April 23 test production. It reported alternative production at group sites and work to shift production to outside foundries.",
+          "claims": [
+            {
+              "target": "naka-200",
+              "category": "forecast",
+              "lower": "2011-06-15",
+              "upper": "2011-06-15",
+              "description": "Preliminary 200 mm wafer-input target."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "0eb6973222a1865f9322d64d27d3ee594d756b1d360bfca507c111bfd7e4dbf0",
+          "case_id": "naka-2011"
+        },
+        {
+          "id": "renesas-may-update",
+          "title": "Revised June targets for both lines",
+          "publisher": "Renesas",
+          "source_url": "https://www.renesas.com/en/about/newsroom/update-2-renesas-electronics-announces-schedule-resumption-operation-naka-factory-0",
+          "source_section": "May 11 second preliminary schedule",
+          "document_version": "renesas-may-update/v1",
+          "kind": "company_reported",
+          "effective_on": "2011-05-11",
+          "document_date": "2011-05-11",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2011-05-12T00:00:00Z",
+          "availability_basis": "Conservative next UTC day after the dated release.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "Renesas reported test production at both lines and forecast mass production from June 1 on the 200 mm line and June 6 on the 300 mm line. Shipment capacity was a separate October target.",
+          "claims": [
+            {
+              "target": "naka-200",
+              "category": "forecast",
+              "lower": "2011-06-01",
+              "upper": "2011-06-01",
+              "description": "Revised 200 mm wafer-input target."
+            },
+            {
+              "target": "naka-300",
+              "category": "forecast",
+              "lower": "2011-06-06",
+              "upper": "2011-06-06",
+              "description": "300 mm wafer-input target."
+            },
+            {
+              "target": "naka-shipments",
+              "category": "forecast",
+              "lower": "2011-10-31",
+              "upper": "2011-10-31",
+              "description": "End-of-October shipment-capacity target including alternative production."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "9b5c6be26ba1d56311983cdc07507e116267ef5963ac6f14899e6e7235ebf23b",
+          "case_id": "naka-2011"
+        },
+        {
+          "id": "renesas-june-update",
+          "title": "Both Naka wafer lines resumed mass production",
+          "publisher": "Renesas",
+          "source_url": "https://www.renesas.com/en/about/newsroom/update-3-renesas-electronics-announces-resumption-wafer-lines-production-naka-factory-moves-schedule",
+          "source_section": "June 10 update, sections 1 and 2",
+          "document_version": "renesas-june-update/v1",
+          "kind": "company_reported",
+          "effective_on": "2011-06-01",
+          "document_date": "2011-06-10",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2011-06-11T00:00:00Z",
+          "availability_basis": "Conservative next UTC day after the dated release.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "Renesas reported actual mass-production restarts on June 1 and June 6. The same release moved its future shipment-capacity target to the end of September.",
+          "claims": [
+            {
+              "target": "naka-200",
+              "category": "outcome",
+              "lower": "2011-06-01",
+              "upper": "2011-06-01",
+              "description": "Company-reported first day back at mass production on the 200 mm line."
+            },
+            {
+              "target": "naka-300",
+              "category": "outcome",
+              "lower": "2011-06-06",
+              "upper": "2011-06-06",
+              "description": "Company-reported first day back at mass production on the 300 mm line."
+            },
+            {
+              "target": "naka-shipments",
+              "category": "forecast",
+              "lower": "2011-09-30",
+              "upper": "2011-09-30",
+              "description": "End-of-September shipment-capacity target. Actual fulfillment remains unknown."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "cc3a3c8cdc46042ea641e9fe6aee9a90255f82c4e1341bd3a4c5353b2145c10f",
+          "case_id": "naka-2011"
+        },
+        {
+          "id": "renesas-august-loss",
+          "title": "Group disaster special loss",
+          "publisher": "Renesas",
+          "source_url": "https://www.renesas.com/en/about/newsroom/notice-concerning-recording-special-loss-resulting-great-east-japan-earthquake-0",
+          "source_section": "Notice, section 1",
+          "document_version": "renesas-august-loss/v1",
+          "kind": "company_reported",
+          "effective_on": "2011-06-30",
+          "document_date": "2011-08-02",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2011-08-03T00:00:00Z",
+          "availability_basis": "Conservative next UTC day after the dated release.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "Renesas reported ¥11,857 million of group disaster loss for the quarter ended June 30, mainly fixed expenses during the shutdown. The group scope includes multiple facilities.",
+          "claims": [
+            {
+              "target": "renesas-disaster-loss-jpy",
+              "category": "outcome",
+              "lower": 11857000000,
+              "upper": 11857000000,
+              "description": "Group-level reporting-period figure, not a Naka-only expense."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "f5264b8bb987ea063ecc4c81d5a13e8d048156a8e407c6cb4e3aec339afb33ee",
+          "case_id": "naka-2011"
+        },
+        {
+          "id": "renesas-annual-undated",
+          "title": "Annual report retrospective on earthquake recovery",
+          "publisher": "Renesas",
+          "source_url": "https://www.renesas.com/en/document/rep/annual-report-2011#page=4",
+          "source_section": "President's message",
+          "document_version": "renesas-annual-undated/v1",
+          "kind": "company_reported",
+          "effective_on": null,
+          "document_date": null,
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": null,
+          "availability_basis": "Exact publication date not established; excluded from replay and scoring.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "The annual report describes recovery to pre-earthquake output during September. This output measure is not the earlier shipment-capacity target.",
+          "claims": [],
+          "synthetic": false,
+          "content_digest": "85e81d9990fc0c73e4a2630abfdf29043e84d7b0413bd932fa4660d17a2c7984",
+          "case_id": "naka-2011"
+        },
+        {
+          "id": "usgs-tohoku-reviewed",
+          "title": "Reviewed Tohoku origin and magnitude",
+          "publisher": "USGS",
+          "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/official20110311054624120_30",
+          "source_section": "Reviewed origin and official moment magnitude",
+          "document_version": "usgs-tohoku-reviewed/v1",
+          "kind": "observed",
+          "effective_on": "2011-03-11",
+          "document_date": "2016-11-07",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2016-11-08T00:00:00Z",
+          "availability_basis": "The magnitude version was dated November 7, 2016. Earlier timeline points cannot use it.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "The current reviewed USGS record locates the March 11 event offshore of northeastern Honshu. The official 9.1 magnitude was updated in 2016.",
+          "claims": [],
+          "synthetic": false,
+          "content_digest": "57906e07516cb7bdfa3adc38dd015bc66ee42e21ddf3cdf5b83a8a43970c844a",
+          "case_id": "naka-2011"
+        }
+      ]
+    },
+    {
+      "id": "hualien-2024",
+      "title": "TSMC tool recovery",
+      "incident": "2024 Hualien earthquake",
+      "incident_local_date": "2024-04-03",
+      "region": "Taiwan",
+      "limits": [
+        "The company disclosed fab tool recovery, wafer scrap and financial reporting. Facility-specific production throughput and customer shipments are not established by these records.",
+        "The Taiwan exercise uses fictional entities and financial assumptions. Public outcomes do not validate the exercise's purchase recommendation."
+      ],
+      "targets": [
+        {
+          "id": "tsmc-fab-tools",
+          "label": "Full recovery of TSMC fab tools",
+          "unit": "local_calendar_date",
+          "scored": true
+        },
+        {
+          "id": "tsmc-disaster-loss-twd",
+          "label": "TSMC recognized earthquake loss net of insurance, Q2 2024",
+          "unit": "TWD",
+          "scored": true
+        }
+      ],
+      "records": [
+        {
+          "id": "usgs-hualien-feature",
+          "title": "USGS regional earthquake report",
+          "publisher": "USGS",
+          "source_url": "https://www.usgs.gov/news/featured-story/strong-quake-and-aftershocks-rattle-eastern-taiwan",
+          "source_section": "April 3 event summary",
+          "document_version": "usgs-hualien-feature/v1",
+          "kind": "observed",
+          "effective_on": "2024-04-03",
+          "document_date": "2024-04-03",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2024-04-04T00:00:00Z",
+          "availability_basis": "Conservative next UTC day after the dated release.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "USGS reported a magnitude 7.4 mainshock near Hualien. This geographic record contains no TSMC operating status.",
+          "claims": [],
+          "synthetic": false,
+          "content_digest": "9ef0225f77aa16ecb3271ba55b106cb2ec05267c3a7e65e6bccce30ac1a54e5b",
+          "case_id": "hualien-2024"
+        },
+        {
+          "id": "tsmc-april-call",
+          "title": "TSMC disclosed fab tool recovery",
+          "publisher": "TSMC",
+          "source_url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2024-04/34ff75e23e53246302ce3a8d90d0423c57c6b120/TSMC%201Q24%20Transcript.pdf#page=5",
+          "source_section": "April 18 earnings call, PDF p. 5",
+          "document_version": "tsmc-april-call/v1",
+          "kind": "company_reported",
+          "effective_on": "2024-04-03",
+          "document_date": "2024-04-18",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2024-04-19T00:00:00Z",
+          "availability_basis": "Public earnings call took place April 18 at 06:00 UTC. Transcript publication time is unknown. Admission is the next UTC day after the public call.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "TSMC reported more than 70% fab tool recovery within ten hours and full tool recovery by the end of the third day. It reported scrap across some wafers in process.",
+          "claims": [
+            {
+              "target": "tsmc-fab-tools",
+              "category": "outcome",
+              "lower": "2024-04-03",
+              "upper": "2024-04-06",
+              "description": "Company-reported upper bound of three days. Exact restoration time and shipment status were not supplied."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "e8b8f022a48596121e7dce08162947e6f0cbbfa88803b6aea8ca1aeafdd727c2",
+          "case_id": "hualien-2024"
+        },
+        {
+          "id": "tsmc-april-estimate",
+          "title": "TSMC preliminary estimate of earthquake loss",
+          "publisher": "TSMC via SEC EDGAR",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/R41.htm",
+          "source_section": "2023 Form 20-F, subsequent-event note; accession 0001193125-24-099840",
+          "document_version": "tsmc-april-estimate/v1",
+          "kind": "company_reported",
+          "effective_on": "2024-04-18",
+          "document_date": "2024-04-18",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2024-04-19T00:00:00Z",
+          "availability_basis": "Conservative next UTC day after the dated release.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "TSMC estimated earthquake losses of about NT$3 billion net of insurance and expected to recognize them in the second quarter of 2024.",
+          "claims": [
+            {
+              "target": "tsmc-disaster-loss-twd",
+              "category": "forecast",
+              "lower": 3000000000,
+              "upper": 3000000000,
+              "description": "Approximate company estimate, net of insurance and scoped to Q2 recognition."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "fc53cf35f0a841e66a1c2730880da3452e1d1237d674baac697a0a5cbd300bda",
+          "case_id": "hualien-2024"
+        },
+        {
+          "id": "usgs-hualien-reviewed",
+          "title": "Reviewed Hualien hypocenter",
+          "publisher": "USGS",
+          "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9g4/origin/detail",
+          "source_section": "USGS preferred origin, version updated June 12",
+          "document_version": "usgs-hualien-reviewed/v1",
+          "kind": "observed",
+          "effective_on": "2024-04-03",
+          "document_date": "2024-06-12",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2024-06-13T00:00:00Z",
+          "availability_basis": "The preferred origin product displays a June 12 update; this version is withheld from earlier checkpoints.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "The versioned USGS origin places the earthquake near 23.836°N and 121.598°E at 23:58:12 UTC on April 2, corresponding to April 3 in Taiwan.",
+          "claims": [],
+          "synthetic": false,
+          "content_digest": "10a65193e177295d6fe4db6ce363743b73fcc593501894cd40b2c1cb60d534f3",
+          "case_id": "hualien-2024"
+        },
+        {
+          "id": "tsmc-august-loss",
+          "title": "TSMC filed Q2 recognized loss",
+          "publisher": "TSMC via SEC EDGAR",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000094/tsmc2024q2consolidatdfinan.htm",
+          "source_section": "6-K exhibit 99.1, note 34; accession 0001046179-24-000094",
+          "document_version": "tsmc-august-loss/v1",
+          "kind": "company_reported",
+          "effective_on": "2024-06-30",
+          "document_date": "2024-08-14",
+          "published_at": null,
+          "ingested_at": null,
+          "replay_available_at": "2024-08-15T00:00:00Z",
+          "availability_basis": "SEC filing date August 14, 2024. The historical replay admits it on the next UTC day.",
+          "rights": "Factual paraphrase with source link. Original publisher retains rights to the document.",
+          "summary": "The Q2 consolidated statements report approximately NT$3 billion of recognized earthquake loss net of insurance, largely affecting inventory, plant facilities and equipment.",
+          "claims": [
+            {
+              "target": "tsmc-disaster-loss-twd",
+              "category": "outcome",
+              "lower": 3000000000,
+              "upper": 3000000000,
+              "description": "Approximate consolidated recognized Q2 loss, net of insurance."
+            }
+          ],
+          "synthetic": false,
+          "content_digest": "925ed0082e8aec50994db6f10e054107a70fe77f76f2e2ff357d975261324793",
+          "case_id": "hualien-2024"
+        }
+      ]
+    }
+  ]
+}

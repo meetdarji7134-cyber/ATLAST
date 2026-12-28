@@ -1,0 +1,78 @@
+{
+  "format": "atlas.finance.network.v1",
+  "currency": "USD",
+  "quantity_unit": "lot",
+  "budget_cents": 25000,
+  "capacity_lots": 8,
+  "minimum_lots": 0,
+  "carry_cents_per_lot_day": 5,
+  "carry_days": 2,
+  "lanes": [
+    {
+      "id": "east-alpha",
+      "facility_id": "east-fab",
+      "product_id": "alpha-chip",
+      "stock_lots": 1,
+      "commitments": [
+        {"id": "alpha-commitment", "daily_lots": 4, "contribution_cents": 500, "revenue_cents": 800}
+      ]
+    },
+    {
+      "id": "west-beta",
+      "facility_id": "west-fab",
+      "product_id": "beta-chip",
+      "stock_lots": 1,
+      "commitments": [
+        {"id": "beta-commitment", "daily_lots": 3, "contribution_cents": 300, "revenue_cents": 700}
+      ]
+    }
+  ],
+  "suppliers": [
+    {"id": "north", "capacity_lots": 5, "setup_cents": 100},
+    {"id": "south", "capacity_lots": 5, "setup_cents": 90}
+  ],
+  "quotes": [
+    {"id": "north-east", "supplier_id": "north", "lane_id": "east-alpha", "qualified": true, "capacity_lots": 5,
+      "release_lots": 1, "acquisition_cents": 250, "premium_cents": 15, "freight_cents": 5},
+    {"id": "north-west", "supplier_id": "north", "lane_id": "west-beta", "qualified": true, "capacity_lots": 5,
+      "release_lots": 1, "acquisition_cents": 250, "premium_cents": 15, "freight_cents": 5},
+    {"id": "south-east", "supplier_id": "south", "lane_id": "east-alpha", "qualified": true, "capacity_lots": 4,
+      "release_lots": 2, "acquisition_cents": 290, "premium_cents": 25, "freight_cents": 10},
+    {"id": "south-west", "supplier_id": "south", "lane_id": "west-beta", "qualified": true, "capacity_lots": 5,
+      "release_lots": 1, "acquisition_cents": 290, "premium_cents": 25, "freight_cents": 10}
+  ],
+  "scenarios": [
+    {
+      "id": "steady",
+      "weight_bps": 5000,
+      "lanes": [
+        {"lane_id": "east-alpha", "days": 2, "recovery_day": 8, "recovery_bps": 0,
+          "demand_steps": [{"day": 0, "demand_bps": 10000}]},
+        {"lane_id": "west-beta", "days": 2, "recovery_day": 8, "recovery_bps": 0,
+          "demand_steps": [{"day": 0, "demand_bps": 10000}]}
+      ],
+      "arrivals": [
+        {"quote_id": "north-east", "day": 0, "fill_bps": 10000},
+        {"quote_id": "north-west", "day": 0, "fill_bps": 10000},
+        {"quote_id": "south-east", "day": 1, "fill_bps": 10000},
+        {"quote_id": "south-west", "day": 1, "fill_bps": 10000}
+      ]
+    },
+    {
+      "id": "shared-delay",
+      "weight_bps": 5000,
+      "lanes": [
+        {"lane_id": "east-alpha", "days": 3, "recovery_day": 2, "recovery_bps": 5000,
+          "demand_steps": [{"day": 0, "demand_bps": 10000}, {"day": 1, "demand_bps": 12500}]},
+        {"lane_id": "west-beta", "days": 3, "recovery_day": 2, "recovery_bps": 5000,
+          "demand_steps": [{"day": 0, "demand_bps": 10000}]}
+      ],
+      "arrivals": [
+        {"quote_id": "north-east", "day": 4, "fill_bps": 5000},
+        {"quote_id": "north-west", "day": 4, "fill_bps": 5000},
+        {"quote_id": "south-east", "day": 1, "fill_bps": 10000},
+        {"quote_id": "south-west", "day": 1, "fill_bps": 10000}
+      ]
+    }
+  ]
+}
