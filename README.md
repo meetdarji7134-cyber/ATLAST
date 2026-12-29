@@ -1,10 +1,12 @@
 # ATLAST | Global Intelligence & Decision Platform
 
-**What’s happening around the world, what changed in the last 24 hours, and which sources support it?**
+**ATLAST combines global news, interactive maps and local AI analysis in a single research workspace.** Choose a country, see what changed in the last 24 hours, and trace an assessment back to the headlines behind it.
 
-ATLAST brings public news, country briefings, maps and transport observations into one workspace. Pick a place, compare reporting across publishers, and follow the evidence behind a headline. Use Scenario Lab to test how different assumptions change a decision.
+**Ask ATLAST** uses Qwen3 4B through Ollama on your computer. Five specialist passes examine the same evidence from different angles. Python checks citation IDs and runs scenario calculations. You can inspect the original sources and use the rest of the application with the model switched off.
 
-I built ATLAST because I wanted to answer a question that a list of headlines leaves open. **Are more publishers covering a story, or is one outlet publishing more often?**
+I built ATLAST around a question I kept coming back to. When coverage of a story suddenly doubles, are more publishers reporting it, or is one outlet publishing more often? The feed shows both volume and publisher share. The local model helps explore possible implications and gaps in the evidence.
+
+[Run locally](#run-locally) · [Local AI setup and evaluation](#local-intelligence) · [Validation tracker](https://github.com/meetdarji7134-cyber/ATLAST/issues/1)
 
 ## Investigate a country in a minute
 
@@ -14,7 +16,11 @@ I built ATLAST because I wanted to answer a question that a list of headlines le
 4. **Add geographic context.** Explore a region, switch to satellite imagery or check available aircraft and vessel observations. Proximity alone cannot establish a connection to a headline.
 5. **Track what changes.** Set a baseline in the news desk. After the next refresh, use **Since review** to inspect newly collected reports.
 
-## 6.0 · Ask ATLAST with local Qwen
+## Local intelligence
+
+**6.0 validation status.** Qwen3 4B completed an on-device run on Apple Silicon in 9.5 seconds using two fictional headlines. This is one observation, not a speed benchmark. The model distinguished cargo from passenger services but questioned an explicitly stated duration. Only Economics and Verification remained after review, so the Research acceptance check failed. Broader answer quality remains under evaluation.
+
+### Setup
 
 Run the app with Python as described below. For optional model analysis, install and start [Ollama](https://ollama.com/download) on the same machine. From the repository directory, run
 

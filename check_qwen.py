@@ -4,6 +4,14 @@ from datetime import datetime, timezone
 from time import monotonic
 from intelligence import run
 
+def check_review(result):
+    if result["status"] != "reviewed":
+        raise SystemExit(f"Analysis status: {result['status']}. No reviewed result. Check the output above.")
+    if "Research" not in result["findings"]:
+        kept = ", ".join(result["findings"]) or "none"
+        raise SystemExit(f"Model responded. Research did not pass review. Retained roles: {kept}.")
+
+
 if __name__ == "__main__":
     start = monotonic()
     titles = ["Fictional North Bay port operator announces a two-day cargo pause",
@@ -14,6 +22,5 @@ if __name__ == "__main__":
                  [r["url"] for r in rows], rows)
     print(json.dumps(result, indent=2))
     print(f"Elapsed {monotonic()-start:.1f}s")
-    if result["status"] != "reviewed" or "Research" not in result["findings"]:
-        raise SystemExit("No reviewed research returned. Check Ollama, model availability and output.")
+    check_review(result)
     print("Inspect the answer manually. Cargo and passenger services have different status.")

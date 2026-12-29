@@ -91,3 +91,13 @@ class LocalEndpoint(unittest.TestCase):
         data=json.loads(self.request("/api/intelligence",form=fields)[0])
         self.assertEqual(data["status"],"reviewed")
         self.assertEqual(generate.call_count,5)
+
+
+class SmokeDiagnostic(unittest.TestCase):
+    def test_partial_review_is_not_reported_as_an_outage(self):
+        from check_qwen import check_review
+        with self.assertRaisesRegex(SystemExit, "Model responded.*Economics, Verification"):
+            check_review({"status":"reviewed", "findings":{"Economics":{}, "Verification":{}}})
+        with self.assertRaisesRegex(SystemExit, "unavailable"):
+            check_review({"status":"unavailable"})
+        check_review({"status":"reviewed", "findings":{"Research":{}, "Verification":{}}})
