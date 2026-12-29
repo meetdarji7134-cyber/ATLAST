@@ -14,7 +14,36 @@ I built ATLAST because I wanted to answer a question that a list of headlines le
 4. **Add geographic context.** Explore a region, switch to satellite imagery or check available aircraft and vessel observations. Proximity alone cannot establish a connection to a headline.
 5. **Track what changes.** Set a baseline in the news desk. After the next refresh, use **Since review** to inspect newly collected reports.
 
-## 5.2 · Intelligence feed
+## 6.0 · Ask ATLAST with local Qwen
+
+Run the app with Python as described below. For optional model analysis, install and start [Ollama](https://ollama.com/download) on the same machine. From the repository directory, run
+
+```sh
+ollama pull qwen3:4b
+python3 check_qwen.py
+```
+
+The second command uses two fictional headlines to exercise the local model. Check whether the brief distinguishes the interrupted cargo service from the passenger service. A successful response alone cannot establish accuracy.
+
+1. Open **Ask ATLAST → Public reports**. Ask “What is happening in Portugal in the last 48 hours?” or investigate a headline from the feed.
+2. Review the search results. Choose **Analyze with Qwen** when there are matches. Allow time for five sequential calls.
+3. Review the evidence links next to each finding. A missing role means the model did not supply an accepted, cited draft.
+
+| Pass | Responsibility |
+| --- | --- |
+| Research | Identify a reported development and time limitations. |
+| Geopolitics | Explain actors and reported policy actions. |
+| Economics | Identify possible business effects and assumptions. |
+| Scenario | Outline a conditional outcome and an indicator that could challenge it. |
+| Verification | Compare drafts with the headlines and flag gaps or conflicting accounts. |
+
+The five roles share one model. The final pass is a self-review, not independent corroboration. Python checks the returned citation IDs against up to six recent cached headlines. It cannot prove that the text follows from those headlines. Full articles, map traffic and live prices are outside this prompt. The model cannot operate tools, change records or approve decisions.
+
+Queries and headline excerpts go to the local Ollama service on 127.0.0.1 port 11434 only when you select model analysis. Loading public reports still contacts external data providers. Ordinary search and scenario calculations run without Ollama. Model weights are downloaded separately. The automated suite uses test doubles for generation.
+
+[Project board](https://github.com/users/meetdarji7134-cyber/projects/1) (access may be restricted) · [On-device validation](https://github.com/meetdarji7134-cyber/ATLAST/issues/1)
+
+## Intelligence feed
 
 Open **Intelligence feed** in the Python app. Search a country, publisher or topic. The analysis follows that filter. Use **Refresh reports** if the cache is empty.
 
@@ -24,7 +53,7 @@ Open **Intelligence feed** in the Python app. Search a country, publisher or top
 - **Economic coverage** groups headlines by trade, currencies, commodities and transport keywords. Check EUR/USD requests the ECB reference series through a rate-limited cache. Compare the last two published observations and check the dates and cache status. No live commodity quote feed is included.
 - **Stress test a shipment cost** applies two user-entered percentage changes in sequence. A $10,000 shipment with a 5% exchange-rate increase followed by a 10% logistics increase costs $11,550 under those assumptions. This sensitivity calculation makes no forecast. It works without a feed.
 
-The standalone 5.1 HTML file is a map preview only. For 5.2 use the Python app. [Open the local feed after startup](http://127.0.0.1:8811/workbench?view=feed).
+The standalone 5.1 HTML file is a map preview only. For 6.0 use the Python app. [Open the local feed after startup](http://127.0.0.1:8811/workbench?view=feed).
 
 ## Reading the analytics
 

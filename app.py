@@ -509,6 +509,14 @@ class Handler(BaseHTTPRequestHandler):
                 from providers5 import request
                 fields,_=self.read_mutation(path.path,{"hex","call","area"})
                 return self.json(request(path.path,fields))
+            if path.path == "/api/intelligence" and not path.query:
+                from intelligence import run
+                fields, _ = self.read_mutation(path.path, {"question", "links"})
+                try:
+                    links = json.loads(fields.get("links", "[]"))
+                except (ValueError, RecursionError):
+                    links = None
+                return self.json(run(fields.get("question"), links, self.server.news.reports()["rows"]))
             if path.path == "/api/brief" and not path.query:
                 from brief35 import reports
                 fields,_=self.read_mutation(path.path, {"code"})

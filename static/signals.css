@@ -67,3 +67,11 @@
 .desk52 summary:hover,.desk52 output{color:var(--selected)}
 .cost52{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px;margin:12px 0}
 .cost52 input{display:block;width:100%;margin-top:4px}
+
+.local6{border-block:1px solid var(--border);margin:20px 0;padding:16px 0;overflow-wrap:anywhere}
+.local6 header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.local6 h3{margin:0}
+.local6 summary{cursor:pointer}
+.finding6{border-left:2px solid var(--selected);padding:2px 14px;margin:18px 0}
+.finding6 strong{letter-spacing:.08em;font-size:11px;text-transform:uppercase;color:var(--selected)}
+.finding6 a{font-size:12px}

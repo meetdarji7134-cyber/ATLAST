@@ -197,7 +197,9 @@ export function newsAnswer(query,items,focus="",now=Date.now()){
   const normalize=v=>String(v||"").toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replace(/[^\p{L}\p{N}]+/gu," ").trim();
   const skip=new Set("what whats s is in to at of by it do did does there the happening happened here today now how are was about news updates latest recent report reports tell me give show going on country from for any with this has have around current situation summarize brief top public headlines over last hours changed major world global".split(" "));
   const words=[...new Set(normalize(query).split(" ").filter(k=>k.length>1&&!skip.has(k)))];
-  const window=/today|24\s*h/i.test(query)?24:168;
+  const duration=query.match(/\b(\d{1,3})\s*(?:h|hrs?|hours?)\b/i);
+  const window=duration?Math.max(1,Math.min(168,Number(duration[1]))):/today/i.test(query)?24:168;
+  if(duration)words.splice(0,words.length,...words.filter(w=>!duration[0].toLowerCase().includes(w)));
   const seen=new Set();
   const rows=items.map(r=>{
     const text=" "+normalize([r.title,r.country,r.topic].join(" "))+" ";
@@ -613,6 +615,29 @@ export function settingsView(state) {
       <a class="action" href="/world">Classic workspace</a><a class="action" href="/story">Guided story</a></div></div>`;
 }
 
+export function intelligenceView(result){
+  if(!result?.citations?.length)return "";
+  const data=result.localBrief;
+  const labels={
+    busy:"Another local analysis is running. Try again when it finishes.",
+    empty:"These reports are no longer in the seven-day cache. Refresh and ask again.",
+    abstained:"The review could not establish valid references. No analysis was published.",
+    unavailable:"Check that Ollama is running and qwen3:4b is installed. The model may also have returned an incomplete response.",
+    invalid:"Use a shorter question or refresh your sources.",
+    running:"Reviewing up to six headlines on this device. Five passes can take several minutes."
+  };
+  return `<section class="local6"><header><h3>Local intelligence</h3>
+    ${data?.status==="running"?pill("stale","Analyzing"):action("action","run-local",data?"Retry analysis":"Analyze with Qwen","ask")}</header>
+    <p class="muted">Optional · Qwen3 4B via Ollama · Research, geopolitics, economics, scenario and review</p>
+    ${data?.status==="reviewed"?`<p>Model interpretations of headlines only. The same model reviewed its drafts. Check original sources before relying on them.</p>
+    ${Object.entries(data.findings).map(([role,item])=>`<div class="finding6"><strong>${esc(role)}</strong><p>${esc(item.text)}</p>
+    ${item.refs.map(i=>sourceLink(data.sources[i-1].url,"["+i+"] "+data.sources[i-1].publisher)).join(" · ")}</div>`).join("")}
+    <details><summary>Evidence used · ${data.sources.length}</summary><ol>${data.sources.map(s=>`<li>${sourceLink(s.url,s.title)} · ${time(s.date)}</li>`).join("")}</ol></details>`:
+    `<p role="status">${esc(labels[data?.status]||"Send this question and cached headlines to your local model. Original search results stay below.")}</p>
+    <details><summary>Local setup</summary><p>Start Ollama and run <code>ollama pull qwen3:4b</code> in Terminal. The model runs on this computer.</p></details>`}
+    </section>`;
+}
+
 export function analystView(state) {
   const result = state.answer;
   const event = state.snapshot?.events.find(row => row.id === state.event);
@@ -657,6 +682,7 @@ export function analystView(state) {
      ${result ? `<section class="view-section answer"><header><h2>Assessment</h2>${pill(result.status,
        result.status === "abstained" ? "Needs evidence or clarification" : pretty(result.status))}</header>
        <p>${esc(result.answer || claims[0]?.text || "No supported response.")}</p>
+       ${state.askNews?intelligenceView(result):""}
        ${claimList ? `<h3>Analysis and uncertainty</h3><ul>${claimList}</ul>` : ""}
        ${Array.isArray(assumptions) && assumptions.length ? `<h3>Assumptions</h3><ul>${assumptions.map(text => `<li>${esc(text)}</li>`).join("")}</ul>` : ""}
        ${calculated?.result?.model_version ? `<p class="muted">Model <code>${esc(calculated.result.model_version)}</code></p>` : ""}

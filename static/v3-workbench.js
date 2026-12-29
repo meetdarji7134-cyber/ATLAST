@@ -740,6 +740,25 @@ $("changes").onclick=event=>{
   }
 };
 const workspaceActions = {
+  async "run-local"(){
+    const answer=state.answer;
+    if(!state.askNews||!answer?.citations?.length||answer.localBrief?.status==="running")return;
+    const question=state.question.slice(0,420);
+    const links=answer.citations.slice(0,6).map(r=>r.url).filter(Boolean);
+    const body=new URLSearchParams({csrf,question,links:JSON.stringify(links)});
+    while(body.toString().length>8192&&links.length){
+      links.pop();
+      body.set("links",JSON.stringify(links));
+    }
+    answer.localBrief={status:"running"};
+    renderContent();
+    try{
+      const response=await fetch("/api/intelligence",{method:"POST",body});
+      if(!response.ok)throw Error();
+      answer.localBrief=await response.json();
+    }catch{answer.localBrief={status:"unavailable"}}
+    if(state.answer===answer&&state.view==="investigate"&&state.askNews)renderContent();
+  },
   async "load-fx"(){
     if(state.fx?.loading)return;
     const update=fx=>{
