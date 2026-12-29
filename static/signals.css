@@ -57,3 +57,13 @@
 .coverage-bars span{flex:1;text-align:center;min-width:0;font-size:12px}
 .coverage-bars progress{display:block;width:100%;height:8px;accent-color:#68bcb6}
 .topic-share{display:flex;justify-content:space-between;gap:10px;margin-top:6px}
+
+.desk52{border-bottom:1px solid var(--border);padding-bottom:14px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.desk52 h3{margin:20px 0 8px;font-size:17px}
+.desk52 small{font-size:12px;font-weight:400;color:var(--muted)}
+.desk52 li{padding:5px 0}
+.desk52 li small{display:block}
+.desk52 details{border-top:1px solid var(--border);margin-top:8px;padding:8px 0 2px;font-size:14px}
+.desk52 summary:hover,.desk52 output{color:var(--selected)}
+.cost52{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px;margin:12px 0}
+.cost52 input{display:block;width:100%;margin-top:4px}

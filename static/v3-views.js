@@ -246,6 +246,107 @@ function coverageView(rows,now){
   </section>`;
 }
 
+const deskThemes = [
+  ["Trade",/\b(tariffs?|trade|exports?|imports?|sanctions?|customs)\b/i],
+  ["Currencies",/\b(forex|currenc\w+|dollars?|euro|yen|rupee|exchange rates?|yuan|USD|EUR|GBP)\b/i],
+  ["Commodities",/\b(crude|oil|brent|wheat|corn|gold|copper|natural gas|LNG)\b/i],
+  ["Transport",/\b(ports?|shipping|airlines?|flights?|airports?|freight|cargo|rail|vessels?|canal)\b/i]
+];
+const stopWords=new Set("from this that with after over have will about into says said amid world news latest more live what updates report reports could under today during".split(" "));
+const terms=text=>new Set((text.toLowerCase().match(/[\p{L}\p{N}]{3,}/gu)||[]).filter(w=>!stopWords.has(w)));
+const publisher=r=>(r.source||"").trim().toLowerCase();
+
+export function deskAnalysis(rows,now=Date.now()){
+  const day=86400000, freq=new Map(), seen=new Set(), bins=Array(7).fill(0);
+  const documents=[];
+  for(const row of rows){
+    const age=now-Date.parse(row.seen_at);
+    if(!(age>=0&&age<7*day)||!row.title)continue;
+    const key=row.url||row.title;
+    if(seen.has(key))continue;
+    seen.add(key);
+    const words=terms(row.title);
+    for(const w of words)freq.set(w,(freq.get(w)||0)+1);
+    bins[Math.floor(age/day)]++;
+    documents.push({row,words,age});
+  }
+  const mean=bins.slice(1).reduce((a,b)=>a+b,0)/6;
+  const sufficient=bins.slice(1).filter(Boolean).length>=4;
+  const spike=sufficient && bins[0]>=Math.max(5,2*mean,mean+2*Math.sqrt(mean));
+  // Rank today's headlines by shared vocabulary and recency. Preserve the original wording.
+  const recent=documents.filter(d=>d.age<day);
+  for(const d of recent){
+    let score=0;
+    for(const w of d.words){
+      const count=freq.get(w);
+      score+=(count-1)*Math.log((documents.length+1)/count);
+    }
+    d.score=score/Math.sqrt(d.words.size||1)+1-d.age/day;
+  }
+  recent.sort((a,b)=>b.score-a.score);
+  const brief=[], pairs=[], used=new Set();
+  for(const a of recent){
+    if(used.has(a)||!a.words.size)continue;
+    brief.push(a.row);
+    let best=null, high=0;
+    for(const b of documents){
+      if(b===a||used.has(b))continue;
+      const common=[...a.words].filter(w=>b.words.has(w));
+      const similarity=common.length/(a.words.size+b.words.size-common.length);
+      if(similarity>=.45&&common.length>=3){
+        used.add(b);
+        const names=[publisher(a.row),publisher(b.row)];
+        if(names.every(s=>s&&!["unknown","unspecified"].includes(s))&&names[0]!==names[1]&&similarity>high){
+          high=similarity;
+          best={first:a.row,second:b.row,common};
+        }
+      }
+    }
+    if(best)pairs.push(best);
+    if(brief.length===3)break;
+  }
+  const themes=deskThemes.map(([name,pattern])=>({
+    name,rows:documents.filter(d=>pattern.test(d.row.title)).map(d=>d.row)
+  }));
+  return {brief,pairs,themes,mean,spike,sufficient,today:bins[0]};
+}
+
+export function costImpact(base,fx,freight){
+  if(![base,fx,freight].every(Number.isFinite)||base<0||base>1e12||Math.abs(fx)>100||Math.abs(freight)>100)return null;
+  const total=base*(1+fx/100)*(1+freight/100);
+  return {total,change:total-base};
+}
+
+export function fxView(fx){
+  if(!fx?.rates?.length)return esc(fx?.message||"Load the ECB reference rate to compare the last two fixings.");
+  const [first,previous]=fx.rates;
+  const change=previous&&Number.isFinite(fx.change_pct)?fx.change_pct.toFixed(2)+"% vs "+esc(previous.period):"No prior fixing";
+  return `${sourceLink(first.source_url,"ECB")} · ${esc(first.period)} · ${esc(first.value)} USD per EUR · ${change} · ${esc(fx.state)}`;
+}
+
+function deskView(rows,now,fx){
+  const d=deskAnalysis(rows,now);
+  const cite=r=>`<li>${sourceLink(r.url,r.title)||esc(r.title)} <small>${esc(r.source)} · ${time(r.seen_at)}</small></li>`;
+  const path=d.sufficient?(d.spike?"Unusual reporting volume":"Within alert threshold"):"Limited history";
+  return `<section class="desk52" aria-label="Daily intelligence">
+    <h3>Daily brief <small>· Last 24 hours</small></h3>
+    <p><strong>${path}</strong> · ${d.today} distinct links today · ${d.mean.toFixed(1)} daily average over the prior six days</p>
+    <ol>${d.brief.map(cite).join("")}</ol>
+    <small>${d.brief.length?"Headlines ranked by shared terms and recency. Verify claims at the source.":"No recent headlines in this sample. Refresh or broaden the filter."}</small>
+    <details><summary>Compare publishers · ${d.pairs.length} possible matches</summary>
+    <p>Shared wording can come from a syndicated story. It does not confirm the claim.</p>
+    ${d.pairs.map(p=>`<strong>${esc(p.common.slice(0,5).join(" · "))}</strong><ul>${cite(p.first)+cite(p.second)}</ul>`).join("")||"No close matches across named publishers for these lead stories."}</details>
+    <h3>Economic coverage <small>· Seven days</small></h3>
+    <small>Overlapping headline keywords. Counts measure reporting, not prices or actual movements.</small>
+    ${d.themes.map(t=>`<details><summary>${t.name} · ${t.rows.length}</summary><ul>${t.rows.slice(0,5).map(cite).join("")}</ul>${t.rows.length?"Up to five recent links":"No matching reports"}</details>`).join("")}
+    <p>${action("action","load-fx","Check EUR/USD","activity")} <span id="desk-fx" role="status">${fxView(fx)}</span></p>
+    <details><summary>Stress test a shipment cost</summary>
+    <p>Illustrative inputs. The exchange rate change applies to the full cost, followed by a logistics surcharge on that adjusted amount.</p>
+    <div class="cost52">${["Base cost (USD)","FX change (%)","Logistics change (%)"].map((label,i)=>`<label>${label}<input data-cost type="number" step="any" min="${i?-100:0}" max="${i?100:1e12}" value="${[10000,5,10][i]}"></label>`).join("")}</div>
+    <output aria-live="polite">Modeled cost $11,550.00 · Change +$1,550.00</output></details>
+    </section>`;
+}
+
 function reportFeed(state){
   const now=Date.now();
   const reports=(state.reports||[]).filter(r=>Date.parse(r.seen_at)<=now&&Date.parse(r.seen_at)>now-7*86400000).filter(r=>[r.title,r.topic,r.country,r.source].join(" ").toLowerCase().includes(state.filter.trim().toLowerCase()));
@@ -257,6 +358,7 @@ function reportFeed(state){
     <p class="muted">Dates show publication or indexing time. Headlines may describe earlier events.</p>
     <div class="table-toolbar"><input type="search" data-filter="feed" aria-label="Filter public reports" placeholder="Search place, publisher or topic" value="${esc(state.filter)}"><span>${reports.length} matches</span></div>
     ${coverageView(reports,now)}
+    ${deskView(reports,now,state.fx)}
     ${reports.slice(0,state.limit||40).map(r=>`<article><small>${esc(r.topic)} · ${esc(r.source)} · ${time(r.seen_at)}</small>
       <h3>${sourceLink(r.url,r.title)||esc(r.title)}</h3><div class="actions">${pill("stale","Unverified")}${action("report",r.id,"Investigate","ask","small")}</div>
       <details><summary>Source details</summary><p>${esc(r.provider||"GDELT")} · Entered cache ${time(r.available_at)} · ${esc(r.country||"Location unspecified")}</p></details></article>`).join("")||empty(state.loadingReports?"Request in progress…":"No matching reports. Refresh or open the historical registry.")}

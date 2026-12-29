@@ -9,6 +9,14 @@ class Release(unittest.TestCase):
     setUp=base.WorkbenchIntegration.setUp
     request=base.WorkbenchIntegration.request
 
+    def test_fx(self):
+        with patch("location_sources.refresh",return_value={"state":"fallback","records":[{"value":1.1},{"value":1.0}]}) as feed:
+            self.request("/api/economic/fx",form={"csrf":"bad"},status=403)
+            feed.assert_not_called()
+            result=json.loads(self.request("/api/economic/fx",form={})[0])
+            self.assertAlmostEqual(result["change_pct"],10)
+            self.assertEqual(result["state"],"fallback")
+
     def test_route(self):
         result={"aircraft":{"mode_s":"ABC123","manufacturer":"Example","type":"A320"},
                 "flightroute":{"callsign_icao":"XYZ23","origin":{"iata_code":"PHX"},"destination":{"iata_code":"SEA"}}}

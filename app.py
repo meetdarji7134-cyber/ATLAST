@@ -520,6 +520,13 @@ class Handler(BaseHTTPRequestHandler):
             if path.path == "/api/traffic" and not path.query:
                 fields,_=self.read_mutation(path.path, {"kind","lat","lon"})
                 return self.json(self.server.traffic.sample(fields))
+            if path.path == "/api/economic/fx" and not path.query:
+                self.read_mutation(path.path, set())
+                from location_sources import refresh
+                result = refresh(self.server.source_directory, "eur-usd", force=True)
+                rows = result["records"]
+                change = (rows[0]["value"] / rows[1]["value"] - 1) * 100 if len(rows) >= 2 else None
+                return self.json(dict(state=result["state"], rates=rows, change_pct=change))
             if path.path == "/api/news/refresh" and not path.query:
                 self.read_mutation(path.path, set())
                 return self.json(self.server.news.reports(refresh=True))

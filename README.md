@@ -14,6 +14,18 @@ I built ATLAST because I wanted to answer a question that a list of headlines le
 4. **Add geographic context.** Explore a region, switch to satellite imagery or check available aircraft and vessel observations. Proximity alone cannot establish a connection to a headline.
 5. **Track what changes.** Set a baseline in the news desk. After the next refresh, use **Since review** to inspect newly collected reports.
 
+## 5.2 · Intelligence feed
+
+Open **Intelligence feed** in the Python app. Search a country, publisher or topic. The analysis follows that filter. Use **Refresh reports** if the cache is empty.
+
+- **Daily brief** selects up to three headlines from the last 24 hours. It ranks shared terms by frequency and rarity, adds a recency weight and suppresses similar titles. Links preserve the original words. This is extractive ranking without an external language model.
+- **Volume alert** compares distinct report URLs against the prior six daily windows. At least four prior windows must have data. An alert needs at least five reports, twice the mean and a count at least two square roots of the mean above that mean. This heuristic can reflect changes in collection coverage.
+- **Compare publishers** shows the closest matching headline from another named publisher for each lead when at least three terms overlap and the intersection covers at least 45% of the combined vocabulary. This measures similarity, not independent verification.
+- **Economic coverage** groups headlines by trade, currencies, commodities and transport keywords. Check EUR/USD requests the ECB reference series through a rate-limited cache. Compare the last two published observations and check the dates and cache status. No live commodity quote feed is included.
+- **Stress test a shipment cost** applies two user-entered percentage changes in sequence. A $10,000 shipment with a 5% exchange-rate increase followed by a 10% logistics increase costs $11,550 under those assumptions. This sensitivity calculation makes no forecast. It works without a feed.
+
+The standalone 5.1 HTML file is a map preview only. For 5.2 use the Python app. [Open the local feed after startup](http://127.0.0.1:8811/workbench?view=feed).
+
 ## Reading the analytics
 
 | Measure | How ATLAST calculates it |

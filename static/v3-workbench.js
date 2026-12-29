@@ -1,7 +1,7 @@
 import {countryIndex,boundaryState} from "./country.js";
 import {setupNews} from "./signals.js";
 import {
-  newsAnswer, deltaReport, deltaView, action, streetFrame, analystView, clock, day, decisionsView, domain, empty, entitiesView, esc, feedView, graphView,
+  fxView, costImpact, newsAnswer, deltaReport, deltaView, action, streetFrame, analystView, clock, day, decisionsView, domain, empty, entitiesView, esc, feedView, graphView,
   icon, inspector, locationsView, mapContext, options, regionLabels, routes, scenarioView, settingsView, sourceView, viewButton,
 } from "./v3-views.js";
 
@@ -740,6 +740,19 @@ $("changes").onclick=event=>{
   }
 };
 const workspaceActions = {
+  async "load-fx"(){
+    if(state.fx?.loading)return;
+    const update=fx=>{
+      state.fx=fx;
+      if($("desk-fx"))$("desk-fx").innerHTML=fxView(fx);
+    };
+    update({loading:true,message:"Checking ECB…"});
+    try{
+      const response=await fetch("/api/economic/fx",{method:"POST",body:new URLSearchParams({csrf})});
+      if(!response.ok)throw Error();
+      update({...await response.json(),message:"No ECB observations available."});
+    }catch{update({message:"Could not check the ECB rate. Try again later."})}
+  },
   "country-feed"(){
     state.replayFeed=false;
     state.filterCountry=state.reportCountry?.name;
@@ -823,6 +836,15 @@ document.addEventListener("click",event => {
 });
 document.addEventListener("input",event => {
   const input = event.target;
+  if(input.matches("[data-cost]")){
+    const box=input.closest("details");
+    const impact=costImpact(...Array.from(box.querySelectorAll("[data-cost]"),el=>el.valueAsNumber));
+    const usd=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"});
+    box.querySelector("output").textContent=impact
+      ? "Modeled cost "+usd.format(impact.total)+" · Change "+(impact.change>0?"+":"")+usd.format(impact.change)
+      : "Use a base from 0 to 1 trillion and percentages between −100 and 100.";
+    return;
+  }
   if (input.matches("[data-filter]")) {
     state.filter = input.value;
     renderContent({focusFilter:true});
