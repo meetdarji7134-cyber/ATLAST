@@ -27,8 +27,8 @@ The offline registry opens at 2025-04-20 12:00 UTC. It contains 71 entities and 
 Run these commands from the ATLAS project directory. The first command refreshes the source cache. The second reads the selected local cache and appends versioned World records without making a network request.
 
 ```sh
-python3 source_cache.py usgs --refresh --cache .atlas/case-data/sources
-python3 world_ingest.py usgs --db .atlas/case.sqlite3 --cache .atlas/case-data/sources
+python3 src/source_cache.py usgs --refresh --cache .atlas/case-data/sources
+python3 src/world_ingest.py usgs --db .atlas/case.sqlite3 --cache .atlas/case-data/sources
 ```
 
 The connector accepts USGS earthquakes, NASA EONET natural events, and NOAA/NWS weather advisories. Set the World replay cutoff to the snapshot's printed `received_at` or later to see the imported snapshot. Records first appear when the adapter received them. They retain upstream document version, observation or effective time, and selected provider-field digest separately. NOAA records retain the publication and expiry time and represent issued alerts. EONET and NOAA polygon boundaries stay in the source cache with their source references. The registry assigns points only when the provider supplied a point.

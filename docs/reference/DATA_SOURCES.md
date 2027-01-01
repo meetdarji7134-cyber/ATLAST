@@ -22,9 +22,9 @@ Published values are scoped aggregates, reported comparison definitions and fact
 ## Optional location provider refresh
 
 ```sh
-python3 -B location_sources.py lisbon --refresh
-python3 -B location_sources.py eur-usd --refresh
-python3 -B location_sources.py lisbon --cutoff '2025-04-20T12:00:00Z'
+python3 -B src/location_sources.py lisbon --refresh
+python3 -B src/location_sources.py eur-usd --refresh
+python3 -B src/location_sources.py lisbon --cutoff '2025-04-20T12:00:00Z'
 ```
 
 Set the workspace cutoff at or after an explicit receipt to review the new evidence. The default cache is `.atlas/case-data/sources`, shared with the World source monitor. The location module stores up to 48 changed snapshots and 48 attempts per scope, with retained history subject to those bounds. It measures freshness per cache, with a one-hour weather window and four-day ECB window to accommodate non-business days. Attempts are spaced independently per city and for ECB, honor `Retry-After`, and retry once for transient transport failures. No navigation or answer retrieval sends provider requests. Cache records use local acquisition time as the earliest replay availability. The date of a model forecast can be later than acquisition because it is labelled as a forecast. Current weather is a model grid estimate.
@@ -73,10 +73,10 @@ The published report date, event effective time, contributor product release, ac
 
 The app starts offline without a source adapter. A separate command can validate a selected provider file or make one request to a known HTTPS endpoint.
 
-    python3 sources.py usgs --live > usgs-normalized.json
-    python3 sources.py usgs --file your-usgs-geojson.json > usgs-normalized.json
-    python3 sources.py sec --file fixtures/geo/sec-tsmc-companyfacts-slice.json --as-of 2024-04-19T05:00:00Z > sec-normalized.json
-    python3 sources.py sec --live --cik 1046179 --contact "$ATLAS_SEC_CONTACT" > sec-normalized.json
+    python3 src/sources.py usgs --live > usgs-normalized.json
+    python3 src/sources.py usgs --file your-usgs-geojson.json > usgs-normalized.json
+    python3 src/sources.py sec --file fixtures/geo/sec-tsmc-companyfacts-slice.json --as-of 2024-04-19T05:00:00Z > sec-normalized.json
+    python3 src/sources.py sec --live --cik 1046179 --contact "$ATLAS_SEC_CONTACT" > sec-normalized.json
 
 Use an operator contact for live SEC access. The adapter sets a timeout and 16 MiB response bound, blocks redirects, validates source data, and reports healthy, stale, missing, partial, offline, invalid and rate-limited states independently. Missing or invalid coordinates are rejected. Zero coordinates remain valid. The public data from Companyfacts generally provides a filing date only. Without verified acceptance metadata, the adapter gates by the following UTC day at 05:00 to conservatively cover Eastern midnight. The scoped exercise uses verified April 18 acceptance and explicit exercise availability.
 
@@ -116,12 +116,12 @@ ATLAS uses a local 7,381-vertex sphere. The land data occupies 96,758 bytes on d
 
 The working app reads local health at `/sources` and `/api/sources`. Opening a page performs no upstream request. Use the refresh command to create per-provider state in the app's `.atlas/case-data/sources` directory. A custom database path `NAME.sqlite3` uses `NAME-data/sources` in the parent directory. Pass that path as `--cache` when refreshing. The supported upstream URLs are fixed in code. A separate offline mode verifies selected provider JSON without calling it current.
 
-    python3 source_cache.py --dashboard
-    python3 source_cache.py usgs --refresh
-    python3 source_cache.py eonet --refresh
-    python3 source_cache.py noaa --refresh
-    python3 source_cache.py sec --refresh --cik 1046179 --contact "$ATLAS_SEC_CONTACT"
-    python3 source_cache.py sec --cik 1046179 --file fixtures/geo/sec-tsmc-companyfacts-slice.json
+    python3 src/source_cache.py --dashboard
+    python3 src/source_cache.py usgs --refresh
+    python3 src/source_cache.py eonet --refresh
+    python3 src/source_cache.py noaa --refresh
+    python3 src/source_cache.py sec --refresh --cik 1046179 --contact "$ATLAS_SEC_CONTACT"
+    python3 src/source_cache.py sec --cik 1046179 --file fixtures/geo/sec-tsmc-companyfacts-slice.json
 
 | Provider | Selection and lifecycle | Interpretation |
 | --- | --- | --- |

@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 from playwright.sync_api import expect, sync_playwright
 
 from inventory import UPLOAD_SAMPLE
-from test_app import running_server
+from tests.test_app import running_server
 
 
 def run(target):

@@ -27,7 +27,7 @@ The April 22 Naka 200 mm target was **14 days later** than the subsequent compan
 TSMC's estimate and recognized loss matched at the rounded amount disclosed in the filings. The case excludes currency conversion and evaluates no dollar accuracy at the individual fab, order or shipment level. The fictional ATLAS costs have a different scope from both companies' reported losses.
 
 ```sh
-python3 -B historical.py --cutoff naka-april
-python3 -B historical.py --cutoff archive
-python3 -B -m unittest -v test_historical
+python3 -B src/historical.py --cutoff naka-april
+python3 -B src/historical.py --cutoff archive
+python3 -B -m unittest -v tests.test_historical
 ```

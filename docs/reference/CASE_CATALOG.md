@@ -17,9 +17,9 @@ The routing model compares total modeled costs subject to a cash budget. The out
 The app provides `/cases`, and the CLI lists the same built-in cases. A local package is bounded UTF-8 JSON using `atlas.case-package.v1`. Use a distinct case ID, ISO timestamps with time zones, stable entity and evidence IDs, one or more dated checkpoints, and evidence IDs on each relationship. Model inputs must follow the declared model's units. The shipped JSON packages provide complete examples. Locally installed evidence is labeled unverified from upload through replay. [Suez package](../../fixtures/public_cases/suez-2021.json) · [Panama package](../../fixtures/public_cases/panama-drought-2023.json)
 
 ```sh
-python3 case_catalog.py
-python3 case_catalog.py --case suez-2021 --cutoff closure
-python3 case_catalog.py --import-file /path/to/local-case.json
+python3 src/case_catalog.py
+python3 src/case_catalog.py --case suez-2021 --cutoff closure
+python3 src/case_catalog.py --import-file /path/to/local-case.json
 ```
 
 Use `--directory` to select an isolated case directory. The default path is `.atlas/case-data/cases`. The catalog supports the two-option routing comparison, the reference inventory model, and observation-only packages.

@@ -28,7 +28,7 @@ The registry’s synthetic case exercises may override these model defaults. Tes
 The models preserve their respective conservation rules for shelter places, vessel queues, energy, mass and passengers. They use transparent budget and capacity conventions. Real locations, operating decisions, emergency logistics, physical safety and realized financial impacts still require independent evidence and qualified human review. An imported exercise is not a factual claim about the public event displayed beside it.
 
 ```sh
-python3 -B -m unittest -v test_world_simulations
+python3 -B -m unittest -v tests.test_world_simulations
 ```
 
 This suite checks the registry contract, hand-derived cases, 60 generated flow-conservation and feasibility probes, outcome labels and unit safety, plus integration with all six bundled synthetic case inputs.

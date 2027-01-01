@@ -8,7 +8,7 @@ from urllib.parse import urlencode
 
 from playwright.sync_api import expect, sync_playwright
 
-from test_app import running_server
+from tests.test_app import running_server
 
 EVENT = "exercise-port-congestion"
 

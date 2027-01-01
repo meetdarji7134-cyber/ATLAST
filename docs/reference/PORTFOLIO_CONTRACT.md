@@ -3,8 +3,8 @@
 `atlas.portfolio.v1` defines a static, read-only JSON directory. The current release includes one export under `portfolio-data/`. To reproduce it or validate a copy:
 
 ```sh
-python3 -B portfolio_export.py --output /tmp/atlas-portfolio-data
-python3 -B portfolio_export.py --verify portfolio-data
+python3 -B -m scripts.portfolio_export --output /tmp/atlas-portfolio-data
+python3 -B -m scripts.portfolio_export --verify portfolio-data
 ```
 
 The exporter only reads the bundled fixtures and evaluator summary. It creates a fresh disposable SQLite database, builds the payloads, validates them, and atomically renames the completed directory into place. The destination must be new. Each payload is UTF-8 JSON with stable keys and a final newline. `manifest.json` records exact byte counts and SHA-256 digests for the nine named payloads.

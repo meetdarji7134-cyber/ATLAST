@@ -66,7 +66,7 @@ A resolved scenario preview includes `calculation.interpretation` with `model_id
 Run the local lexical evaluator, with or without the independent fixture.
 
 ```sh
-python3 -B evaluate_world_analyst.py --backend lexical \
+python3 -B -m scripts.evaluate_world_analyst --backend lexical \
   --input-challenge fixtures/eval_world_inputs_v3.json --output /tmp/atlas-v3-evaluation.json
 ```
 
@@ -75,7 +75,7 @@ The optional ranker experiment uses `requirements-ai-macos-arm64.lock` and the v
 The optional MLX experiment uses `requirements-mlx-experiment.lock` on the measured macOS/arm64 runtime. Supply a local directory downloaded at model revision `73e3e38d981303bc594367cd910ea6eb48349da8`. The benchmark verifies the pinned weight SHA-256 before loading.
 
 ```sh
-python3 -B evaluate_world_instruction.py --model-dir /path/to/pinned-qwen \
+python3 -B -m scripts.evaluate_world_instruction --model-dir /path/to/pinned-qwen \
   --input-challenge fixtures/eval_world_inputs_v3.json --output /tmp/atlas-v3-instruction.json
 ```
 

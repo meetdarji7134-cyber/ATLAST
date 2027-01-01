@@ -1,6 +1,6 @@
 # Working with ATLAST
 
-Run commands from the repository root. Start the server with `python3 app.py`. For utilities that import source modules, use `PYTHONPATH=src python3 scripts/<name>.py` on macOS or Linux. The original portfolio exporter runs separately with `PYTHONPATH=src python3 build_story.py`.
+Run commands from the repository root. Start the server with `python3 app.py`. For utilities that import source modules, use `python3 -m scripts.<name>` (for example, `python3 -m scripts.smoke --help` after installing `requirements-dev.txt`). The original portfolio exporter runs separately with `PYTHONPATH=src python3 build_story.py`.
 
 ## Local intelligence
 
@@ -12,7 +12,7 @@ Run the app with Python as described in the [quick start](../README.md#run-local
 
 ```sh
 ollama pull qwen3:4b
-PYTHONPATH=src python3 scripts/check_qwen.py
+python3 -m scripts.check_qwen
 ```
 
 The second command uses two fictional headlines to exercise the local model. Check whether the brief distinguishes the interrupted cargo service from the passenger service. A successful response alone cannot establish accuracy.

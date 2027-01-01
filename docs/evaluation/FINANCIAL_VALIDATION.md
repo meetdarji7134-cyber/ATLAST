@@ -21,7 +21,7 @@ ATLAS 1.2 returned all three rows before changes. The new focused tests retain t
 
 ## V2 stress model
 
-Run `python3 -B stress.py --network fixtures/stress-network-synthetic.json` for a two-facility, two-product example. Run `python3 -B stress.py --demand-percent 20` for an original-style demand counterfactual with a simultaneous comparison under the joint model.
+Run `python3 -B src/stress.py --network fixtures/stress-network-synthetic.json` for a two-facility, two-product example. Run `python3 -B src/stress.py --demand-percent 20` for an original-style demand counterfactual with a simultaneous comparison under the joint model.
 
 - The network model uses integer USD cents, integer lots and positive outcome weights summing to 10,000 basis points. The request declares one lane per facility and product pair. Commitments have globally unique IDs and a supplier can supply a lane only once in the quote grid.
 - A release is chosen before any outcome is known. Qualification, per-quote release multiples, per-supplier lot limits, the total commitment bound and one upfront full-invoice reserve bound all apply. A supplier setup fee is charged once for all of its committed lanes.
@@ -60,11 +60,11 @@ The experiment formulates a shared supplier/cash optimization independently with
 No CP-SAT dependency was added to the application. The experiment does not establish equivalence for multi-day allocation, carrying cost or arbitrary fractional risk. Keep the exact grid path for covered operations. Reconsider CP-SAT after validating those extensions and benchmarking the target problem sizes.
 
 ```sh
-python3 -B -m unittest test_engine test_finance test_patch test_stress
-python3 -B stress.py --network fixtures/stress-network-synthetic.json
+python3 -B -m unittest tests.test_engine tests.test_finance tests.test_patch tests.test_stress
+python3 -B src/stress.py --network fixtures/stress-network-synthetic.json
 python3 -m venv .venv-ortools
 .venv-ortools/bin/python -m pip install --only-binary=:all: -r requirements-ortools-experiment.lock
-.venv-ortools/bin/python -B evaluate_ortools.py --samples 100
+.venv-ortools/bin/python -B -m scripts.evaluate_ortools --samples 100
 ```
 
 The exact OS and dependency measurements apply to the tested hardware and lockfile. Use derived results as scenario inputs. The laboratory model uses no real supplier quotes, financing agreements, foreign exchange conversion or audited historical loss data.

@@ -9,7 +9,7 @@ from time import perf_counter
 
 from playwright.sync_api import expect, sync_playwright
 
-from test_app import running_server
+from tests.test_app import running_server
 
 
 VIEWPORTS = [(1440, 900), (1512, 982), (1920, 1080), (1366, 768), (820, 1180), (390, 844)]

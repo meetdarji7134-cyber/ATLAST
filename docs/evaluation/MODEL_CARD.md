@@ -40,7 +40,7 @@ Cost terms separate operating contribution foregone from cash paid for purchase,
 ## Verification
 
 ```sh
-python3 -B -m unittest -q test_engine test_finance test_stress test_patch test_world_simulations test_world test_world_audit
+python3 -B -m unittest -q tests.test_engine tests.test_finance tests.test_stress tests.test_patch tests.test_world_simulations tests.test_world tests.test_world_audit
 ```
 
 This focused V3 check passed 40 tests covering inherited numerical behavior, exact allocation and stress paths, argument guards, temporal evidence, decision authority and recorded outcomes.

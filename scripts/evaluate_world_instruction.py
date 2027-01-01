@@ -10,7 +10,7 @@ import resource
 from statistics import median
 from time import perf_counter
 
-from evaluate_world_analyst import INPUT_CHALLENGE, ROOT, _solver_match, input_expectation
+from scripts.evaluate_world_analyst import INPUT_CHALLENGE, ROOT, _solver_match, input_expectation
 from world_simulations import simulate, simulation_catalog
 
 MODEL = "mlx-community/Qwen3-0.6B-4bit"

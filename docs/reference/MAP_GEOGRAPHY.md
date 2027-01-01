@@ -9,7 +9,7 @@ The V3 workspace uses one point-selection model for its globe and flat map. Both
 `build_v3_earth.py` checks each input SHA-256 before packing. The script keeps relevant geometry, rounds coordinates to four decimal degrees, and simplifies the local urban outlines using a 0.001° tolerance. The current packed asset SHA-256 is `7dd51626eed8a87efbb1c0fdc6994544e9b143044e3e1bfeb4addf00c463db04`. The browser's map attribution opens the Natural Earth terms.
 
 ```sh
-python3 -B build_v3_earth.py /path/to/pinned-geojson static/v3-earth.json
+python3 -B -m scripts.build_v3_earth /path/to/pinned-geojson static/v3-earth.json
 ```
 
 Provide `ne_110m_admin_0_countries.geojson`, `ne_50m_admin_0_countries.geojson`, `ne_10m_admin_0_countries.geojson`, and `ne_10m_urban_areas.geojson` from the pinned source.
@@ -28,7 +28,7 @@ Provide `ne_110m_admin_0_countries.geojson`, `ne_50m_admin_0_countries.geojson`,
 With the optional browser requirements and Chrome installed:
 
 ```sh
-python3 -B v3_geo_smoke.py --report /tmp/atlas-v3-map-runtime.json
+python3 -B -m scripts.v3_geo_smoke --report /tmp/atlas-v3-map-runtime.json
 ```
 
 Chrome on the Apple M5 Metal renderer exercised the real application static responses under its Content Security Policy. At 1512 × 982, the checks covered the globe, Portugal selection, 2D Lisbon marker selection, keyboard panning, zoom, layer controls and the light palette. The 393 × 852 check disabled WebGL and blocked the local boundary file. Selecting Rotterdam still worked and the viewport stayed within its width.

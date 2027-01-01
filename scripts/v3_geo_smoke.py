@@ -7,7 +7,7 @@ from statistics import median
 
 from playwright.sync_api import expect, sync_playwright
 
-from geo_smoke import local_server
+from scripts.geo_smoke import local_server
 
 HTML = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>ATLAS map review</title>
