@@ -13,6 +13,9 @@ import sys
 from threading import Lock
 from urllib.parse import parse_qs, urlencode, urlsplit
 
+# Allow running directly from a source checkout.
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+
 from engine import simulate
 from evidence import legacy_replay
 from finance import INPUT_LIMITS, model_versions, run_lab, simulate_versioned
